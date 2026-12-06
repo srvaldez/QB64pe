@@ -1,51 +1,90 @@
-int32 *_FUNC_LOGICALEQV_LONG_LOGICALEQV=NULL;
-#line 281 "utilities/const_eval.bas"
-if(_FUNC_LOGICALEQV_LONG_LOGICALEQV==NULL){
-#line 281 "utilities/const_eval.bas"
-_FUNC_LOGICALEQV_LONG_LOGICALEQV=(int32*)mem_static_malloc(4);
-#line 281 "utilities/const_eval.bas"
-*_FUNC_LOGICALEQV_LONG_LOGICALEQV=0;
-#line 281 "utilities/const_eval.bas"
-}
-#line 281 "utilities/const_eval.bas"
+#line 309 "utilities/s-buffer/simplebuffer.bm"
 qbs*oldstr270_1=NULL;
-#line 281 "utilities/const_eval.bas"
-if(_FUNC_LOGICALEQV_STRING_EXP->tmp||_FUNC_LOGICALEQV_STRING_EXP->fixed||_FUNC_LOGICALEQV_STRING_EXP->readonly){
-#line 281 "utilities/const_eval.bas"
-oldstr270_1=_FUNC_LOGICALEQV_STRING_EXP;
-#line 281 "utilities/const_eval.bas"
+#line 309 "utilities/s-buffer/simplebuffer.bm"
+if(_SUB_WRITEBUFRAWDATA_STRING_RAWDATA->tmp||_SUB_WRITEBUFRAWDATA_STRING_RAWDATA->fixed||_SUB_WRITEBUFRAWDATA_STRING_RAWDATA->readonly){
+#line 309 "utilities/s-buffer/simplebuffer.bm"
+oldstr270_1=_SUB_WRITEBUFRAWDATA_STRING_RAWDATA;
+#line 309 "utilities/s-buffer/simplebuffer.bm"
 if (oldstr270_1->cmem_descriptor){
-#line 281 "utilities/const_eval.bas"
-_FUNC_LOGICALEQV_STRING_EXP=qbs_new_cmem(oldstr270_1->len,0);
-#line 281 "utilities/const_eval.bas"
+#line 309 "utilities/s-buffer/simplebuffer.bm"
+_SUB_WRITEBUFRAWDATA_STRING_RAWDATA=qbs_new_cmem(oldstr270_1->len,0);
+#line 309 "utilities/s-buffer/simplebuffer.bm"
 }else{
-#line 281 "utilities/const_eval.bas"
-_FUNC_LOGICALEQV_STRING_EXP=qbs_new(oldstr270_1->len,0);
-#line 281 "utilities/const_eval.bas"
+#line 309 "utilities/s-buffer/simplebuffer.bm"
+_SUB_WRITEBUFRAWDATA_STRING_RAWDATA=qbs_new(oldstr270_1->len,0);
+#line 309 "utilities/s-buffer/simplebuffer.bm"
 }
-#line 281 "utilities/const_eval.bas"
-memcpy(_FUNC_LOGICALEQV_STRING_EXP->chr,oldstr270_1->chr,oldstr270_1->len);
-#line 281 "utilities/const_eval.bas"
+#line 309 "utilities/s-buffer/simplebuffer.bm"
+memcpy(_SUB_WRITEBUFRAWDATA_STRING_RAWDATA->chr,oldstr270_1->chr,oldstr270_1->len);
+#line 309 "utilities/s-buffer/simplebuffer.bm"
 }
-void *_FUNC_LOGICALEQV_UDT_NUM=NULL;
-#line 285 "utilities/const_eval.bas"
-if(_FUNC_LOGICALEQV_UDT_NUM==NULL){
-#line 285 "utilities/const_eval.bas"
-_FUNC_LOGICALEQV_UDT_NUM=(void*)mem_static_malloc(60);
-#line 285 "utilities/const_eval.bas"
-memset(_FUNC_LOGICALEQV_UDT_NUM,0,60);
-#line 285 "utilities/const_eval.bas"
-*(qbs**)(((char*)(_FUNC_LOGICALEQV_UDT_NUM))+((0+48)))=qbs_new(0,0);
-#line 285 "utilities/const_eval.bas"
+int32 *_SUB_WRITEBUFRAWDATA_LONG_BUF=NULL;
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+if(_SUB_WRITEBUFRAWDATA_LONG_BUF==NULL){
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+_SUB_WRITEBUFRAWDATA_LONG_BUF=(int32*)mem_static_malloc(4);
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+*_SUB_WRITEBUFRAWDATA_LONG_BUF=0;
+#line 311 "utilities/s-buffer/simplebuffer.bm"
 }
-qbs *_FUNC_LOGICALEQV_STRING_ELE=NULL;
-#line 289 "utilities/const_eval.bas"
-if (!_FUNC_LOGICALEQV_STRING_ELE)_FUNC_LOGICALEQV_STRING_ELE=qbs_new(0,0);
-#line 295 "utilities/const_eval.bas"
-int32 pass270_3;
-#line 295 "utilities/const_eval.bas"
-uint64 pass270_4;
-#line 297 "utilities/const_eval.bas"
-int32 pass270_5;
-#line 297 "utilities/const_eval.bas"
-int64 pass270_6;
+int32 *_SUB_WRITEBUFRAWDATA_LONG_CUR=NULL;
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+if(_SUB_WRITEBUFRAWDATA_LONG_CUR==NULL){
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+_SUB_WRITEBUFRAWDATA_LONG_CUR=(int32*)mem_static_malloc(4);
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+*_SUB_WRITEBUFRAWDATA_LONG_CUR=0;
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+}
+int32 *_SUB_WRITEBUFRAWDATA_LONG_RDL=NULL;
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+if(_SUB_WRITEBUFRAWDATA_LONG_RDL==NULL){
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+_SUB_WRITEBUFRAWDATA_LONG_RDL=(int32*)mem_static_malloc(4);
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+*_SUB_WRITEBUFRAWDATA_LONG_RDL=0;
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+}
+int64 *_SUB_WRITEBUFRAWDATA_INTEGER64_CBL=NULL;
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+if(_SUB_WRITEBUFRAWDATA_INTEGER64_CBL==NULL){
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+_SUB_WRITEBUFRAWDATA_INTEGER64_CBL=(int64*)mem_static_malloc(8);
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+*_SUB_WRITEBUFRAWDATA_INTEGER64_CBL=0;
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+}
+int32 *_SUB_WRITEBUFRAWDATA_LONG_BSZ=NULL;
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+if(_SUB_WRITEBUFRAWDATA_LONG_BSZ==NULL){
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+_SUB_WRITEBUFRAWDATA_LONG_BSZ=(int32*)mem_static_malloc(4);
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+*_SUB_WRITEBUFRAWDATA_LONG_BSZ=0;
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+}
+int32 *_SUB_WRITEBUFRAWDATA_LONG_EXT=NULL;
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+if(_SUB_WRITEBUFRAWDATA_LONG_EXT==NULL){
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+_SUB_WRITEBUFRAWDATA_LONG_EXT=(int32*)mem_static_malloc(4);
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+*_SUB_WRITEBUFRAWDATA_LONG_EXT=0;
+#line 311 "utilities/s-buffer/simplebuffer.bm"
+}
+#line 316 "utilities/s-buffer/simplebuffer.bm"
+byte_element_struct *byte_element_270_2=NULL;
+#line 316 "utilities/s-buffer/simplebuffer.bm"
+if (!byte_element_270_2){
+#line 316 "utilities/s-buffer/simplebuffer.bm"
+if ((mem_static_pointer+=12)<mem_static_limit) byte_element_270_2=(byte_element_struct*)(mem_static_pointer-12); else byte_element_270_2=(byte_element_struct*)mem_static_malloc(12);
+#line 316 "utilities/s-buffer/simplebuffer.bm"
+}
+#line 325 "utilities/s-buffer/simplebuffer.bm"
+byte_element_struct *byte_element_270_3=NULL;
+#line 325 "utilities/s-buffer/simplebuffer.bm"
+if (!byte_element_270_3){
+#line 325 "utilities/s-buffer/simplebuffer.bm"
+if ((mem_static_pointer+=12)<mem_static_limit) byte_element_270_3=(byte_element_struct*)(mem_static_pointer-12); else byte_element_270_3=(byte_element_struct*)mem_static_malloc(12);
+#line 325 "utilities/s-buffer/simplebuffer.bm"
+}

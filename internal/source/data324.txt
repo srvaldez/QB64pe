@@ -1,27 +1,20 @@
-int16 *_FUNC_UDTDYNHASMEMBERARRAYS_INTEGER_UDTDYNHASMEMBERARRAYS=NULL;
-#line 885 "utilities/type.bas"
-if(_FUNC_UDTDYNHASMEMBERARRAYS_INTEGER_UDTDYNHASMEMBERARRAYS==NULL){
-#line 885 "utilities/type.bas"
-_FUNC_UDTDYNHASMEMBERARRAYS_INTEGER_UDTDYNHASMEMBERARRAYS=(int16*)mem_static_malloc(2);
-#line 885 "utilities/type.bas"
-*_FUNC_UDTDYNHASMEMBERARRAYS_INTEGER_UDTDYNHASMEMBERARRAYS=0;
-#line 885 "utilities/type.bas"
+#line 782 "utilities/const_eval.bas"
+qbs*oldstr324_1=NULL;
+#line 782 "utilities/const_eval.bas"
+if(_SUB_PARSENUMSETS_STRING_S->tmp||_SUB_PARSENUMSETS_STRING_S->fixed||_SUB_PARSENUMSETS_STRING_S->readonly){
+#line 782 "utilities/const_eval.bas"
+oldstr324_1=_SUB_PARSENUMSETS_STRING_S;
+#line 782 "utilities/const_eval.bas"
+if (oldstr324_1->cmem_descriptor){
+#line 782 "utilities/const_eval.bas"
+_SUB_PARSENUMSETS_STRING_S=qbs_new_cmem(oldstr324_1->len,0);
+#line 782 "utilities/const_eval.bas"
+}else{
+#line 782 "utilities/const_eval.bas"
+_SUB_PARSENUMSETS_STRING_S=qbs_new(oldstr324_1->len,0);
+#line 782 "utilities/const_eval.bas"
 }
-int32 *_FUNC_UDTDYNHASMEMBERARRAYS_LONG_MEMBER_ID=NULL;
-#line 886 "utilities/type.bas"
-if(_FUNC_UDTDYNHASMEMBERARRAYS_LONG_MEMBER_ID==NULL){
-#line 886 "utilities/type.bas"
-_FUNC_UDTDYNHASMEMBERARRAYS_LONG_MEMBER_ID=(int32*)mem_static_malloc(4);
-#line 886 "utilities/type.bas"
-*_FUNC_UDTDYNHASMEMBERARRAYS_LONG_MEMBER_ID=0;
-#line 886 "utilities/type.bas"
-}
-int32 *_FUNC_UDTDYNHASMEMBERARRAYS_LONG_NESTED_UDT=NULL;
-#line 887 "utilities/type.bas"
-if(_FUNC_UDTDYNHASMEMBERARRAYS_LONG_NESTED_UDT==NULL){
-#line 887 "utilities/type.bas"
-_FUNC_UDTDYNHASMEMBERARRAYS_LONG_NESTED_UDT=(int32*)mem_static_malloc(4);
-#line 887 "utilities/type.bas"
-*_FUNC_UDTDYNHASMEMBERARRAYS_LONG_NESTED_UDT=0;
-#line 887 "utilities/type.bas"
+#line 782 "utilities/const_eval.bas"
+memcpy(_SUB_PARSENUMSETS_STRING_S->chr,oldstr324_1->chr,oldstr324_1->len);
+#line 782 "utilities/const_eval.bas"
 }

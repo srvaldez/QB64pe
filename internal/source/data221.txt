@@ -1,0 +1,135 @@
+qbs *_FUNC_READSETTING_STRING_READSETTING=NULL;
+#line 12 "utilities/ini-manager/ini.bm"
+if (!_FUNC_READSETTING_STRING_READSETTING)_FUNC_READSETTING_STRING_READSETTING=qbs_new(0,0);
+#line 12 "utilities/ini-manager/ini.bm"
+qbs*oldstr221_1=NULL;
+#line 12 "utilities/ini-manager/ini.bm"
+if(_FUNC_READSETTING_STRING_FILE->tmp||_FUNC_READSETTING_STRING_FILE->fixed||_FUNC_READSETTING_STRING_FILE->readonly){
+#line 12 "utilities/ini-manager/ini.bm"
+oldstr221_1=_FUNC_READSETTING_STRING_FILE;
+#line 12 "utilities/ini-manager/ini.bm"
+if (oldstr221_1->cmem_descriptor){
+#line 12 "utilities/ini-manager/ini.bm"
+_FUNC_READSETTING_STRING_FILE=qbs_new_cmem(oldstr221_1->len,0);
+#line 12 "utilities/ini-manager/ini.bm"
+}else{
+#line 12 "utilities/ini-manager/ini.bm"
+_FUNC_READSETTING_STRING_FILE=qbs_new(oldstr221_1->len,0);
+#line 12 "utilities/ini-manager/ini.bm"
+}
+#line 12 "utilities/ini-manager/ini.bm"
+memcpy(_FUNC_READSETTING_STRING_FILE->chr,oldstr221_1->chr,oldstr221_1->len);
+#line 12 "utilities/ini-manager/ini.bm"
+}
+#line 12 "utilities/ini-manager/ini.bm"
+qbs*oldstr221_2=NULL;
+#line 12 "utilities/ini-manager/ini.bm"
+if(_FUNC_READSETTING_STRING___SECTION->tmp||_FUNC_READSETTING_STRING___SECTION->fixed||_FUNC_READSETTING_STRING___SECTION->readonly){
+#line 12 "utilities/ini-manager/ini.bm"
+oldstr221_2=_FUNC_READSETTING_STRING___SECTION;
+#line 12 "utilities/ini-manager/ini.bm"
+if (oldstr221_2->cmem_descriptor){
+#line 12 "utilities/ini-manager/ini.bm"
+_FUNC_READSETTING_STRING___SECTION=qbs_new_cmem(oldstr221_2->len,0);
+#line 12 "utilities/ini-manager/ini.bm"
+}else{
+#line 12 "utilities/ini-manager/ini.bm"
+_FUNC_READSETTING_STRING___SECTION=qbs_new(oldstr221_2->len,0);
+#line 12 "utilities/ini-manager/ini.bm"
+}
+#line 12 "utilities/ini-manager/ini.bm"
+memcpy(_FUNC_READSETTING_STRING___SECTION->chr,oldstr221_2->chr,oldstr221_2->len);
+#line 12 "utilities/ini-manager/ini.bm"
+}
+#line 12 "utilities/ini-manager/ini.bm"
+qbs*oldstr221_3=NULL;
+#line 12 "utilities/ini-manager/ini.bm"
+if(_FUNC_READSETTING_STRING___KEY->tmp||_FUNC_READSETTING_STRING___KEY->fixed||_FUNC_READSETTING_STRING___KEY->readonly){
+#line 12 "utilities/ini-manager/ini.bm"
+oldstr221_3=_FUNC_READSETTING_STRING___KEY;
+#line 12 "utilities/ini-manager/ini.bm"
+if (oldstr221_3->cmem_descriptor){
+#line 12 "utilities/ini-manager/ini.bm"
+_FUNC_READSETTING_STRING___KEY=qbs_new_cmem(oldstr221_3->len,0);
+#line 12 "utilities/ini-manager/ini.bm"
+}else{
+#line 12 "utilities/ini-manager/ini.bm"
+_FUNC_READSETTING_STRING___KEY=qbs_new(oldstr221_3->len,0);
+#line 12 "utilities/ini-manager/ini.bm"
+}
+#line 12 "utilities/ini-manager/ini.bm"
+memcpy(_FUNC_READSETTING_STRING___KEY->chr,oldstr221_3->chr,oldstr221_3->len);
+#line 12 "utilities/ini-manager/ini.bm"
+}
+qbs *_FUNC_READSETTING_STRING_SECTNAME=NULL;
+#line 15 "utilities/ini-manager/ini.bm"
+if (!_FUNC_READSETTING_STRING_SECTNAME)_FUNC_READSETTING_STRING_SECTNAME=qbs_new(0,0);
+qbs *_FUNC_READSETTING_STRING_KEY=NULL;
+#line 15 "utilities/ini-manager/ini.bm"
+if (!_FUNC_READSETTING_STRING_KEY)_FUNC_READSETTING_STRING_KEY=qbs_new(0,0);
+qbs *_FUNC_READSETTING_STRING_VALUE=NULL;
+#line 15 "utilities/ini-manager/ini.bm"
+if (!_FUNC_READSETTING_STRING_VALUE)_FUNC_READSETTING_STRING_VALUE=qbs_new(0,0);
+qbs *_FUNC_READSETTING_STRING_T=NULL;
+#line 15 "utilities/ini-manager/ini.bm"
+if (!_FUNC_READSETTING_STRING_T)_FUNC_READSETTING_STRING_T=qbs_new(0,0);
+qbs *_FUNC_READSETTING_STRING_NM=NULL;
+#line 15 "utilities/ini-manager/ini.bm"
+if (!_FUNC_READSETTING_STRING_NM)_FUNC_READSETTING_STRING_NM=qbs_new(0,0);
+qbs *_FUNC_READSETTING_STRING_RAW=NULL;
+#line 15 "utilities/ini-manager/ini.bm"
+if (!_FUNC_READSETTING_STRING_RAW)_FUNC_READSETTING_STRING_RAW=qbs_new(0,0);
+int8 *_FUNC_READSETTING_BYTE_KIND=NULL;
+#line 15 "utilities/ini-manager/ini.bm"
+if(_FUNC_READSETTING_BYTE_KIND==NULL){
+#line 15 "utilities/ini-manager/ini.bm"
+_FUNC_READSETTING_BYTE_KIND=(int8*)mem_static_malloc(1);
+#line 15 "utilities/ini-manager/ini.bm"
+*_FUNC_READSETTING_BYTE_KIND=0;
+#line 15 "utilities/ini-manager/ini.bm"
+}
+int32 *_FUNC_READSETTING_LONG_HDR=NULL;
+#line 16 "utilities/ini-manager/ini.bm"
+if(_FUNC_READSETTING_LONG_HDR==NULL){
+#line 16 "utilities/ini-manager/ini.bm"
+_FUNC_READSETTING_LONG_HDR=(int32*)mem_static_malloc(4);
+#line 16 "utilities/ini-manager/ini.bm"
+*_FUNC_READSETTING_LONG_HDR=0;
+#line 16 "utilities/ini-manager/ini.bm"
+}
+int32 *_FUNC_READSETTING_LONG_BODY=NULL;
+#line 16 "utilities/ini-manager/ini.bm"
+if(_FUNC_READSETTING_LONG_BODY==NULL){
+#line 16 "utilities/ini-manager/ini.bm"
+_FUNC_READSETTING_LONG_BODY=(int32*)mem_static_malloc(4);
+#line 16 "utilities/ini-manager/ini.bm"
+*_FUNC_READSETTING_LONG_BODY=0;
+#line 16 "utilities/ini-manager/ini.bm"
+}
+int32 *_FUNC_READSETTING_LONG_SECTEND=NULL;
+#line 16 "utilities/ini-manager/ini.bm"
+if(_FUNC_READSETTING_LONG_SECTEND==NULL){
+#line 16 "utilities/ini-manager/ini.bm"
+_FUNC_READSETTING_LONG_SECTEND=(int32*)mem_static_malloc(4);
+#line 16 "utilities/ini-manager/ini.bm"
+*_FUNC_READSETTING_LONG_SECTEND=0;
+#line 16 "utilities/ini-manager/ini.bm"
+}
+int32 *_FUNC_READSETTING_LONG_LINESTART=NULL;
+#line 16 "utilities/ini-manager/ini.bm"
+if(_FUNC_READSETTING_LONG_LINESTART==NULL){
+#line 16 "utilities/ini-manager/ini.bm"
+_FUNC_READSETTING_LONG_LINESTART=(int32*)mem_static_malloc(4);
+#line 16 "utilities/ini-manager/ini.bm"
+*_FUNC_READSETTING_LONG_LINESTART=0;
+#line 16 "utilities/ini-manager/ini.bm"
+}
+int32 *_FUNC_READSETTING_LONG_CONTENTEND=NULL;
+#line 16 "utilities/ini-manager/ini.bm"
+if(_FUNC_READSETTING_LONG_CONTENTEND==NULL){
+#line 16 "utilities/ini-manager/ini.bm"
+_FUNC_READSETTING_LONG_CONTENTEND=(int32*)mem_static_malloc(4);
+#line 16 "utilities/ini-manager/ini.bm"
+*_FUNC_READSETTING_LONG_CONTENTEND=0;
+#line 16 "utilities/ini-manager/ini.bm"
+}

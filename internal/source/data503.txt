@@ -1,108 +1,51 @@
-qbs *_SUB_HELP_SHOWTEXT_STRING_A=NULL;
-#line 18969 "ide/ide_methods.bas"
-if (!_SUB_HELP_SHOWTEXT_STRING_A)_SUB_HELP_SHOWTEXT_STRING_A=qbs_new(0,0);
-int32 *_SUB_HELP_SHOWTEXT_LONG_SY=NULL;
-#line 18976 "ide/ide_methods.bas"
-if(_SUB_HELP_SHOWTEXT_LONG_SY==NULL){
-#line 18976 "ide/ide_methods.bas"
-_SUB_HELP_SHOWTEXT_LONG_SY=(int32*)mem_static_malloc(4);
-#line 18976 "ide/ide_methods.bas"
-*_SUB_HELP_SHOWTEXT_LONG_SY=0;
-#line 18976 "ide/ide_methods.bas"
+#line 12953 "ide/ide_methods.bas"
+qbs*oldstr503_1=NULL;
+#line 12953 "ide/ide_methods.bas"
+if(_SUB_IDESAVE_STRING_F->tmp||_SUB_IDESAVE_STRING_F->fixed||_SUB_IDESAVE_STRING_F->readonly){
+#line 12953 "ide/ide_methods.bas"
+oldstr503_1=_SUB_IDESAVE_STRING_F;
+#line 12953 "ide/ide_methods.bas"
+if (oldstr503_1->cmem_descriptor){
+#line 12953 "ide/ide_methods.bas"
+_SUB_IDESAVE_STRING_F=qbs_new_cmem(oldstr503_1->len,0);
+#line 12953 "ide/ide_methods.bas"
+}else{
+#line 12953 "ide/ide_methods.bas"
+_SUB_IDESAVE_STRING_F=qbs_new(oldstr503_1->len,0);
+#line 12953 "ide/ide_methods.bas"
 }
-int32 *_SUB_HELP_SHOWTEXT_LONG_Y=NULL;
-#line 18977 "ide/ide_methods.bas"
-if(_SUB_HELP_SHOWTEXT_LONG_Y==NULL){
-#line 18977 "ide/ide_methods.bas"
-_SUB_HELP_SHOWTEXT_LONG_Y=(int32*)mem_static_malloc(4);
-#line 18977 "ide/ide_methods.bas"
-*_SUB_HELP_SHOWTEXT_LONG_Y=0;
-#line 18977 "ide/ide_methods.bas"
+#line 12953 "ide/ide_methods.bas"
+memcpy(_SUB_IDESAVE_STRING_F->chr,oldstr503_1->chr,oldstr503_1->len);
+#line 12953 "ide/ide_methods.bas"
 }
-#line 18977 "ide/ide_methods.bas"
-int64 fornext_value503_2;
-#line 18977 "ide/ide_methods.bas"
-int64 fornext_finalvalue503_2;
-#line 18977 "ide/ide_methods.bas"
-int64 fornext_step503_2;
-#line 18977 "ide/ide_methods.bas"
-uint8 fornext_step_negative503_2;
-int32 *_SUB_HELP_SHOWTEXT_LONG_L=NULL;
-#line 18979 "ide/ide_methods.bas"
-if(_SUB_HELP_SHOWTEXT_LONG_L==NULL){
-#line 18979 "ide/ide_methods.bas"
-_SUB_HELP_SHOWTEXT_LONG_L=(int32*)mem_static_malloc(4);
-#line 18979 "ide/ide_methods.bas"
-*_SUB_HELP_SHOWTEXT_LONG_L=0;
-#line 18979 "ide/ide_methods.bas"
+qbs *_SUB_IDESAVE_STRING_LINEENDING=NULL;
+#line 12958 "ide/ide_methods.bas"
+if (!_SUB_IDESAVE_STRING_LINEENDING)_SUB_IDESAVE_STRING_LINEENDING=qbs_new(0,0);
+int32 *_SUB_IDESAVE_LONG_I=NULL;
+#line 12959 "ide/ide_methods.bas"
+if(_SUB_IDESAVE_LONG_I==NULL){
+#line 12959 "ide/ide_methods.bas"
+_SUB_IDESAVE_LONG_I=(int32*)mem_static_malloc(4);
+#line 12959 "ide/ide_methods.bas"
+*_SUB_IDESAVE_LONG_I=0;
+#line 12959 "ide/ide_methods.bas"
 }
-int32 *_SUB_HELP_SHOWTEXT_LONG_X=NULL;
-#line 18980 "ide/ide_methods.bas"
-if(_SUB_HELP_SHOWTEXT_LONG_X==NULL){
-#line 18980 "ide/ide_methods.bas"
-_SUB_HELP_SHOWTEXT_LONG_X=(int32*)mem_static_malloc(4);
-#line 18980 "ide/ide_methods.bas"
-*_SUB_HELP_SHOWTEXT_LONG_X=0;
-#line 18980 "ide/ide_methods.bas"
+#line 12959 "ide/ide_methods.bas"
+int64 fornext_value503_3;
+#line 12959 "ide/ide_methods.bas"
+int64 fornext_finalvalue503_3;
+#line 12959 "ide/ide_methods.bas"
+int64 fornext_step503_3;
+#line 12959 "ide/ide_methods.bas"
+uint8 fornext_step_negative503_3;
+qbs *_SUB_IDESAVE_STRING_OUTFILE=NULL;
+#line 12960 "ide/ide_methods.bas"
+if (!_SUB_IDESAVE_STRING_OUTFILE)_SUB_IDESAVE_STRING_OUTFILE=qbs_new(0,0);
+#line 12961 "ide/ide_methods.bas"
+byte_element_struct *byte_element_503_4=NULL;
+#line 12961 "ide/ide_methods.bas"
+if (!byte_element_503_4){
+#line 12961 "ide/ide_methods.bas"
+if ((mem_static_pointer+=12)<mem_static_limit) byte_element_503_4=(byte_element_struct*)(mem_static_pointer-12); else byte_element_503_4=(byte_element_struct*)mem_static_malloc(12);
+#line 12961 "ide/ide_methods.bas"
 }
-int32 *_SUB_HELP_SHOWTEXT_LONG_X3=NULL;
-#line 18981 "ide/ide_methods.bas"
-if(_SUB_HELP_SHOWTEXT_LONG_X3==NULL){
-#line 18981 "ide/ide_methods.bas"
-_SUB_HELP_SHOWTEXT_LONG_X3=(int32*)mem_static_malloc(4);
-#line 18981 "ide/ide_methods.bas"
-*_SUB_HELP_SHOWTEXT_LONG_X3=0;
-#line 18981 "ide/ide_methods.bas"
-}
-int32 *_SUB_HELP_SHOWTEXT_LONG_SX=NULL;
-#line 18983 "ide/ide_methods.bas"
-if(_SUB_HELP_SHOWTEXT_LONG_SX==NULL){
-#line 18983 "ide/ide_methods.bas"
-_SUB_HELP_SHOWTEXT_LONG_SX=(int32*)mem_static_malloc(4);
-#line 18983 "ide/ide_methods.bas"
-*_SUB_HELP_SHOWTEXT_LONG_SX=0;
-#line 18983 "ide/ide_methods.bas"
-}
-int32 *_SUB_HELP_SHOWTEXT_LONG_C=NULL;
-#line 18984 "ide/ide_methods.bas"
-if(_SUB_HELP_SHOWTEXT_LONG_C==NULL){
-#line 18984 "ide/ide_methods.bas"
-_SUB_HELP_SHOWTEXT_LONG_C=(int32*)mem_static_malloc(4);
-#line 18984 "ide/ide_methods.bas"
-*_SUB_HELP_SHOWTEXT_LONG_C=0;
-#line 18984 "ide/ide_methods.bas"
-}
-int32 *_SUB_HELP_SHOWTEXT_LONG_COL=NULL;
-#line 18984 "ide/ide_methods.bas"
-if(_SUB_HELP_SHOWTEXT_LONG_COL==NULL){
-#line 18984 "ide/ide_methods.bas"
-_SUB_HELP_SHOWTEXT_LONG_COL=(int32*)mem_static_malloc(4);
-#line 18984 "ide/ide_methods.bas"
-*_SUB_HELP_SHOWTEXT_LONG_COL=0;
-#line 18984 "ide/ide_methods.bas"
-}
-int32 *_SUB_HELP_SHOWTEXT_LONG_X4=NULL;
-#line 19006 "ide/ide_methods.bas"
-if(_SUB_HELP_SHOWTEXT_LONG_X4==NULL){
-#line 19006 "ide/ide_methods.bas"
-_SUB_HELP_SHOWTEXT_LONG_X4=(int32*)mem_static_malloc(4);
-#line 19006 "ide/ide_methods.bas"
-*_SUB_HELP_SHOWTEXT_LONG_X4=0;
-#line 19006 "ide/ide_methods.bas"
-}
-#line 19006 "ide/ide_methods.bas"
-int64 fornext_value503_6;
-#line 19006 "ide/ide_methods.bas"
-int64 fornext_finalvalue503_6;
-#line 19006 "ide/ide_methods.bas"
-int64 fornext_step503_6;
-#line 19006 "ide/ide_methods.bas"
-uint8 fornext_step_negative503_6;
-#line 19024 "ide/ide_methods.bas"
-int64 fornext_value503_9;
-#line 19024 "ide/ide_methods.bas"
-int64 fornext_finalvalue503_9;
-#line 19024 "ide/ide_methods.bas"
-int64 fornext_step503_9;
-#line 19024 "ide/ide_methods.bas"
-uint8 fornext_step_negative503_9;

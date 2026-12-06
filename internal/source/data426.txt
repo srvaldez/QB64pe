@@ -1,38 +1,9 @@
-qbs *_SUB_UPDATETITLEOFMAINWINDOW_STRING_SFNAME=NULL;
-#line 6955 "ide/ide_methods.bas"
-if (!_SUB_UPDATETITLEOFMAINWINDOW_STRING_SFNAME)_SUB_UPDATETITLEOFMAINWINDOW_STRING_SFNAME=qbs_new(0,0);
-#line 6958 "ide/ide_methods.bas"
-byte_element_struct *byte_element_426_1=NULL;
-#line 6958 "ide/ide_methods.bas"
-if (!byte_element_426_1){
-#line 6958 "ide/ide_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_426_1=(byte_element_struct*)(mem_static_pointer-12); else byte_element_426_1=(byte_element_struct*)mem_static_malloc(12);
-#line 6958 "ide/ide_methods.bas"
-}
-qbs *_SUB_UPDATETITLEOFMAINWINDOW_STRING_A=NULL;
-#line 6958 "ide/ide_methods.bas"
-if (!_SUB_UPDATETITLEOFMAINWINDOW_STRING_A)_SUB_UPDATETITLEOFMAINWINDOW_STRING_A=qbs_new(0,0);
-#line 6961 "ide/ide_methods.bas"
-byte_element_struct *byte_element_426_2=NULL;
-#line 6961 "ide/ide_methods.bas"
-if (!byte_element_426_2){
-#line 6961 "ide/ide_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_426_2=(byte_element_struct*)(mem_static_pointer-12); else byte_element_426_2=(byte_element_struct*)mem_static_malloc(12);
-#line 6961 "ide/ide_methods.bas"
-}
-#line 6963 "ide/ide_methods.bas"
-byte_element_struct *byte_element_426_3=NULL;
-#line 6963 "ide/ide_methods.bas"
-if (!byte_element_426_3){
-#line 6963 "ide/ide_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_426_3=(byte_element_struct*)(mem_static_pointer-12); else byte_element_426_3=(byte_element_struct*)mem_static_malloc(12);
-#line 6963 "ide/ide_methods.bas"
-}
-#line 6965 "ide/ide_methods.bas"
-byte_element_struct *byte_element_426_4=NULL;
-#line 6965 "ide/ide_methods.bas"
-if (!byte_element_426_4){
-#line 6965 "ide/ide_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_426_4=(byte_element_struct*)(mem_static_pointer-12); else byte_element_426_4=(byte_element_struct*)mem_static_malloc(12);
-#line 6965 "ide/ide_methods.bas"
+int8 *_FUNC_TYPE_ISINCONVENTIONALMEMORY_BYTE_TYPE_ISINCONVENTIONALMEMORY=NULL;
+#line 2329 "utilities/type.bas"
+if(_FUNC_TYPE_ISINCONVENTIONALMEMORY_BYTE_TYPE_ISINCONVENTIONALMEMORY==NULL){
+#line 2329 "utilities/type.bas"
+_FUNC_TYPE_ISINCONVENTIONALMEMORY_BYTE_TYPE_ISINCONVENTIONALMEMORY=(int8*)mem_static_malloc(1);
+#line 2329 "utilities/type.bas"
+*_FUNC_TYPE_ISINCONVENTIONALMEMORY_BYTE_TYPE_ISINCONVENTIONALMEMORY=0;
+#line 2329 "utilities/type.bas"
 }

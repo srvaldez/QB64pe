@@ -1,82 +1,66 @@
-#line 1503 "utilities/type.bas"
+int32 *_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_PARSENEXTUDTARRAYDESCRIPTORDIM=NULL;
+#line 152 "utilities/type.bas"
+if(_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_PARSENEXTUDTARRAYDESCRIPTORDIM==NULL){
+#line 152 "utilities/type.bas"
+_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_PARSENEXTUDTARRAYDESCRIPTORDIM=(int32*)mem_static_malloc(4);
+#line 152 "utilities/type.bas"
+*_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_PARSENEXTUDTARRAYDESCRIPTORDIM=0;
+#line 152 "utilities/type.bas"
+}
+#line 152 "utilities/type.bas"
 qbs*oldstr346_1=NULL;
-#line 1503 "utilities/type.bas"
-if(_SUB_APPENDDYNUDTDESCFREEAT_STRING_DATA_EXPR->tmp||_SUB_APPENDDYNUDTDESCFREEAT_STRING_DATA_EXPR->fixed||_SUB_APPENDDYNUDTDESCFREEAT_STRING_DATA_EXPR->readonly){
-#line 1503 "utilities/type.bas"
-oldstr346_1=_SUB_APPENDDYNUDTDESCFREEAT_STRING_DATA_EXPR;
-#line 1503 "utilities/type.bas"
+#line 152 "utilities/type.bas"
+if(_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_STRING_DESCRIPTOR->tmp||_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_STRING_DESCRIPTOR->fixed||_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_STRING_DESCRIPTOR->readonly){
+#line 152 "utilities/type.bas"
+oldstr346_1=_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_STRING_DESCRIPTOR;
+#line 152 "utilities/type.bas"
 if (oldstr346_1->cmem_descriptor){
-#line 1503 "utilities/type.bas"
-_SUB_APPENDDYNUDTDESCFREEAT_STRING_DATA_EXPR=qbs_new_cmem(oldstr346_1->len,0);
-#line 1503 "utilities/type.bas"
+#line 152 "utilities/type.bas"
+_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_STRING_DESCRIPTOR=qbs_new_cmem(oldstr346_1->len,0);
+#line 152 "utilities/type.bas"
 }else{
-#line 1503 "utilities/type.bas"
-_SUB_APPENDDYNUDTDESCFREEAT_STRING_DATA_EXPR=qbs_new(oldstr346_1->len,0);
-#line 1503 "utilities/type.bas"
+#line 152 "utilities/type.bas"
+_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_STRING_DESCRIPTOR=qbs_new(oldstr346_1->len,0);
+#line 152 "utilities/type.bas"
 }
-#line 1503 "utilities/type.bas"
-memcpy(_SUB_APPENDDYNUDTDESCFREEAT_STRING_DATA_EXPR->chr,oldstr346_1->chr,oldstr346_1->len);
-#line 1503 "utilities/type.bas"
+#line 152 "utilities/type.bas"
+memcpy(_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_STRING_DESCRIPTOR->chr,oldstr346_1->chr,oldstr346_1->len);
+#line 152 "utilities/type.bas"
 }
-#line 1503 "utilities/type.bas"
-qbs*oldstr346_2=NULL;
-#line 1503 "utilities/type.bas"
-if(_SUB_APPENDDYNUDTDESCFREEAT_STRING_BYTESPERELEMENT->tmp||_SUB_APPENDDYNUDTDESCFREEAT_STRING_BYTESPERELEMENT->fixed||_SUB_APPENDDYNUDTDESCFREEAT_STRING_BYTESPERELEMENT->readonly){
-#line 1503 "utilities/type.bas"
-oldstr346_2=_SUB_APPENDDYNUDTDESCFREEAT_STRING_BYTESPERELEMENT;
-#line 1503 "utilities/type.bas"
-if (oldstr346_2->cmem_descriptor){
-#line 1503 "utilities/type.bas"
-_SUB_APPENDDYNUDTDESCFREEAT_STRING_BYTESPERELEMENT=qbs_new_cmem(oldstr346_2->len,0);
-#line 1503 "utilities/type.bas"
-}else{
-#line 1503 "utilities/type.bas"
-_SUB_APPENDDYNUDTDESCFREEAT_STRING_BYTESPERELEMENT=qbs_new(oldstr346_2->len,0);
-#line 1503 "utilities/type.bas"
+#line 154 "utilities/type.bas"
+byte_element_struct *byte_element_346_2=NULL;
+#line 154 "utilities/type.bas"
+if (!byte_element_346_2){
+#line 154 "utilities/type.bas"
+if ((mem_static_pointer+=12)<mem_static_limit) byte_element_346_2=(byte_element_struct*)(mem_static_pointer-12); else byte_element_346_2=(byte_element_struct*)mem_static_malloc(12);
+#line 154 "utilities/type.bas"
 }
-#line 1503 "utilities/type.bas"
-memcpy(_SUB_APPENDDYNUDTDESCFREEAT_STRING_BYTESPERELEMENT->chr,oldstr346_2->chr,oldstr346_2->len);
-#line 1503 "utilities/type.bas"
+int32 *_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_NEXT_SEPARATOR=NULL;
+#line 156 "utilities/type.bas"
+if(_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_NEXT_SEPARATOR==NULL){
+#line 156 "utilities/type.bas"
+_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_NEXT_SEPARATOR=(int32*)mem_static_malloc(4);
+#line 156 "utilities/type.bas"
+*_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_NEXT_SEPARATOR=0;
+#line 156 "utilities/type.bas"
 }
-#line 1503 "utilities/type.bas"
-qbs*oldstr346_3=NULL;
-#line 1503 "utilities/type.bas"
-if(_SUB_APPENDDYNUDTDESCFREEAT_STRING_INDEX_EXPR->tmp||_SUB_APPENDDYNUDTDESCFREEAT_STRING_INDEX_EXPR->fixed||_SUB_APPENDDYNUDTDESCFREEAT_STRING_INDEX_EXPR->readonly){
-#line 1503 "utilities/type.bas"
-oldstr346_3=_SUB_APPENDDYNUDTDESCFREEAT_STRING_INDEX_EXPR;
-#line 1503 "utilities/type.bas"
-if (oldstr346_3->cmem_descriptor){
-#line 1503 "utilities/type.bas"
-_SUB_APPENDDYNUDTDESCFREEAT_STRING_INDEX_EXPR=qbs_new_cmem(oldstr346_3->len,0);
-#line 1503 "utilities/type.bas"
-}else{
-#line 1503 "utilities/type.bas"
-_SUB_APPENDDYNUDTDESCFREEAT_STRING_INDEX_EXPR=qbs_new(oldstr346_3->len,0);
-#line 1503 "utilities/type.bas"
+qbs *_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_STRING_PAIR=NULL;
+#line 158 "utilities/type.bas"
+if (!_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_STRING_PAIR)_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_STRING_PAIR=qbs_new(0,0);
+#line 162 "utilities/type.bas"
+byte_element_struct *byte_element_346_3=NULL;
+#line 162 "utilities/type.bas"
+if (!byte_element_346_3){
+#line 162 "utilities/type.bas"
+if ((mem_static_pointer+=12)<mem_static_limit) byte_element_346_3=(byte_element_struct*)(mem_static_pointer-12); else byte_element_346_3=(byte_element_struct*)mem_static_malloc(12);
+#line 162 "utilities/type.bas"
 }
-#line 1503 "utilities/type.bas"
-memcpy(_SUB_APPENDDYNUDTDESCFREEAT_STRING_INDEX_EXPR->chr,oldstr346_3->chr,oldstr346_3->len);
-#line 1503 "utilities/type.bas"
+int32 *_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_COMMA_POS=NULL;
+#line 165 "utilities/type.bas"
+if(_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_COMMA_POS==NULL){
+#line 165 "utilities/type.bas"
+_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_COMMA_POS=(int32*)mem_static_malloc(4);
+#line 165 "utilities/type.bas"
+*_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_COMMA_POS=0;
+#line 165 "utilities/type.bas"
 }
-#line 1503 "utilities/type.bas"
-qbs*oldstr346_4=NULL;
-#line 1503 "utilities/type.bas"
-if(_SUB_APPENDDYNUDTDESCFREEAT_STRING_ACC->tmp||_SUB_APPENDDYNUDTDESCFREEAT_STRING_ACC->fixed||_SUB_APPENDDYNUDTDESCFREEAT_STRING_ACC->readonly){
-#line 1503 "utilities/type.bas"
-oldstr346_4=_SUB_APPENDDYNUDTDESCFREEAT_STRING_ACC;
-#line 1503 "utilities/type.bas"
-if (oldstr346_4->cmem_descriptor){
-#line 1503 "utilities/type.bas"
-_SUB_APPENDDYNUDTDESCFREEAT_STRING_ACC=qbs_new_cmem(oldstr346_4->len,0);
-#line 1503 "utilities/type.bas"
-}else{
-#line 1503 "utilities/type.bas"
-_SUB_APPENDDYNUDTDESCFREEAT_STRING_ACC=qbs_new(oldstr346_4->len,0);
-#line 1503 "utilities/type.bas"
-}
-#line 1503 "utilities/type.bas"
-memcpy(_SUB_APPENDDYNUDTDESCFREEAT_STRING_ACC->chr,oldstr346_4->chr,oldstr346_4->len);
-#line 1503 "utilities/type.bas"
-}
-#line 1504 "utilities/type.bas"
-int32 pass346_5;

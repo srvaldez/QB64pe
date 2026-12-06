@@ -1,40 +1,9 @@
-int16 *_FUNC_ISGENERATEDFILENAME_INTEGER_ISGENERATEDFILENAME=NULL;
-#line 330 "emit/split_units.bas"
-if(_FUNC_ISGENERATEDFILENAME_INTEGER_ISGENERATEDFILENAME==NULL){
-#line 330 "emit/split_units.bas"
-_FUNC_ISGENERATEDFILENAME_INTEGER_ISGENERATEDFILENAME=(int16*)mem_static_malloc(2);
-#line 330 "emit/split_units.bas"
-*_FUNC_ISGENERATEDFILENAME_INTEGER_ISGENERATEDFILENAME=0;
-#line 330 "emit/split_units.bas"
-}
-#line 330 "emit/split_units.bas"
-qbs*oldstr418_1=NULL;
-#line 330 "emit/split_units.bas"
-if(_FUNC_ISGENERATEDFILENAME_STRING_F->tmp||_FUNC_ISGENERATEDFILENAME_STRING_F->fixed||_FUNC_ISGENERATEDFILENAME_STRING_F->readonly){
-#line 330 "emit/split_units.bas"
-oldstr418_1=_FUNC_ISGENERATEDFILENAME_STRING_F;
-#line 330 "emit/split_units.bas"
-if (oldstr418_1->cmem_descriptor){
-#line 330 "emit/split_units.bas"
-_FUNC_ISGENERATEDFILENAME_STRING_F=qbs_new_cmem(oldstr418_1->len,0);
-#line 330 "emit/split_units.bas"
-}else{
-#line 330 "emit/split_units.bas"
-_FUNC_ISGENERATEDFILENAME_STRING_F=qbs_new(oldstr418_1->len,0);
-#line 330 "emit/split_units.bas"
-}
-#line 330 "emit/split_units.bas"
-memcpy(_FUNC_ISGENERATEDFILENAME_STRING_F->chr,oldstr418_1->chr,oldstr418_1->len);
-#line 330 "emit/split_units.bas"
-}
-qbs *_FUNC_ISGENERATEDFILENAME_STRING_N=NULL;
-#line 331 "emit/split_units.bas"
-if (!_FUNC_ISGENERATEDFILENAME_STRING_N)_FUNC_ISGENERATEDFILENAME_STRING_N=qbs_new(0,0);
-#line 337 "emit/split_units.bas"
-byte_element_struct *byte_element_418_2=NULL;
-#line 337 "emit/split_units.bas"
-if (!byte_element_418_2){
-#line 337 "emit/split_units.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_418_2=(byte_element_struct*)(mem_static_pointer-12); else byte_element_418_2=(byte_element_struct*)mem_static_malloc(12);
-#line 337 "emit/split_units.bas"
+int8 *_FUNC_TYPE_ISINTEGRAL_BYTE_TYPE_ISINTEGRAL=NULL;
+#line 2295 "utilities/type.bas"
+if(_FUNC_TYPE_ISINTEGRAL_BYTE_TYPE_ISINTEGRAL==NULL){
+#line 2295 "utilities/type.bas"
+_FUNC_TYPE_ISINTEGRAL_BYTE_TYPE_ISINTEGRAL=(int8*)mem_static_malloc(1);
+#line 2295 "utilities/type.bas"
+*_FUNC_TYPE_ISINTEGRAL_BYTE_TYPE_ISINTEGRAL=0;
+#line 2295 "utilities/type.bas"
 }

@@ -1,110 +1,85 @@
-int16 *_FUNC_EMBEDMANLOAD_INTEGER_EMBEDMANLOAD=NULL;
-#line 266 "emit/embed.bas"
-if(_FUNC_EMBEDMANLOAD_INTEGER_EMBEDMANLOAD==NULL){
-#line 266 "emit/embed.bas"
-_FUNC_EMBEDMANLOAD_INTEGER_EMBEDMANLOAD=(int16*)mem_static_malloc(2);
-#line 266 "emit/embed.bas"
-*_FUNC_EMBEDMANLOAD_INTEGER_EMBEDMANLOAD=0;
-#line 266 "emit/embed.bas"
+#line 1898 "utilities/type.bas"
+qbs*oldstr400_1=NULL;
+#line 1898 "utilities/type.bas"
+if(_SUB_APPENDARRAYUDTVAROP_STRING_N->tmp||_SUB_APPENDARRAYUDTVAROP_STRING_N->fixed||_SUB_APPENDARRAYUDTVAROP_STRING_N->readonly){
+#line 1898 "utilities/type.bas"
+oldstr400_1=_SUB_APPENDARRAYUDTVAROP_STRING_N;
+#line 1898 "utilities/type.bas"
+if (oldstr400_1->cmem_descriptor){
+#line 1898 "utilities/type.bas"
+_SUB_APPENDARRAYUDTVAROP_STRING_N=qbs_new_cmem(oldstr400_1->len,0);
+#line 1898 "utilities/type.bas"
+}else{
+#line 1898 "utilities/type.bas"
+_SUB_APPENDARRAYUDTVAROP_STRING_N=qbs_new(oldstr400_1->len,0);
+#line 1898 "utilities/type.bas"
 }
-int16 *_FUNC_EMBEDMANLOAD_INTEGER_FF=NULL;
-#line 267 "emit/embed.bas"
-if(_FUNC_EMBEDMANLOAD_INTEGER_FF==NULL){
-#line 267 "emit/embed.bas"
-_FUNC_EMBEDMANLOAD_INTEGER_FF=(int16*)mem_static_malloc(2);
-#line 267 "emit/embed.bas"
-*_FUNC_EMBEDMANLOAD_INTEGER_FF=0;
-#line 267 "emit/embed.bas"
+#line 1898 "utilities/type.bas"
+memcpy(_SUB_APPENDARRAYUDTVAROP_STRING_N->chr,oldstr400_1->chr,oldstr400_1->len);
+#line 1898 "utilities/type.bas"
 }
-qbs *_FUNC_EMBEDMANLOAD_STRING_SPEC=NULL;
-#line 267 "emit/embed.bas"
-if (!_FUNC_EMBEDMANLOAD_STRING_SPEC)_FUNC_EMBEDMANLOAD_STRING_SPEC=qbs_new(0,0);
-qbs *_FUNC_EMBEDMANLOAD_STRING_LN=NULL;
-#line 267 "emit/embed.bas"
-if (!_FUNC_EMBEDMANLOAD_STRING_LN)_FUNC_EMBEDMANLOAD_STRING_LN=qbs_new(0,0);
-int32 *_FUNC_EMBEDMANLOAD_LONG_FP=NULL;
-#line 267 "emit/embed.bas"
-if(_FUNC_EMBEDMANLOAD_LONG_FP==NULL){
-#line 267 "emit/embed.bas"
-_FUNC_EMBEDMANLOAD_LONG_FP=(int32*)mem_static_malloc(4);
-#line 267 "emit/embed.bas"
-*_FUNC_EMBEDMANLOAD_LONG_FP=0;
-#line 267 "emit/embed.bas"
+#line 1898 "utilities/type.bas"
+qbs*oldstr400_2=NULL;
+#line 1898 "utilities/type.bas"
+if(_SUB_APPENDARRAYUDTVAROP_STRING_ROOT_EXPR->tmp||_SUB_APPENDARRAYUDTVAROP_STRING_ROOT_EXPR->fixed||_SUB_APPENDARRAYUDTVAROP_STRING_ROOT_EXPR->readonly){
+#line 1898 "utilities/type.bas"
+oldstr400_2=_SUB_APPENDARRAYUDTVAROP_STRING_ROOT_EXPR;
+#line 1898 "utilities/type.bas"
+if (oldstr400_2->cmem_descriptor){
+#line 1898 "utilities/type.bas"
+_SUB_APPENDARRAYUDTVAROP_STRING_ROOT_EXPR=qbs_new_cmem(oldstr400_2->len,0);
+#line 1898 "utilities/type.bas"
+}else{
+#line 1898 "utilities/type.bas"
+_SUB_APPENDARRAYUDTVAROP_STRING_ROOT_EXPR=qbs_new(oldstr400_2->len,0);
+#line 1898 "utilities/type.bas"
 }
-qbs *_FUNC_EMBEDMANLOAD_STRING_F1=NULL;
-#line 267 "emit/embed.bas"
-if (!_FUNC_EMBEDMANLOAD_STRING_F1)_FUNC_EMBEDMANLOAD_STRING_F1=qbs_new(0,0);
-qbs *_FUNC_EMBEDMANLOAD_STRING_F2=NULL;
-#line 267 "emit/embed.bas"
-if (!_FUNC_EMBEDMANLOAD_STRING_F2)_FUNC_EMBEDMANLOAD_STRING_F2=qbs_new(0,0);
-qbs *_FUNC_EMBEDMANLOAD_STRING_F3=NULL;
-#line 267 "emit/embed.bas"
-if (!_FUNC_EMBEDMANLOAD_STRING_F3)_FUNC_EMBEDMANLOAD_STRING_F3=qbs_new(0,0);
-qbs *_FUNC_EMBEDMANLOAD_STRING_F4=NULL;
-#line 267 "emit/embed.bas"
-if (!_FUNC_EMBEDMANLOAD_STRING_F4)_FUNC_EMBEDMANLOAD_STRING_F4=qbs_new(0,0);
-qbs *_FUNC_EMBEDMANLOAD_STRING_F5=NULL;
-#line 267 "emit/embed.bas"
-if (!_FUNC_EMBEDMANLOAD_STRING_F5)_FUNC_EMBEDMANLOAD_STRING_F5=qbs_new(0,0);
-qbs *_FUNC_EMBEDMANLOAD_STRING_REST=NULL;
-#line 267 "emit/embed.bas"
-if (!_FUNC_EMBEDMANLOAD_STRING_REST)_FUNC_EMBEDMANLOAD_STRING_REST=qbs_new(0,0);
-int64 *_FUNC_EMBEDMANLOAD_INTEGER64_SZ=NULL;
-#line 268 "emit/embed.bas"
-if(_FUNC_EMBEDMANLOAD_INTEGER64_SZ==NULL){
-#line 268 "emit/embed.bas"
-_FUNC_EMBEDMANLOAD_INTEGER64_SZ=(int64*)mem_static_malloc(8);
-#line 268 "emit/embed.bas"
-*_FUNC_EMBEDMANLOAD_INTEGER64_SZ=0;
-#line 268 "emit/embed.bas"
+#line 1898 "utilities/type.bas"
+memcpy(_SUB_APPENDARRAYUDTVAROP_STRING_ROOT_EXPR->chr,oldstr400_2->chr,oldstr400_2->len);
+#line 1898 "utilities/type.bas"
 }
-int64 *_FUNC_EMBEDMANLOAD_INTEGER64_MT=NULL;
-#line 268 "emit/embed.bas"
-if(_FUNC_EMBEDMANLOAD_INTEGER64_MT==NULL){
-#line 268 "emit/embed.bas"
-_FUNC_EMBEDMANLOAD_INTEGER64_MT=(int64*)mem_static_malloc(8);
-#line 268 "emit/embed.bas"
-*_FUNC_EMBEDMANLOAD_INTEGER64_MT=0;
-#line 268 "emit/embed.bas"
+#line 1898 "utilities/type.bas"
+qbs*oldstr400_3=NULL;
+#line 1898 "utilities/type.bas"
+if(_SUB_APPENDARRAYUDTVAROP_STRING_BYTESPERELEMENT->tmp||_SUB_APPENDARRAYUDTVAROP_STRING_BYTESPERELEMENT->fixed||_SUB_APPENDARRAYUDTVAROP_STRING_BYTESPERELEMENT->readonly){
+#line 1898 "utilities/type.bas"
+oldstr400_3=_SUB_APPENDARRAYUDTVAROP_STRING_BYTESPERELEMENT;
+#line 1898 "utilities/type.bas"
+if (oldstr400_3->cmem_descriptor){
+#line 1898 "utilities/type.bas"
+_SUB_APPENDARRAYUDTVAROP_STRING_BYTESPERELEMENT=qbs_new_cmem(oldstr400_3->len,0);
+#line 1898 "utilities/type.bas"
+}else{
+#line 1898 "utilities/type.bas"
+_SUB_APPENDARRAYUDTVAROP_STRING_BYTESPERELEMENT=qbs_new(oldstr400_3->len,0);
+#line 1898 "utilities/type.bas"
 }
-int8 *_FUNC_EMBEDMANLOAD_BYTE_PK=NULL;
-#line 268 "emit/embed.bas"
-if(_FUNC_EMBEDMANLOAD_BYTE_PK==NULL){
-#line 268 "emit/embed.bas"
-_FUNC_EMBEDMANLOAD_BYTE_PK=(int8*)mem_static_malloc(1);
-#line 268 "emit/embed.bas"
-*_FUNC_EMBEDMANLOAD_BYTE_PK=0;
-#line 268 "emit/embed.bas"
+#line 1898 "utilities/type.bas"
+memcpy(_SUB_APPENDARRAYUDTVAROP_STRING_BYTESPERELEMENT->chr,oldstr400_3->chr,oldstr400_3->len);
+#line 1898 "utilities/type.bas"
 }
-#line 274 "emit/embed.bas"
-byte_element_struct *byte_element_400_1=NULL;
-#line 274 "emit/embed.bas"
-if (!byte_element_400_1){
-#line 274 "emit/embed.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_400_1=(byte_element_struct*)(mem_static_pointer-12); else byte_element_400_1=(byte_element_struct*)mem_static_malloc(12);
-#line 274 "emit/embed.bas"
+#line 1898 "utilities/type.bas"
+qbs*oldstr400_4=NULL;
+#line 1898 "utilities/type.bas"
+if(_SUB_APPENDARRAYUDTVAROP_STRING_ACC->tmp||_SUB_APPENDARRAYUDTVAROP_STRING_ACC->fixed||_SUB_APPENDARRAYUDTVAROP_STRING_ACC->readonly){
+#line 1898 "utilities/type.bas"
+oldstr400_4=_SUB_APPENDARRAYUDTVAROP_STRING_ACC;
+#line 1898 "utilities/type.bas"
+if (oldstr400_4->cmem_descriptor){
+#line 1898 "utilities/type.bas"
+_SUB_APPENDARRAYUDTVAROP_STRING_ACC=qbs_new_cmem(oldstr400_4->len,0);
+#line 1898 "utilities/type.bas"
+}else{
+#line 1898 "utilities/type.bas"
+_SUB_APPENDARRAYUDTVAROP_STRING_ACC=qbs_new(oldstr400_4->len,0);
+#line 1898 "utilities/type.bas"
 }
-#line 301 "emit/embed.bas"
-byte_element_struct *byte_element_400_5=NULL;
-#line 301 "emit/embed.bas"
-if (!byte_element_400_5){
-#line 301 "emit/embed.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_400_5=(byte_element_struct*)(mem_static_pointer-12); else byte_element_400_5=(byte_element_struct*)mem_static_malloc(12);
-#line 301 "emit/embed.bas"
+#line 1898 "utilities/type.bas"
+memcpy(_SUB_APPENDARRAYUDTVAROP_STRING_ACC->chr,oldstr400_4->chr,oldstr400_4->len);
+#line 1898 "utilities/type.bas"
 }
-#line 301 "emit/embed.bas"
-byte_element_struct *byte_element_400_6=NULL;
-#line 301 "emit/embed.bas"
-if (!byte_element_400_6){
-#line 301 "emit/embed.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_400_6=(byte_element_struct*)(mem_static_pointer-12); else byte_element_400_6=(byte_element_struct*)mem_static_malloc(12);
-#line 301 "emit/embed.bas"
-}
-#line 301 "emit/embed.bas"
-byte_element_struct *byte_element_400_7=NULL;
-#line 301 "emit/embed.bas"
-if (!byte_element_400_7){
-#line 301 "emit/embed.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_400_7=(byte_element_struct*)(mem_static_pointer-12); else byte_element_400_7=(byte_element_struct*)mem_static_malloc(12);
-#line 301 "emit/embed.bas"
-}
+qbs *_SUB_APPENDARRAYUDTVAROP_STRING_BASE_ADDR=NULL;
+#line 1899 "utilities/type.bas"
+if (!_SUB_APPENDARRAYUDTVAROP_STRING_BASE_ADDR)_SUB_APPENDARRAYUDTVAROP_STRING_BASE_ADDR=qbs_new(0,0);
+#line 1902 "utilities/type.bas"
+int32 pass400_5;

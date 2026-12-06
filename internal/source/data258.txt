@@ -1,11 +1,9 @@
-qbs *_FUNC_DEBUGPATHBASE_STRING_DEBUGPATHBASE=NULL;
-#line 304 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if (!_FUNC_DEBUGPATHBASE_STRING_DEBUGPATHBASE)_FUNC_DEBUGPATHBASE_STRING_DEBUGPATHBASE=qbs_new(0,0);
-#line 305 "utilities/s-buffer/sb_qb64pe_extension.bm"
-byte_element_struct *byte_element_258_1=NULL;
-#line 305 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if (!byte_element_258_1){
-#line 305 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_258_1=(byte_element_struct*)(mem_static_pointer-12); else byte_element_258_1=(byte_element_struct*)mem_static_malloc(12);
-#line 305 "utilities/s-buffer/sb_qb64pe_extension.bm"
+int8 *_FUNC_INIISERROR_BYTE_INIISERROR=NULL;
+#line 932 "utilities/ini-manager/ini.bm"
+if(_FUNC_INIISERROR_BYTE_INIISERROR==NULL){
+#line 932 "utilities/ini-manager/ini.bm"
+_FUNC_INIISERROR_BYTE_INIISERROR=(int8*)mem_static_malloc(1);
+#line 932 "utilities/ini-manager/ini.bm"
+*_FUNC_INIISERROR_BYTE_INIISERROR=0;
+#line 932 "utilities/ini-manager/ini.bm"
 }

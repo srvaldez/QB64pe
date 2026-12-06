@@ -1,66 +1,60 @@
-#line 1340 "utilities/type.bas"
-void SUB_APPENDDYNUDTDESCINIT(qbs*_SUB_APPENDDYNUDTDESCINIT_STRING_N,int32*_SUB_APPENDDYNUDTDESCINIT_LONG_UDT_INDEX,int32*_SUB_APPENDDYNUDTDESCINIT_LONG_ROOT_OFFSET,qbs*_SUB_APPENDDYNUDTDESCINIT_STRING_BYTESPERELEMENT,qbs*_SUB_APPENDDYNUDTDESCINIT_STRING_ACC,int32*_SUB_APPENDDYNUDTDESCINIT_LONG_LAYOUT_MODE){
-#line 1340 "utilities/type.bas"
+#line 16 "utilities/statevars.bas"
+void SUB_SETRCSTATEVAR(void*_SUB_SETRCSTATEVAR_UDT_STVAR,int8*_SUB_SETRCSTATEVAR_BYTE_SETVAL){
+#line 16 "utilities/statevars.bas"
 qbs *tqbs;
-#line 1340 "utilities/type.bas"
+#line 16 "utilities/statevars.bas"
 ptrszint tmp_long;
-#line 1340 "utilities/type.bas"
+#line 16 "utilities/statevars.bas"
 int32 tmp_fileno;
-#line 1340 "utilities/type.bas"
+#line 16 "utilities/statevars.bas"
 uint32 qbs_tmp_base=qbs_tmp_list_nexti;
-#line 1340 "utilities/type.bas"
+#line 16 "utilities/statevars.bas"
 uint8 *tmp_mem_static_pointer=mem_static_pointer;
-#line 1340 "utilities/type.bas"
+#line 16 "utilities/statevars.bas"
 uint32 tmp_cmem_sp=cmem_sp;
-#line 1340 "utilities/type.bas"
+#line 16 "utilities/statevars.bas"
 #include "data341.txt"
-#line 1340 "utilities/type.bas"
+#line 16 "utilities/statevars.bas"
 mem_lock *sf_mem_lock;
-#line 1340 "utilities/type.bas"
+#line 16 "utilities/statevars.bas"
 new_mem_lock();
-#line 1340 "utilities/type.bas"
+#line 16 "utilities/statevars.bas"
 sf_mem_lock=mem_lock_tmp;
-#line 1340 "utilities/type.bas"
+#line 16 "utilities/statevars.bas"
 sf_mem_lock->type=3;
-#line 1340 "utilities/type.bas"
+#line 16 "utilities/statevars.bas"
 libqb_check_stack();
-#line 1340 "utilities/type.bas"
+#line 16 "utilities/statevars.bas"
 if (is_error_pending()) goto exit_subfunc;
-#line 1341 "utilities/type.bas"
-S_341_1:;
-#line 1341 "utilities/type.bas"
-if ((((int16*)(__ARRAY_INTEGER_UDTXVARIABLE[0]))[array_check((*_SUB_APPENDDYNUDTDESCINIT_LONG_UDT_INDEX)-__ARRAY_INTEGER_UDTXVARIABLE[4],__ARRAY_INTEGER_UDTXVARIABLE[5])])||is_error_pending()){
-#line 1341 "utilities/type.bas"
-if(qbevent){evnt(30087,1341,"type.bas");if(r)goto S_341_1;}
-#line 1342 "utilities/type.bas"
+#line 17 "utilities/statevars.bas"
 do{
-#line 1342 "utilities/type.bas"
-SUB_APPENDDYNUDTOWNINITAT(qbs_add(qbs_add(qbs_new_txt_len("(void*)",7),_SUB_APPENDDYNUDTDESCINIT_STRING_N),qbs_new_txt_len("[0]",3)),_SUB_APPENDDYNUDTDESCINIT_LONG_UDT_INDEX,_SUB_APPENDDYNUDTDESCINIT_LONG_ROOT_OFFSET,_SUB_APPENDDYNUDTDESCINIT_STRING_BYTESPERELEMENT,qbs_new_txt_len("tmp_long",8),_SUB_APPENDDYNUDTDESCINIT_STRING_ACC,_SUB_APPENDDYNUDTDESCINIT_LONG_LAYOUT_MODE);
-#line 1342 "utilities/type.bas"
-qbs_cleanup(qbs_tmp_base,0);
-#line 1342 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,1342,"type.bas");}while(r);
-#line 1343 "utilities/type.bas"
-}else{
-#line 1344 "utilities/type.bas"
+#line 17 "utilities/statevars.bas"
+*(int8*)(((char*)_SUB_SETRCSTATEVAR_UDT_STVAR)+((0+0)))=*_SUB_SETRCSTATEVAR_BYTE_SETVAL;
+#line 17 "utilities/statevars.bas"
+if(!qbevent)break;evnt(30474,17,"statevars.bas");}while(r);
+#line 18 "utilities/statevars.bas"
+S_341_2:;
+#line 18 "utilities/statevars.bas"
+if (((-(*(int8*)(((char*)_SUB_SETRCSTATEVAR_UDT_STVAR)+((0+1)))!=*(int8*)(((char*)_SUB_SETRCSTATEVAR_UDT_STVAR)+((0+0)))))&(-(*(int8*)(((char*)_SUB_SETRCSTATEVAR_UDT_STVAR)+((0+2)))== 0ll )))||is_error_pending()){
+#line 18 "utilities/statevars.bas"
+if(qbevent){evnt(30474,18,"statevars.bas");if(r)goto S_341_2;}
+#line 19 "utilities/statevars.bas"
 do{
-#line 1344 "utilities/type.bas"
-SUB_APPENDDYNUDTDESCINITAT(qbs_add(_SUB_APPENDDYNUDTDESCINIT_STRING_N,qbs_new_txt_len("[0]",3)),_SUB_APPENDDYNUDTDESCINIT_LONG_UDT_INDEX,_SUB_APPENDDYNUDTDESCINIT_LONG_ROOT_OFFSET,_SUB_APPENDDYNUDTDESCINIT_STRING_BYTESPERELEMENT,qbs_new_txt_len("tmp_long",8),_SUB_APPENDDYNUDTDESCINIT_STRING_ACC,_SUB_APPENDDYNUDTDESCINIT_LONG_LAYOUT_MODE);
-#line 1344 "utilities/type.bas"
-qbs_cleanup(qbs_tmp_base,0);
-#line 1344 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,1344,"type.bas");}while(r);
-#line 1345 "utilities/type.bas"
+#line 19 "utilities/statevars.bas"
+*__INTEGER_RECOMPILE= 1 ;
+#line 19 "utilities/statevars.bas"
+if(!qbevent)break;evnt(30474,19,"statevars.bas");}while(r);
+#line 20 "utilities/statevars.bas"
 }
-#line 1346 "utilities/type.bas"
+#line 21 "utilities/statevars.bas"
 exit_subfunc:;
-#line 1346 "utilities/type.bas"
+#line 21 "utilities/statevars.bas"
 free_mem_lock(sf_mem_lock);
-#line 1346 "utilities/type.bas"
+#line 21 "utilities/statevars.bas"
 #include "free341.txt"
-#line 1346 "utilities/type.bas"
+#line 21 "utilities/statevars.bas"
 if ((tmp_mem_static_pointer>=mem_static)&&(tmp_mem_static_pointer<=mem_static_limit)) mem_static_pointer=tmp_mem_static_pointer; else mem_static_pointer=mem_static;
-#line 1346 "utilities/type.bas"
+#line 21 "utilities/statevars.bas"
 cmem_sp=tmp_cmem_sp;
-#line 1346 "utilities/type.bas"
+#line 21 "utilities/statevars.bas"
 }

@@ -1,9 +1,102 @@
-int8 *_FUNC_TYPE_ISUNSIGNED_BYTE_TYPE_ISUNSIGNED=NULL;
-#line 2291 "utilities/type.bas"
-if(_FUNC_TYPE_ISUNSIGNED_BYTE_TYPE_ISUNSIGNED==NULL){
-#line 2291 "utilities/type.bas"
-_FUNC_TYPE_ISUNSIGNED_BYTE_TYPE_ISUNSIGNED=(int8*)mem_static_malloc(1);
-#line 2291 "utilities/type.bas"
-*_FUNC_TYPE_ISUNSIGNED_BYTE_TYPE_ISUNSIGNED=0;
-#line 2291 "utilities/type.bas"
+#line 1357 "utilities/type.bas"
+qbs*oldstr380_1=NULL;
+#line 1357 "utilities/type.bas"
+if(_SUB_APPENDDYNUDTDESCINITEX_STRING_DATA_EXPR->tmp||_SUB_APPENDDYNUDTDESCINITEX_STRING_DATA_EXPR->fixed||_SUB_APPENDDYNUDTDESCINITEX_STRING_DATA_EXPR->readonly){
+#line 1357 "utilities/type.bas"
+oldstr380_1=_SUB_APPENDDYNUDTDESCINITEX_STRING_DATA_EXPR;
+#line 1357 "utilities/type.bas"
+if (oldstr380_1->cmem_descriptor){
+#line 1357 "utilities/type.bas"
+_SUB_APPENDDYNUDTDESCINITEX_STRING_DATA_EXPR=qbs_new_cmem(oldstr380_1->len,0);
+#line 1357 "utilities/type.bas"
+}else{
+#line 1357 "utilities/type.bas"
+_SUB_APPENDDYNUDTDESCINITEX_STRING_DATA_EXPR=qbs_new(oldstr380_1->len,0);
+#line 1357 "utilities/type.bas"
 }
+#line 1357 "utilities/type.bas"
+memcpy(_SUB_APPENDDYNUDTDESCINITEX_STRING_DATA_EXPR->chr,oldstr380_1->chr,oldstr380_1->len);
+#line 1357 "utilities/type.bas"
+}
+#line 1357 "utilities/type.bas"
+qbs*oldstr380_2=NULL;
+#line 1357 "utilities/type.bas"
+if(_SUB_APPENDDYNUDTDESCINITEX_STRING_ROOT_EXPR->tmp||_SUB_APPENDDYNUDTDESCINITEX_STRING_ROOT_EXPR->fixed||_SUB_APPENDDYNUDTDESCINITEX_STRING_ROOT_EXPR->readonly){
+#line 1357 "utilities/type.bas"
+oldstr380_2=_SUB_APPENDDYNUDTDESCINITEX_STRING_ROOT_EXPR;
+#line 1357 "utilities/type.bas"
+if (oldstr380_2->cmem_descriptor){
+#line 1357 "utilities/type.bas"
+_SUB_APPENDDYNUDTDESCINITEX_STRING_ROOT_EXPR=qbs_new_cmem(oldstr380_2->len,0);
+#line 1357 "utilities/type.bas"
+}else{
+#line 1357 "utilities/type.bas"
+_SUB_APPENDDYNUDTDESCINITEX_STRING_ROOT_EXPR=qbs_new(oldstr380_2->len,0);
+#line 1357 "utilities/type.bas"
+}
+#line 1357 "utilities/type.bas"
+memcpy(_SUB_APPENDDYNUDTDESCINITEX_STRING_ROOT_EXPR->chr,oldstr380_2->chr,oldstr380_2->len);
+#line 1357 "utilities/type.bas"
+}
+#line 1357 "utilities/type.bas"
+qbs*oldstr380_3=NULL;
+#line 1357 "utilities/type.bas"
+if(_SUB_APPENDDYNUDTDESCINITEX_STRING_BYTESPERELEMENT->tmp||_SUB_APPENDDYNUDTDESCINITEX_STRING_BYTESPERELEMENT->fixed||_SUB_APPENDDYNUDTDESCINITEX_STRING_BYTESPERELEMENT->readonly){
+#line 1357 "utilities/type.bas"
+oldstr380_3=_SUB_APPENDDYNUDTDESCINITEX_STRING_BYTESPERELEMENT;
+#line 1357 "utilities/type.bas"
+if (oldstr380_3->cmem_descriptor){
+#line 1357 "utilities/type.bas"
+_SUB_APPENDDYNUDTDESCINITEX_STRING_BYTESPERELEMENT=qbs_new_cmem(oldstr380_3->len,0);
+#line 1357 "utilities/type.bas"
+}else{
+#line 1357 "utilities/type.bas"
+_SUB_APPENDDYNUDTDESCINITEX_STRING_BYTESPERELEMENT=qbs_new(oldstr380_3->len,0);
+#line 1357 "utilities/type.bas"
+}
+#line 1357 "utilities/type.bas"
+memcpy(_SUB_APPENDDYNUDTDESCINITEX_STRING_BYTESPERELEMENT->chr,oldstr380_3->chr,oldstr380_3->len);
+#line 1357 "utilities/type.bas"
+}
+#line 1357 "utilities/type.bas"
+qbs*oldstr380_4=NULL;
+#line 1357 "utilities/type.bas"
+if(_SUB_APPENDDYNUDTDESCINITEX_STRING_INDEX_EXPR->tmp||_SUB_APPENDDYNUDTDESCINITEX_STRING_INDEX_EXPR->fixed||_SUB_APPENDDYNUDTDESCINITEX_STRING_INDEX_EXPR->readonly){
+#line 1357 "utilities/type.bas"
+oldstr380_4=_SUB_APPENDDYNUDTDESCINITEX_STRING_INDEX_EXPR;
+#line 1357 "utilities/type.bas"
+if (oldstr380_4->cmem_descriptor){
+#line 1357 "utilities/type.bas"
+_SUB_APPENDDYNUDTDESCINITEX_STRING_INDEX_EXPR=qbs_new_cmem(oldstr380_4->len,0);
+#line 1357 "utilities/type.bas"
+}else{
+#line 1357 "utilities/type.bas"
+_SUB_APPENDDYNUDTDESCINITEX_STRING_INDEX_EXPR=qbs_new(oldstr380_4->len,0);
+#line 1357 "utilities/type.bas"
+}
+#line 1357 "utilities/type.bas"
+memcpy(_SUB_APPENDDYNUDTDESCINITEX_STRING_INDEX_EXPR->chr,oldstr380_4->chr,oldstr380_4->len);
+#line 1357 "utilities/type.bas"
+}
+#line 1357 "utilities/type.bas"
+qbs*oldstr380_5=NULL;
+#line 1357 "utilities/type.bas"
+if(_SUB_APPENDDYNUDTDESCINITEX_STRING_ACC->tmp||_SUB_APPENDDYNUDTDESCINITEX_STRING_ACC->fixed||_SUB_APPENDDYNUDTDESCINITEX_STRING_ACC->readonly){
+#line 1357 "utilities/type.bas"
+oldstr380_5=_SUB_APPENDDYNUDTDESCINITEX_STRING_ACC;
+#line 1357 "utilities/type.bas"
+if (oldstr380_5->cmem_descriptor){
+#line 1357 "utilities/type.bas"
+_SUB_APPENDDYNUDTDESCINITEX_STRING_ACC=qbs_new_cmem(oldstr380_5->len,0);
+#line 1357 "utilities/type.bas"
+}else{
+#line 1357 "utilities/type.bas"
+_SUB_APPENDDYNUDTDESCINITEX_STRING_ACC=qbs_new(oldstr380_5->len,0);
+#line 1357 "utilities/type.bas"
+}
+#line 1357 "utilities/type.bas"
+memcpy(_SUB_APPENDDYNUDTDESCINITEX_STRING_ACC->chr,oldstr380_5->chr,oldstr380_5->len);
+#line 1357 "utilities/type.bas"
+}
+#line 1358 "utilities/type.bas"
+int32 pass380_6;

@@ -1,43 +1,36 @@
-qbs *_FUNC_REMOVESYMBOL_STRING_REMOVESYMBOL=NULL;
-#line 722 "utilities/type.bas"
-if (!_FUNC_REMOVESYMBOL_STRING_REMOVESYMBOL)_FUNC_REMOVESYMBOL_STRING_REMOVESYMBOL=qbs_new(0,0);
-#line 722 "utilities/type.bas"
+int32 *_FUNC_NUMERIC_LONG_NUMERIC=NULL;
+#line 682 "utilities/const_eval.bas"
+if(_FUNC_NUMERIC_LONG_NUMERIC==NULL){
+#line 682 "utilities/const_eval.bas"
+_FUNC_NUMERIC_LONG_NUMERIC=(int32*)mem_static_malloc(4);
+#line 682 "utilities/const_eval.bas"
+*_FUNC_NUMERIC_LONG_NUMERIC=0;
+#line 682 "utilities/const_eval.bas"
+}
+#line 682 "utilities/const_eval.bas"
 qbs*oldstr319_1=NULL;
-#line 722 "utilities/type.bas"
-if(_FUNC_REMOVESYMBOL_STRING_VARNAME->tmp||_FUNC_REMOVESYMBOL_STRING_VARNAME->fixed||_FUNC_REMOVESYMBOL_STRING_VARNAME->readonly){
-#line 722 "utilities/type.bas"
-oldstr319_1=_FUNC_REMOVESYMBOL_STRING_VARNAME;
-#line 722 "utilities/type.bas"
+#line 682 "utilities/const_eval.bas"
+if(_FUNC_NUMERIC_STRING_EXP->tmp||_FUNC_NUMERIC_STRING_EXP->fixed||_FUNC_NUMERIC_STRING_EXP->readonly){
+#line 682 "utilities/const_eval.bas"
+oldstr319_1=_FUNC_NUMERIC_STRING_EXP;
+#line 682 "utilities/const_eval.bas"
 if (oldstr319_1->cmem_descriptor){
-#line 722 "utilities/type.bas"
-_FUNC_REMOVESYMBOL_STRING_VARNAME=qbs_new_cmem(oldstr319_1->len,0);
-#line 722 "utilities/type.bas"
+#line 682 "utilities/const_eval.bas"
+_FUNC_NUMERIC_STRING_EXP=qbs_new_cmem(oldstr319_1->len,0);
+#line 682 "utilities/const_eval.bas"
 }else{
-#line 722 "utilities/type.bas"
-_FUNC_REMOVESYMBOL_STRING_VARNAME=qbs_new(oldstr319_1->len,0);
-#line 722 "utilities/type.bas"
+#line 682 "utilities/const_eval.bas"
+_FUNC_NUMERIC_STRING_EXP=qbs_new(oldstr319_1->len,0);
+#line 682 "utilities/const_eval.bas"
 }
-#line 722 "utilities/type.bas"
-memcpy(_FUNC_REMOVESYMBOL_STRING_VARNAME->chr,oldstr319_1->chr,oldstr319_1->len);
-#line 722 "utilities/type.bas"
+#line 682 "utilities/const_eval.bas"
+memcpy(_FUNC_NUMERIC_STRING_EXP->chr,oldstr319_1->chr,oldstr319_1->len);
+#line 682 "utilities/const_eval.bas"
 }
-int32 *_FUNC_REMOVESYMBOL_LONG_I=NULL;
-#line 723 "utilities/type.bas"
-if(_FUNC_REMOVESYMBOL_LONG_I==NULL){
-#line 723 "utilities/type.bas"
-_FUNC_REMOVESYMBOL_LONG_I=(int32*)mem_static_malloc(4);
-#line 723 "utilities/type.bas"
-*_FUNC_REMOVESYMBOL_LONG_I=0;
-#line 723 "utilities/type.bas"
-}
-qbs *_FUNC_REMOVESYMBOL_STRING_SYMBOL=NULL;
-#line 733 "utilities/type.bas"
-if (!_FUNC_REMOVESYMBOL_STRING_SYMBOL)_FUNC_REMOVESYMBOL_STRING_SYMBOL=qbs_new(0,0);
-#line 733 "utilities/type.bas"
-byte_element_struct *byte_element_319_2=NULL;
-#line 733 "utilities/type.bas"
-if (!byte_element_319_2){
-#line 733 "utilities/type.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_319_2=(byte_element_struct*)(mem_static_pointer-12); else byte_element_319_2=(byte_element_struct*)mem_static_malloc(12);
-#line 733 "utilities/type.bas"
-}
+qbs *_FUNC_NUMERIC_STRING_ELE=NULL;
+#line 684 "utilities/const_eval.bas"
+if (!_FUNC_NUMERIC_STRING_ELE)_FUNC_NUMERIC_STRING_ELE=qbs_new(0,0);
+#line 696 "utilities/const_eval.bas"
+int32 pass319_2;
+#line 696 "utilities/const_eval.bas"
+long double pass319_3;

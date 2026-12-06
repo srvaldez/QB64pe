@@ -1,33 +1,64 @@
-#line 46 "utilities/ini-manager/ini.bm"
-byte_element_struct *byte_element_213_1=NULL;
-#line 46 "utilities/ini-manager/ini.bm"
-if (!byte_element_213_1){
-#line 46 "utilities/ini-manager/ini.bm"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_213_1=(byte_element_struct*)(mem_static_pointer-12); else byte_element_213_1=(byte_element_struct*)mem_static_malloc(12);
-#line 46 "utilities/ini-manager/ini.bm"
+int32 *_FUNC_ELEMENTGETSTRINGVALUE_LONG_ELEMENTGETSTRINGVALUE=NULL;
+#line 564 "utilities/elements.bas"
+if(_FUNC_ELEMENTGETSTRINGVALUE_LONG_ELEMENTGETSTRINGVALUE==NULL){
+#line 564 "utilities/elements.bas"
+_FUNC_ELEMENTGETSTRINGVALUE_LONG_ELEMENTGETSTRINGVALUE=(int32*)mem_static_malloc(4);
+#line 564 "utilities/elements.bas"
+*_FUNC_ELEMENTGETSTRINGVALUE_LONG_ELEMENTGETSTRINGVALUE=0;
+#line 564 "utilities/elements.bas"
 }
-int16 *_SUB_INICOMMIT_INTEGER_FILENUM=NULL;
-#line 49 "utilities/ini-manager/ini.bm"
-if(_SUB_INICOMMIT_INTEGER_FILENUM==NULL){
-#line 49 "utilities/ini-manager/ini.bm"
-_SUB_INICOMMIT_INTEGER_FILENUM=(int16*)mem_static_malloc(2);
-#line 49 "utilities/ini-manager/ini.bm"
-*_SUB_INICOMMIT_INTEGER_FILENUM=0;
-#line 49 "utilities/ini-manager/ini.bm"
+#line 564 "utilities/elements.bas"
+qbs*oldstr213_1=NULL;
+#line 564 "utilities/elements.bas"
+if(_FUNC_ELEMENTGETSTRINGVALUE_STRING_ELE->tmp||_FUNC_ELEMENTGETSTRINGVALUE_STRING_ELE->fixed||_FUNC_ELEMENTGETSTRINGVALUE_STRING_ELE->readonly){
+#line 564 "utilities/elements.bas"
+oldstr213_1=_FUNC_ELEMENTGETSTRINGVALUE_STRING_ELE;
+#line 564 "utilities/elements.bas"
+if (oldstr213_1->cmem_descriptor){
+#line 564 "utilities/elements.bas"
+_FUNC_ELEMENTGETSTRINGVALUE_STRING_ELE=qbs_new_cmem(oldstr213_1->len,0);
+#line 564 "utilities/elements.bas"
+}else{
+#line 564 "utilities/elements.bas"
+_FUNC_ELEMENTGETSTRINGVALUE_STRING_ELE=qbs_new(oldstr213_1->len,0);
+#line 564 "utilities/elements.bas"
 }
-#line 54 "utilities/ini-manager/ini.bm"
-byte_element_struct *byte_element_213_2=NULL;
-#line 54 "utilities/ini-manager/ini.bm"
-if (!byte_element_213_2){
-#line 54 "utilities/ini-manager/ini.bm"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_213_2=(byte_element_struct*)(mem_static_pointer-12); else byte_element_213_2=(byte_element_struct*)mem_static_malloc(12);
-#line 54 "utilities/ini-manager/ini.bm"
+#line 564 "utilities/elements.bas"
+memcpy(_FUNC_ELEMENTGETSTRINGVALUE_STRING_ELE->chr,oldstr213_1->chr,oldstr213_1->len);
+#line 564 "utilities/elements.bas"
 }
-#line 60 "utilities/ini-manager/ini.bm"
-byte_element_struct *byte_element_213_3=NULL;
-#line 60 "utilities/ini-manager/ini.bm"
-if (!byte_element_213_3){
-#line 60 "utilities/ini-manager/ini.bm"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_213_3=(byte_element_struct*)(mem_static_pointer-12); else byte_element_213_3=(byte_element_struct*)mem_static_malloc(12);
-#line 60 "utilities/ini-manager/ini.bm"
+#line 564 "utilities/elements.bas"
+qbs*oldstr213_2=NULL;
+#line 564 "utilities/elements.bas"
+if(_FUNC_ELEMENTGETSTRINGVALUE_STRING_VALUE->tmp||_FUNC_ELEMENTGETSTRINGVALUE_STRING_VALUE->fixed||_FUNC_ELEMENTGETSTRINGVALUE_STRING_VALUE->readonly){
+#line 564 "utilities/elements.bas"
+oldstr213_2=_FUNC_ELEMENTGETSTRINGVALUE_STRING_VALUE;
+#line 564 "utilities/elements.bas"
+if (oldstr213_2->cmem_descriptor){
+#line 564 "utilities/elements.bas"
+_FUNC_ELEMENTGETSTRINGVALUE_STRING_VALUE=qbs_new_cmem(oldstr213_2->len,0);
+#line 564 "utilities/elements.bas"
+}else{
+#line 564 "utilities/elements.bas"
+_FUNC_ELEMENTGETSTRINGVALUE_STRING_VALUE=qbs_new(oldstr213_2->len,0);
+#line 564 "utilities/elements.bas"
+}
+#line 564 "utilities/elements.bas"
+memcpy(_FUNC_ELEMENTGETSTRINGVALUE_STRING_VALUE->chr,oldstr213_2->chr,oldstr213_2->len);
+#line 564 "utilities/elements.bas"
+}
+qbs *_FUNC_ELEMENTGETSTRINGVALUE_STRING_RAWSTRING=NULL;
+#line 565 "utilities/elements.bas"
+if (!_FUNC_ELEMENTGETSTRINGVALUE_STRING_RAWSTRING)_FUNC_ELEMENTGETSTRINGVALUE_STRING_RAWSTRING=qbs_new(0,0);
+qbs *_FUNC_ELEMENTGETSTRINGVALUE_STRING_RES=NULL;
+#line 565 "utilities/elements.bas"
+if (!_FUNC_ELEMENTGETSTRINGVALUE_STRING_RES)_FUNC_ELEMENTGETSTRINGVALUE_STRING_RES=qbs_new(0,0);
+int32 *_FUNC_ELEMENTGETSTRINGVALUE_LONG_I=NULL;
+#line 565 "utilities/elements.bas"
+if(_FUNC_ELEMENTGETSTRINGVALUE_LONG_I==NULL){
+#line 565 "utilities/elements.bas"
+_FUNC_ELEMENTGETSTRINGVALUE_LONG_I=(int32*)mem_static_malloc(4);
+#line 565 "utilities/elements.bas"
+*_FUNC_ELEMENTGETSTRINGVALUE_LONG_I=0;
+#line 565 "utilities/elements.bas"
 }

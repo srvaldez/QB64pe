@@ -1,66 +1,51 @@
-int32 *_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_PARSENEXTUDTARRAYDESCRIPTORDIM=NULL;
-#line 152 "utilities/type.bas"
-if(_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_PARSENEXTUDTARRAYDESCRIPTORDIM==NULL){
-#line 152 "utilities/type.bas"
-_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_PARSENEXTUDTARRAYDESCRIPTORDIM=(int32*)mem_static_malloc(4);
-#line 152 "utilities/type.bas"
-*_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_PARSENEXTUDTARRAYDESCRIPTORDIM=0;
-#line 152 "utilities/type.bas"
+int32 *_FUNC_LOGICALOR_LONG_LOGICALOR=NULL;
+#line 333 "utilities/const_eval.bas"
+if(_FUNC_LOGICALOR_LONG_LOGICALOR==NULL){
+#line 333 "utilities/const_eval.bas"
+_FUNC_LOGICALOR_LONG_LOGICALOR=(int32*)mem_static_malloc(4);
+#line 333 "utilities/const_eval.bas"
+*_FUNC_LOGICALOR_LONG_LOGICALOR=0;
+#line 333 "utilities/const_eval.bas"
 }
-#line 152 "utilities/type.bas"
+#line 333 "utilities/const_eval.bas"
 qbs*oldstr309_1=NULL;
-#line 152 "utilities/type.bas"
-if(_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_STRING_DESCRIPTOR->tmp||_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_STRING_DESCRIPTOR->fixed||_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_STRING_DESCRIPTOR->readonly){
-#line 152 "utilities/type.bas"
-oldstr309_1=_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_STRING_DESCRIPTOR;
-#line 152 "utilities/type.bas"
+#line 333 "utilities/const_eval.bas"
+if(_FUNC_LOGICALOR_STRING_EXP->tmp||_FUNC_LOGICALOR_STRING_EXP->fixed||_FUNC_LOGICALOR_STRING_EXP->readonly){
+#line 333 "utilities/const_eval.bas"
+oldstr309_1=_FUNC_LOGICALOR_STRING_EXP;
+#line 333 "utilities/const_eval.bas"
 if (oldstr309_1->cmem_descriptor){
-#line 152 "utilities/type.bas"
-_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_STRING_DESCRIPTOR=qbs_new_cmem(oldstr309_1->len,0);
-#line 152 "utilities/type.bas"
+#line 333 "utilities/const_eval.bas"
+_FUNC_LOGICALOR_STRING_EXP=qbs_new_cmem(oldstr309_1->len,0);
+#line 333 "utilities/const_eval.bas"
 }else{
-#line 152 "utilities/type.bas"
-_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_STRING_DESCRIPTOR=qbs_new(oldstr309_1->len,0);
-#line 152 "utilities/type.bas"
+#line 333 "utilities/const_eval.bas"
+_FUNC_LOGICALOR_STRING_EXP=qbs_new(oldstr309_1->len,0);
+#line 333 "utilities/const_eval.bas"
 }
-#line 152 "utilities/type.bas"
-memcpy(_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_STRING_DESCRIPTOR->chr,oldstr309_1->chr,oldstr309_1->len);
-#line 152 "utilities/type.bas"
+#line 333 "utilities/const_eval.bas"
+memcpy(_FUNC_LOGICALOR_STRING_EXP->chr,oldstr309_1->chr,oldstr309_1->len);
+#line 333 "utilities/const_eval.bas"
 }
-#line 154 "utilities/type.bas"
-byte_element_struct *byte_element_309_2=NULL;
-#line 154 "utilities/type.bas"
-if (!byte_element_309_2){
-#line 154 "utilities/type.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_309_2=(byte_element_struct*)(mem_static_pointer-12); else byte_element_309_2=(byte_element_struct*)mem_static_malloc(12);
-#line 154 "utilities/type.bas"
+void *_FUNC_LOGICALOR_UDT_NUM=NULL;
+#line 337 "utilities/const_eval.bas"
+if(_FUNC_LOGICALOR_UDT_NUM==NULL){
+#line 337 "utilities/const_eval.bas"
+_FUNC_LOGICALOR_UDT_NUM=(void*)mem_static_malloc(60);
+#line 337 "utilities/const_eval.bas"
+memset(_FUNC_LOGICALOR_UDT_NUM,0,60);
+#line 337 "utilities/const_eval.bas"
+*(qbs**)(((char*)(_FUNC_LOGICALOR_UDT_NUM))+((0+48)))=qbs_new(0,0);
+#line 337 "utilities/const_eval.bas"
 }
-int32 *_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_NEXT_SEPARATOR=NULL;
-#line 156 "utilities/type.bas"
-if(_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_NEXT_SEPARATOR==NULL){
-#line 156 "utilities/type.bas"
-_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_NEXT_SEPARATOR=(int32*)mem_static_malloc(4);
-#line 156 "utilities/type.bas"
-*_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_NEXT_SEPARATOR=0;
-#line 156 "utilities/type.bas"
-}
-qbs *_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_STRING_PAIR=NULL;
-#line 158 "utilities/type.bas"
-if (!_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_STRING_PAIR)_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_STRING_PAIR=qbs_new(0,0);
-#line 162 "utilities/type.bas"
-byte_element_struct *byte_element_309_3=NULL;
-#line 162 "utilities/type.bas"
-if (!byte_element_309_3){
-#line 162 "utilities/type.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_309_3=(byte_element_struct*)(mem_static_pointer-12); else byte_element_309_3=(byte_element_struct*)mem_static_malloc(12);
-#line 162 "utilities/type.bas"
-}
-int32 *_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_COMMA_POS=NULL;
-#line 165 "utilities/type.bas"
-if(_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_COMMA_POS==NULL){
-#line 165 "utilities/type.bas"
-_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_COMMA_POS=(int32*)mem_static_malloc(4);
-#line 165 "utilities/type.bas"
-*_FUNC_PARSENEXTUDTARRAYDESCRIPTORDIM_LONG_COMMA_POS=0;
-#line 165 "utilities/type.bas"
-}
+qbs *_FUNC_LOGICALOR_STRING_ELE=NULL;
+#line 341 "utilities/const_eval.bas"
+if (!_FUNC_LOGICALOR_STRING_ELE)_FUNC_LOGICALOR_STRING_ELE=qbs_new(0,0);
+#line 347 "utilities/const_eval.bas"
+int32 pass309_3;
+#line 347 "utilities/const_eval.bas"
+uint64 pass309_4;
+#line 349 "utilities/const_eval.bas"
+int32 pass309_5;
+#line 349 "utilities/const_eval.bas"
+int64 pass309_6;

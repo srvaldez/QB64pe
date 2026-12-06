@@ -1,0 +1,5 @@
+if(oldstr239_1){
+if(oldstr239_1->fixed)qbs_set(oldstr239_1,_SUB_INIAPPLY_STRING_NEWDOC);
+qbs_free(_SUB_INIAPPLY_STRING_NEWDOC);
+}
+qbs_free(_SUB_INIAPPLY_STRING_OLD);

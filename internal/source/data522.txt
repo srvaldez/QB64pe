@@ -1,60 +1,21 @@
-#line 20836 "ide/ide_methods.bas"
-byte_element_struct *byte_element_522_1=NULL;
-#line 20836 "ide/ide_methods.bas"
-if (!byte_element_522_1){
-#line 20836 "ide/ide_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_522_1=(byte_element_struct*)(mem_static_pointer-12); else byte_element_522_1=(byte_element_struct*)mem_static_malloc(12);
-#line 20836 "ide/ide_methods.bas"
-}
-int16 *_SUB_UPDATEIDEINFO_INTEGER_PERCENTAGE=NULL;
-#line 20840 "ide/ide_methods.bas"
-if(_SUB_UPDATEIDEINFO_INTEGER_PERCENTAGE==NULL){
-#line 20840 "ide/ide_methods.bas"
-_SUB_UPDATEIDEINFO_INTEGER_PERCENTAGE=(int16*)mem_static_malloc(2);
-#line 20840 "ide/ide_methods.bas"
-*_SUB_UPDATEIDEINFO_INTEGER_PERCENTAGE=0;
-#line 20840 "ide/ide_methods.bas"
-}
-qbs *_SUB_UPDATEIDEINFO_STRING_A=NULL;
-#line 20852 "ide/ide_methods.bas"
-if (!_SUB_UPDATEIDEINFO_STRING_A)_SUB_UPDATEIDEINFO_STRING_A=qbs_new(0,0);
-#line 20853 "ide/ide_methods.bas"
-byte_element_struct *byte_element_522_2=NULL;
-#line 20853 "ide/ide_methods.bas"
-if (!byte_element_522_2){
-#line 20853 "ide/ide_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_522_2=(byte_element_struct*)(mem_static_pointer-12); else byte_element_522_2=(byte_element_struct*)mem_static_malloc(12);
-#line 20853 "ide/ide_methods.bas"
-}
-#line 20854 "ide/ide_methods.bas"
-byte_element_struct *byte_element_522_3=NULL;
-#line 20854 "ide/ide_methods.bas"
-if (!byte_element_522_3){
-#line 20854 "ide/ide_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_522_3=(byte_element_struct*)(mem_static_pointer-12); else byte_element_522_3=(byte_element_struct*)mem_static_malloc(12);
-#line 20854 "ide/ide_methods.bas"
-}
-#line 20854 "ide/ide_methods.bas"
-byte_element_struct *byte_element_522_4=NULL;
-#line 20854 "ide/ide_methods.bas"
-if (!byte_element_522_4){
-#line 20854 "ide/ide_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_522_4=(byte_element_struct*)(mem_static_pointer-12); else byte_element_522_4=(byte_element_struct*)mem_static_malloc(12);
-#line 20854 "ide/ide_methods.bas"
-}
-#line 20858 "ide/ide_methods.bas"
-byte_element_struct *byte_element_522_5=NULL;
-#line 20858 "ide/ide_methods.bas"
-if (!byte_element_522_5){
-#line 20858 "ide/ide_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_522_5=(byte_element_struct*)(mem_static_pointer-12); else byte_element_522_5=(byte_element_struct*)mem_static_malloc(12);
-#line 20858 "ide/ide_methods.bas"
-}
-#line 20863 "ide/ide_methods.bas"
-byte_element_struct *byte_element_522_6=NULL;
-#line 20863 "ide/ide_methods.bas"
-if (!byte_element_522_6){
-#line 20863 "ide/ide_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_522_6=(byte_element_struct*)(mem_static_pointer-12); else byte_element_522_6=(byte_element_struct*)mem_static_malloc(12);
-#line 20863 "ide/ide_methods.bas"
+qbs *_SUB_IDEGOTOBOX_STRING_A2=NULL;
+#line 16274 "ide/ide_methods.bas"
+if (!_SUB_IDEGOTOBOX_STRING_A2)_SUB_IDEGOTOBOX_STRING_A2=qbs_new(0,0);
+qbs *_SUB_IDEGOTOBOX_STRING_V=NULL;
+#line 16275 "ide/ide_methods.bas"
+if (!_SUB_IDEGOTOBOX_STRING_V)_SUB_IDEGOTOBOX_STRING_V=qbs_new(0,0);
+#line 16275 "ide/ide_methods.bas"
+int32 pass522_1;
+#line 16275 "ide/ide_methods.bas"
+int32 pass522_2;
+#line 16275 "ide/ide_methods.bas"
+int32 pass522_3;
+int32 *_SUB_IDEGOTOBOX_LONG_V=NULL;
+#line 16278 "ide/ide_methods.bas"
+if(_SUB_IDEGOTOBOX_LONG_V==NULL){
+#line 16278 "ide/ide_methods.bas"
+_SUB_IDEGOTOBOX_LONG_V=(int32*)mem_static_malloc(4);
+#line 16278 "ide/ide_methods.bas"
+*_SUB_IDEGOTOBOX_LONG_V=0;
+#line 16278 "ide/ide_methods.bas"
 }

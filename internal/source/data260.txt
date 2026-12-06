@@ -1,29 +1,47 @@
-qbs *_SUB_ADDCPPLINE_STRING_INCNAME=NULL;
-#line 344 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if (!_SUB_ADDCPPLINE_STRING_INCNAME)_SUB_ADDCPPLINE_STRING_INCNAME=qbs_new(0,0);
-int32 *_SUB_ADDCPPLINE_LONG_LINENUM=NULL;
-#line 345 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if(_SUB_ADDCPPLINE_LONG_LINENUM==NULL){
-#line 345 "utilities/s-buffer/sb_qb64pe_extension.bm"
-_SUB_ADDCPPLINE_LONG_LINENUM=(int32*)mem_static_malloc(4);
-#line 345 "utilities/s-buffer/sb_qb64pe_extension.bm"
-*_SUB_ADDCPPLINE_LONG_LINENUM=0;
-#line 345 "utilities/s-buffer/sb_qb64pe_extension.bm"
+int8 *_FUNC_INIARRAYSORT_BYTE_INIARRAYSORT=NULL;
+#line 973 "utilities/ini-manager/ini.bm"
+if(_FUNC_INIARRAYSORT_BYTE_INIARRAYSORT==NULL){
+#line 973 "utilities/ini-manager/ini.bm"
+_FUNC_INIARRAYSORT_BYTE_INIARRAYSORT=(int8*)mem_static_malloc(1);
+#line 973 "utilities/ini-manager/ini.bm"
+*_FUNC_INIARRAYSORT_BYTE_INIARRAYSORT=0;
+#line 973 "utilities/ini-manager/ini.bm"
 }
-int32 *_SUB_ADDCPPLINE_LONG_ISINTERNAL=NULL;
-#line 346 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if(_SUB_ADDCPPLINE_LONG_ISINTERNAL==NULL){
-#line 346 "utilities/s-buffer/sb_qb64pe_extension.bm"
-_SUB_ADDCPPLINE_LONG_ISINTERNAL=(int32*)mem_static_malloc(4);
-#line 346 "utilities/s-buffer/sb_qb64pe_extension.bm"
-*_SUB_ADDCPPLINE_LONG_ISINTERNAL=0;
-#line 346 "utilities/s-buffer/sb_qb64pe_extension.bm"
+int32 *_FUNC_INIARRAYSORT_LONG_I=NULL;
+#line 974 "utilities/ini-manager/ini.bm"
+if(_FUNC_INIARRAYSORT_LONG_I==NULL){
+#line 974 "utilities/ini-manager/ini.bm"
+_FUNC_INIARRAYSORT_LONG_I=(int32*)mem_static_malloc(4);
+#line 974 "utilities/ini-manager/ini.bm"
+*_FUNC_INIARRAYSORT_LONG_I=0;
+#line 974 "utilities/ini-manager/ini.bm"
 }
-#line 365 "utilities/s-buffer/sb_qb64pe_extension.bm"
-byte_element_struct *byte_element_260_1=NULL;
-#line 365 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if (!byte_element_260_1){
-#line 365 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_260_1=(byte_element_struct*)(mem_static_pointer-12); else byte_element_260_1=(byte_element_struct*)mem_static_malloc(12);
-#line 365 "utilities/s-buffer/sb_qb64pe_extension.bm"
+qbs *_FUNC_INIARRAYSORT_STRING_X=NULL;
+#line 974 "utilities/ini-manager/ini.bm"
+if (!_FUNC_INIARRAYSORT_STRING_X)_FUNC_INIARRAYSORT_STRING_X=qbs_new(0,0);
+int32 *_FUNC_INIARRAYSORT_LONG_J=NULL;
+#line 974 "utilities/ini-manager/ini.bm"
+if(_FUNC_INIARRAYSORT_LONG_J==NULL){
+#line 974 "utilities/ini-manager/ini.bm"
+_FUNC_INIARRAYSORT_LONG_J=(int32*)mem_static_malloc(4);
+#line 974 "utilities/ini-manager/ini.bm"
+*_FUNC_INIARRAYSORT_LONG_J=0;
+#line 974 "utilities/ini-manager/ini.bm"
 }
+int32 *_FUNC_INIARRAYSORT_LONG_MOVES=NULL;
+#line 974 "utilities/ini-manager/ini.bm"
+if(_FUNC_INIARRAYSORT_LONG_MOVES==NULL){
+#line 974 "utilities/ini-manager/ini.bm"
+_FUNC_INIARRAYSORT_LONG_MOVES=(int32*)mem_static_malloc(4);
+#line 974 "utilities/ini-manager/ini.bm"
+*_FUNC_INIARRAYSORT_LONG_MOVES=0;
+#line 974 "utilities/ini-manager/ini.bm"
+}
+#line 976 "utilities/ini-manager/ini.bm"
+int64 fornext_value260_2;
+#line 976 "utilities/ini-manager/ini.bm"
+int64 fornext_finalvalue260_2;
+#line 976 "utilities/ini-manager/ini.bm"
+int64 fornext_step260_2;
+#line 976 "utilities/ini-manager/ini.bm"
+uint8 fornext_step_negative260_2;
