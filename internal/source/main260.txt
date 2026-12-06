@@ -1,176 +1,168 @@
-#line 343 "utilities/s-buffer/sb_qb64pe_extension.bm"
-void SUB_ADDCPPLINE(int32*_SUB_ADDCPPLINE_LONG_BUF){
-#line 343 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 973 "utilities/ini-manager/ini.bm"
+int8 FUNC_INIARRAYSORT(ptrszint*_FUNC_INIARRAYSORT_ARRAY_STRING_ARR){
+#line 973 "utilities/ini-manager/ini.bm"
 qbs *tqbs;
-#line 343 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 973 "utilities/ini-manager/ini.bm"
 ptrszint tmp_long;
-#line 343 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 973 "utilities/ini-manager/ini.bm"
 int32 tmp_fileno;
-#line 343 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 973 "utilities/ini-manager/ini.bm"
 uint32 qbs_tmp_base=qbs_tmp_list_nexti;
-#line 343 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 973 "utilities/ini-manager/ini.bm"
 uint8 *tmp_mem_static_pointer=mem_static_pointer;
-#line 343 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 973 "utilities/ini-manager/ini.bm"
 uint32 tmp_cmem_sp=cmem_sp;
-#line 343 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 973 "utilities/ini-manager/ini.bm"
 #include "data260.txt"
-#line 343 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 973 "utilities/ini-manager/ini.bm"
 mem_lock *sf_mem_lock;
-#line 343 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 973 "utilities/ini-manager/ini.bm"
 new_mem_lock();
-#line 343 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 973 "utilities/ini-manager/ini.bm"
 sf_mem_lock=mem_lock_tmp;
-#line 343 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 973 "utilities/ini-manager/ini.bm"
 sf_mem_lock->type=3;
-#line 343 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 973 "utilities/ini-manager/ini.bm"
 libqb_check_stack();
-#line 343 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 973 "utilities/ini-manager/ini.bm"
 if (is_error_pending()) goto exit_subfunc;
-#line 344 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 974 "utilities/ini-manager/ini.bm"
 do{
-#line 344 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if(!qbevent)break;evnt(30083,344,"sb_qb64pe_extension.bm");}while(r);
-#line 345 "utilities/s-buffer/sb_qb64pe_extension.bm"
-do{
-#line 345 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if(!qbevent)break;evnt(30083,345,"sb_qb64pe_extension.bm");}while(r);
-#line 346 "utilities/s-buffer/sb_qb64pe_extension.bm"
-do{
-#line 346 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if(!qbevent)break;evnt(30083,346,"sb_qb64pe_extension.bm");}while(r);
-#line 348 "utilities/s-buffer/sb_qb64pe_extension.bm"
-S_260_4:;
-#line 348 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if ((((int32*)(__ARRAY_LONG_INCLINENUMBER[0]))[array_check((*__LONG_INCLEVEL)-__ARRAY_LONG_INCLINENUMBER[4],__ARRAY_LONG_INCLINENUMBER[5])])||is_error_pending()){
-#line 348 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if(qbevent){evnt(30083,348,"sb_qb64pe_extension.bm");if(r)goto S_260_4;}
-#line 349 "utilities/s-buffer/sb_qb64pe_extension.bm"
-do{
-#line 349 "utilities/s-buffer/sb_qb64pe_extension.bm"
-*_SUB_ADDCPPLINE_LONG_LINENUM=((int32*)(__ARRAY_LONG_INCLINENUMBER[0]))[array_check((*__LONG_INCLEVEL)-__ARRAY_LONG_INCLINENUMBER[4],__ARRAY_LONG_INCLINENUMBER[5])];
-#line 349 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if(!qbevent)break;evnt(30083,349,"sb_qb64pe_extension.bm");}while(r);
-#line 350 "utilities/s-buffer/sb_qb64pe_extension.bm"
-do{
-#line 350 "utilities/s-buffer/sb_qb64pe_extension.bm"
-qbs_set(_SUB_ADDCPPLINE_STRING_INCNAME,(((qbs**)(__ARRAY_STRING_INCNAME[0]))[array_check((*__LONG_INCLEVEL)-__ARRAY_STRING_INCNAME[4],__ARRAY_STRING_INCNAME[5])]));
-#line 350 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 974 "utilities/ini-manager/ini.bm"
+if(!qbevent)break;evnt(30470,974,"ini.bm");}while(r);
+#line 976 "utilities/ini-manager/ini.bm"
+S_260_2:;
+#line 976 "utilities/ini-manager/ini.bm"
+fornext_value260_2=func_lbound(_FUNC_INIARRAYSORT_ARRAY_STRING_ARR,1,1)+ 1 ;
+#line 976 "utilities/ini-manager/ini.bm"
+fornext_finalvalue260_2=func_ubound(_FUNC_INIARRAYSORT_ARRAY_STRING_ARR,1,1);
+#line 976 "utilities/ini-manager/ini.bm"
+fornext_step260_2= 1 ;
+#line 976 "utilities/ini-manager/ini.bm"
+if (fornext_step260_2<0) fornext_step_negative260_2=1; else fornext_step_negative260_2=0;
+#line 976 "utilities/ini-manager/ini.bm"
+if (is_error_pending()) goto fornext_error260_2;
+#line 976 "utilities/ini-manager/ini.bm"
+goto fornext_entrylabel260_2;
+#line 976 "utilities/ini-manager/ini.bm"
+while(1){
+#line 976 "utilities/ini-manager/ini.bm"
+fornext_value260_2=fornext_step260_2+(*_FUNC_INIARRAYSORT_LONG_I);
+#line 976 "utilities/ini-manager/ini.bm"
+fornext_entrylabel260_2:
+#line 976 "utilities/ini-manager/ini.bm"
+*_FUNC_INIARRAYSORT_LONG_I=fornext_value260_2;
+#line 976 "utilities/ini-manager/ini.bm"
 qbs_cleanup(qbs_tmp_base,0);
-#line 350 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if(!qbevent)break;evnt(30083,350,"sb_qb64pe_extension.bm");}while(r);
-#line 351 "utilities/s-buffer/sb_qb64pe_extension.bm"
-do{
-#line 351 "utilities/s-buffer/sb_qb64pe_extension.bm"
-*_SUB_ADDCPPLINE_LONG_ISINTERNAL=((int32*)(__ARRAY_LONG_INCISINTERNAL[0]))[array_check((*__LONG_INCLEVEL)-__ARRAY_LONG_INCISINTERNAL[4],__ARRAY_LONG_INCISINTERNAL[5])];
-#line 351 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if(!qbevent)break;evnt(30083,351,"sb_qb64pe_extension.bm");}while(r);
-#line 352 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 976 "utilities/ini-manager/ini.bm"
+if (fornext_step_negative260_2){
+#line 976 "utilities/ini-manager/ini.bm"
+if (fornext_value260_2<fornext_finalvalue260_2) break;
+#line 976 "utilities/ini-manager/ini.bm"
 }else{
-#line 353 "utilities/s-buffer/sb_qb64pe_extension.bm"
-do{
-#line 353 "utilities/s-buffer/sb_qb64pe_extension.bm"
-*_SUB_ADDCPPLINE_LONG_LINENUM=*__LONG_LINENUMBER;
-#line 353 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if(!qbevent)break;evnt(30083,353,"sb_qb64pe_extension.bm");}while(r);
-#line 354 "utilities/s-buffer/sb_qb64pe_extension.bm"
-do{
-#line 354 "utilities/s-buffer/sb_qb64pe_extension.bm"
-qbs_set(_SUB_ADDCPPLINE_STRING_INCNAME,__STRING_SOURCEFILE);
-#line 354 "utilities/s-buffer/sb_qb64pe_extension.bm"
-qbs_cleanup(qbs_tmp_base,0);
-#line 354 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if(!qbevent)break;evnt(30083,354,"sb_qb64pe_extension.bm");}while(r);
-#line 355 "utilities/s-buffer/sb_qb64pe_extension.bm"
-do{
-#line 355 "utilities/s-buffer/sb_qb64pe_extension.bm"
-*_SUB_ADDCPPLINE_LONG_ISINTERNAL= 0ll ;
-#line 355 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if(!qbevent)break;evnt(30083,355,"sb_qb64pe_extension.bm");}while(r);
-#line 356 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 976 "utilities/ini-manager/ini.bm"
+if (fornext_value260_2>fornext_finalvalue260_2) break;
+#line 976 "utilities/ini-manager/ini.bm"
 }
-#line 365 "utilities/s-buffer/sb_qb64pe_extension.bm"
-S_260_13:;
-#line 365 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if ((qbs_cleanup(qbs_tmp_base,(-(__STRING_ADDCPPLINE_SUFFIX->len== 0 ))|(qbs_notequal(_SUB_ADDCPPLINE_STRING_INCNAME,__STRING_ADDCPPLINE_NAME))|(-(*_SUB_ADDCPPLINE_LONG_ISINTERNAL!=*__LONG_ADDCPPLINE_INTERNAL))|(-(*__LONG_ABSOLUTEDEBUGPATHS!=*__LONG_ADDCPPLINE_ABSOLUTE))|(qbs_notequal(__STRING_SOURCEFILE,__STRING_ADDCPPLINE_SOURCE))|(qbs_notequal(__STRING_PATH__ASCII_CHR_046__SOURCE,__STRING_ADDCPPLINE_BASE))))||is_error_pending()){
-#line 365 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if(qbevent){evnt(30083,365,"sb_qb64pe_extension.bm");if(r)goto S_260_13;}
-#line 366 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 976 "utilities/ini-manager/ini.bm"
+fornext_error260_2:;
+#line 976 "utilities/ini-manager/ini.bm"
+if(qbevent){evnt(30470,976,"ini.bm");if(r)goto S_260_2;}
+#line 977 "utilities/ini-manager/ini.bm"
 do{
-#line 366 "utilities/s-buffer/sb_qb64pe_extension.bm"
-qbs_set(__STRING_ADDCPPLINE_NAME,_SUB_ADDCPPLINE_STRING_INCNAME);
-#line 366 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 977 "utilities/ini-manager/ini.bm"
+qbs_set(_FUNC_INIARRAYSORT_STRING_X,(((qbs**)(_FUNC_INIARRAYSORT_ARRAY_STRING_ARR[0]))[array_check((*_FUNC_INIARRAYSORT_LONG_I)-_FUNC_INIARRAYSORT_ARRAY_STRING_ARR[4],_FUNC_INIARRAYSORT_ARRAY_STRING_ARR[5])]));
+#line 977 "utilities/ini-manager/ini.bm"
 qbs_cleanup(qbs_tmp_base,0);
-#line 366 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if(!qbevent)break;evnt(30083,366,"sb_qb64pe_extension.bm");}while(r);
-#line 367 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 977 "utilities/ini-manager/ini.bm"
+if(!qbevent)break;evnt(30470,977,"ini.bm");}while(r);
+#line 978 "utilities/ini-manager/ini.bm"
 do{
-#line 367 "utilities/s-buffer/sb_qb64pe_extension.bm"
-*__LONG_ADDCPPLINE_INTERNAL=*_SUB_ADDCPPLINE_LONG_ISINTERNAL;
-#line 367 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if(!qbevent)break;evnt(30083,367,"sb_qb64pe_extension.bm");}while(r);
-#line 368 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 978 "utilities/ini-manager/ini.bm"
+*_FUNC_INIARRAYSORT_LONG_J=*_FUNC_INIARRAYSORT_LONG_I- 1 ;
+#line 978 "utilities/ini-manager/ini.bm"
+if(!qbevent)break;evnt(30470,978,"ini.bm");}while(r);
+#line 979 "utilities/ini-manager/ini.bm"
+S_260_5:;
+#line 979 "utilities/ini-manager/ini.bm"
+while((qbs_cleanup(qbs_tmp_base,-(*_FUNC_INIARRAYSORT_LONG_J>=func_lbound(_FUNC_INIARRAYSORT_ARRAY_STRING_ARR,1,1))))||is_error_pending()){
+#line 979 "utilities/ini-manager/ini.bm"
+if(qbevent){evnt(30470,979,"ini.bm");if(r)goto S_260_5;}
+#line 980 "utilities/ini-manager/ini.bm"
+S_260_6:;
+#line 980 "utilities/ini-manager/ini.bm"
+if ((qbs_cleanup(qbs_tmp_base,qbs_lessorequal((((qbs**)(_FUNC_INIARRAYSORT_ARRAY_STRING_ARR[0]))[array_check((*_FUNC_INIARRAYSORT_LONG_J)-_FUNC_INIARRAYSORT_ARRAY_STRING_ARR[4],_FUNC_INIARRAYSORT_ARRAY_STRING_ARR[5])]),_FUNC_INIARRAYSORT_STRING_X)))||is_error_pending()){
+#line 980 "utilities/ini-manager/ini.bm"
+if(qbevent){evnt(30470,980,"ini.bm");if(r)goto S_260_6;}
+#line 980 "utilities/ini-manager/ini.bm"
 do{
-#line 368 "utilities/s-buffer/sb_qb64pe_extension.bm"
-*__LONG_ADDCPPLINE_ABSOLUTE=*__LONG_ABSOLUTEDEBUGPATHS;
-#line 368 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if(!qbevent)break;evnt(30083,368,"sb_qb64pe_extension.bm");}while(r);
-#line 369 "utilities/s-buffer/sb_qb64pe_extension.bm"
-do{
-#line 369 "utilities/s-buffer/sb_qb64pe_extension.bm"
-qbs_set(__STRING_ADDCPPLINE_SOURCE,__STRING_SOURCEFILE);
-#line 369 "utilities/s-buffer/sb_qb64pe_extension.bm"
-qbs_cleanup(qbs_tmp_base,0);
-#line 369 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if(!qbevent)break;evnt(30083,369,"sb_qb64pe_extension.bm");}while(r);
-#line 370 "utilities/s-buffer/sb_qb64pe_extension.bm"
-do{
-#line 370 "utilities/s-buffer/sb_qb64pe_extension.bm"
-qbs_set(__STRING_ADDCPPLINE_BASE,__STRING_PATH__ASCII_CHR_046__SOURCE);
-#line 370 "utilities/s-buffer/sb_qb64pe_extension.bm"
-qbs_cleanup(qbs_tmp_base,0);
-#line 370 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if(!qbevent)break;evnt(30083,370,"sb_qb64pe_extension.bm");}while(r);
-#line 371 "utilities/s-buffer/sb_qb64pe_extension.bm"
-do{
-#line 371 "utilities/s-buffer/sb_qb64pe_extension.bm"
-qbs_set(__STRING_ADDCPPLINE_SUFFIX,qbs_add(qbs_add(qbs_add(qbs_new_txt_len(" ",1),func_chr( 34 )),FUNC_GETESCAPEDPATH(FUNC_RESOLVEDEBUGPATH(_SUB_ADDCPPLINE_STRING_INCNAME,_SUB_ADDCPPLINE_LONG_ISINTERNAL))),func_chr( 34 )));
-#line 371 "utilities/s-buffer/sb_qb64pe_extension.bm"
-qbs_cleanup(qbs_tmp_base,0);
-#line 371 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if(!qbevent)break;evnt(30083,371,"sb_qb64pe_extension.bm");}while(r);
-#line 372 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 980 "utilities/ini-manager/ini.bm"
+goto ww_exit_260_3;
+#line 980 "utilities/ini-manager/ini.bm"
+if(!qbevent)break;evnt(30470,980,"ini.bm");}while(r);
+#line 980 "utilities/ini-manager/ini.bm"
 }
-#line 376 "utilities/s-buffer/sb_qb64pe_extension.bm"
-S_260_21:;
-#line 376 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if ((-(*_SUB_ADDCPPLINE_LONG_LINENUM< 1 ))||is_error_pending()){
-#line 376 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if(qbevent){evnt(30083,376,"sb_qb64pe_extension.bm");if(r)goto S_260_21;}
-#line 376 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 981 "utilities/ini-manager/ini.bm"
 do{
-#line 376 "utilities/s-buffer/sb_qb64pe_extension.bm"
-*_SUB_ADDCPPLINE_LONG_LINENUM= 1 ;
-#line 376 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if(!qbevent)break;evnt(30083,376,"sb_qb64pe_extension.bm");}while(r);
-#line 376 "utilities/s-buffer/sb_qb64pe_extension.bm"
-}
-#line 378 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 981 "utilities/ini-manager/ini.bm"
+*_FUNC_INIARRAYSORT_LONG_MOVES=*_FUNC_INIARRAYSORT_LONG_MOVES+ 1 ;
+#line 981 "utilities/ini-manager/ini.bm"
+if(!qbevent)break;evnt(30470,981,"ini.bm");}while(r);
+#line 982 "utilities/ini-manager/ini.bm"
 do{
-#line 378 "utilities/s-buffer/sb_qb64pe_extension.bm"
-SUB_WRITEBUFLINE(_SUB_ADDCPPLINE_LONG_BUF,qbs_add(qbs_add(qbs_new_txt_len("#line ",6),qbs__tostr((int32)(*_SUB_ADDCPPLINE_LONG_LINENUM),NULL,0)),__STRING_ADDCPPLINE_SUFFIX));
-#line 378 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 982 "utilities/ini-manager/ini.bm"
+tmp_long=array_check((*_FUNC_INIARRAYSORT_LONG_J+ 1 )-_FUNC_INIARRAYSORT_ARRAY_STRING_ARR[4],_FUNC_INIARRAYSORT_ARRAY_STRING_ARR[5]);
+#line 982 "utilities/ini-manager/ini.bm"
+if (!is_error_pending()) qbs_set( ((qbs**)(_FUNC_INIARRAYSORT_ARRAY_STRING_ARR[0]))[tmp_long],(((qbs**)(_FUNC_INIARRAYSORT_ARRAY_STRING_ARR[0]))[array_check((*_FUNC_INIARRAYSORT_LONG_J)-_FUNC_INIARRAYSORT_ARRAY_STRING_ARR[4],_FUNC_INIARRAYSORT_ARRAY_STRING_ARR[5])]));
+#line 982 "utilities/ini-manager/ini.bm"
 qbs_cleanup(qbs_tmp_base,0);
-#line 378 "utilities/s-buffer/sb_qb64pe_extension.bm"
-if(!qbevent)break;evnt(30083,378,"sb_qb64pe_extension.bm");}while(r);
-#line 379 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 982 "utilities/ini-manager/ini.bm"
+if(!qbevent)break;evnt(30470,982,"ini.bm");}while(r);
+#line 983 "utilities/ini-manager/ini.bm"
+do{
+#line 983 "utilities/ini-manager/ini.bm"
+*_FUNC_INIARRAYSORT_LONG_J=*_FUNC_INIARRAYSORT_LONG_J- 1 ;
+#line 983 "utilities/ini-manager/ini.bm"
+if(!qbevent)break;evnt(30470,983,"ini.bm");}while(r);
+#line 984 "utilities/ini-manager/ini.bm"
+ww_continue_260_3:;
+#line 984 "utilities/ini-manager/ini.bm"
+}
+#line 984 "utilities/ini-manager/ini.bm"
+ww_exit_260_3:;
+#line 985 "utilities/ini-manager/ini.bm"
+do{
+#line 985 "utilities/ini-manager/ini.bm"
+tmp_long=array_check((*_FUNC_INIARRAYSORT_LONG_J+ 1 )-_FUNC_INIARRAYSORT_ARRAY_STRING_ARR[4],_FUNC_INIARRAYSORT_ARRAY_STRING_ARR[5]);
+#line 985 "utilities/ini-manager/ini.bm"
+if (!is_error_pending()) qbs_set( ((qbs**)(_FUNC_INIARRAYSORT_ARRAY_STRING_ARR[0]))[tmp_long],_FUNC_INIARRAYSORT_STRING_X);
+#line 985 "utilities/ini-manager/ini.bm"
+qbs_cleanup(qbs_tmp_base,0);
+#line 985 "utilities/ini-manager/ini.bm"
+if(!qbevent)break;evnt(30470,985,"ini.bm");}while(r);
+#line 986 "utilities/ini-manager/ini.bm"
+fornext_continue_260_1:;
+#line 986 "utilities/ini-manager/ini.bm"
+}
+#line 986 "utilities/ini-manager/ini.bm"
+fornext_exit_260_1:;
+#line 989 "utilities/ini-manager/ini.bm"
+do{
+#line 989 "utilities/ini-manager/ini.bm"
+*_FUNC_INIARRAYSORT_BYTE_INIARRAYSORT=-(*_FUNC_INIARRAYSORT_LONG_MOVES> 0 );
+#line 989 "utilities/ini-manager/ini.bm"
+if(!qbevent)break;evnt(30470,989,"ini.bm");}while(r);
+#line 990 "utilities/ini-manager/ini.bm"
 exit_subfunc:;
-#line 379 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 990 "utilities/ini-manager/ini.bm"
 free_mem_lock(sf_mem_lock);
-#line 379 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 990 "utilities/ini-manager/ini.bm"
 #include "free260.txt"
-#line 379 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 990 "utilities/ini-manager/ini.bm"
 if ((tmp_mem_static_pointer>=mem_static)&&(tmp_mem_static_pointer<=mem_static_limit)) mem_static_pointer=tmp_mem_static_pointer; else mem_static_pointer=mem_static;
-#line 379 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 990 "utilities/ini-manager/ini.bm"
 cmem_sp=tmp_cmem_sp;
-#line 379 "utilities/s-buffer/sb_qb64pe_extension.bm"
+#line 990 "utilities/ini-manager/ini.bm"
+return *_FUNC_INIARRAYSORT_BYTE_INIARRAYSORT;
+#line 990 "utilities/ini-manager/ini.bm"
 }

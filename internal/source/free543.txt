@@ -1,5 +1,7 @@
 if(oldstr543_1){
-if(oldstr543_1->fixed)qbs_set(oldstr543_1,_SUB_HELP_ADDTXT_STRING_T);
-qbs_free(_SUB_HELP_ADDTXT_STRING_T);
+if(oldstr543_1->fixed)qbs_set(oldstr543_1,_SUB_IDESAVEBOOKMARKS_STRING_F2);
+qbs_free(_SUB_IDESAVEBOOKMARKS_STRING_F2);
 }
-qbs_free(_SUB_HELP_ADDTXT_STRING_B);
+qbs_free(_SUB_IDESAVEBOOKMARKS_STRING_F);
+qbs_free(_SUB_IDESAVEBOOKMARKS_STRING_A);
+qbs_free(_SUB_IDESAVEBOOKMARKS_STRING_D);

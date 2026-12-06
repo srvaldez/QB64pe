@@ -1,8 +1,7 @@
 if(oldstr316_1){
-if(oldstr316_1->fixed)qbs_set(oldstr316_1,_FUNC_TYPE2SYMBOL_STRING_TYP);
-qbs_free(_FUNC_TYPE2SYMBOL_STRING_TYP);
+if(oldstr316_1->fixed)qbs_set(oldstr316_1,_FUNC_FACTOR_STRING_EXP);
+qbs_free(_FUNC_FACTOR_STRING_EXP);
 }
-qbs_free(_FUNC_TYPE2SYMBOL_STRING_T);
-qbs_free(_FUNC_TYPE2SYMBOL_STRING_E);
-qbs_free(_FUNC_TYPE2SYMBOL_STRING_T2);
-qbs_free(_FUNC_TYPE2SYMBOL_STRING_S);
+#line 583 "utilities/const_eval.bas"
+qbs_free(*(qbs**)(((char*)(_FUNC_FACTOR_UDT_NUM))+((0+48))));
+qbs_free(_FUNC_FACTOR_STRING_ELE);

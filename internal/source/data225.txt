@@ -1,61 +1,62 @@
-int32 *_SUB_DISPOSEBUF_LONG_BUF=NULL;
-#line 61 "utilities/s-buffer/simplebuffer.bm"
-if(_SUB_DISPOSEBUF_LONG_BUF==NULL){
-#line 61 "utilities/s-buffer/simplebuffer.bm"
-_SUB_DISPOSEBUF_LONG_BUF=(int32*)mem_static_malloc(4);
-#line 61 "utilities/s-buffer/simplebuffer.bm"
-*_SUB_DISPOSEBUF_LONG_BUF=0;
-#line 61 "utilities/s-buffer/simplebuffer.bm"
+qbs *_FUNC_INIGETSECTION_STRING_INIGETSECTION=NULL;
+#line 161 "utilities/ini-manager/ini.bm"
+if (!_FUNC_INIGETSECTION_STRING_INIGETSECTION)_FUNC_INIGETSECTION_STRING_INIGETSECTION=qbs_new(0,0);
+#line 161 "utilities/ini-manager/ini.bm"
+qbs*oldstr225_1=NULL;
+#line 161 "utilities/ini-manager/ini.bm"
+if(_FUNC_INIGETSECTION_STRING___SECTION->tmp||_FUNC_INIGETSECTION_STRING___SECTION->fixed||_FUNC_INIGETSECTION_STRING___SECTION->readonly){
+#line 161 "utilities/ini-manager/ini.bm"
+oldstr225_1=_FUNC_INIGETSECTION_STRING___SECTION;
+#line 161 "utilities/ini-manager/ini.bm"
+if (oldstr225_1->cmem_descriptor){
+#line 161 "utilities/ini-manager/ini.bm"
+_FUNC_INIGETSECTION_STRING___SECTION=qbs_new_cmem(oldstr225_1->len,0);
+#line 161 "utilities/ini-manager/ini.bm"
+}else{
+#line 161 "utilities/ini-manager/ini.bm"
+_FUNC_INIGETSECTION_STRING___SECTION=qbs_new(oldstr225_1->len,0);
+#line 161 "utilities/ini-manager/ini.bm"
 }
-int16 *_SUB_DISPOSEBUF_INTEGER_IDX=NULL;
-#line 61 "utilities/s-buffer/simplebuffer.bm"
-if(_SUB_DISPOSEBUF_INTEGER_IDX==NULL){
-#line 61 "utilities/s-buffer/simplebuffer.bm"
-_SUB_DISPOSEBUF_INTEGER_IDX=(int16*)mem_static_malloc(2);
-#line 61 "utilities/s-buffer/simplebuffer.bm"
-*_SUB_DISPOSEBUF_INTEGER_IDX=0;
-#line 61 "utilities/s-buffer/simplebuffer.bm"
+#line 161 "utilities/ini-manager/ini.bm"
+memcpy(_FUNC_INIGETSECTION_STRING___SECTION->chr,oldstr225_1->chr,oldstr225_1->len);
+#line 161 "utilities/ini-manager/ini.bm"
 }
-int32 *_SUB_DISPOSEBUF_LONG_AUB=NULL;
-#line 61 "utilities/s-buffer/simplebuffer.bm"
-if(_SUB_DISPOSEBUF_LONG_AUB==NULL){
-#line 61 "utilities/s-buffer/simplebuffer.bm"
-_SUB_DISPOSEBUF_LONG_AUB=(int32*)mem_static_malloc(4);
-#line 61 "utilities/s-buffer/simplebuffer.bm"
-*_SUB_DISPOSEBUF_LONG_AUB=0;
-#line 61 "utilities/s-buffer/simplebuffer.bm"
+qbs *_FUNC_INIGETSECTION_STRING_SECTNAME=NULL;
+#line 164 "utilities/ini-manager/ini.bm"
+if (!_FUNC_INIGETSECTION_STRING_SECTNAME)_FUNC_INIGETSECTION_STRING_SECTNAME=qbs_new(0,0);
+int32 *_FUNC_INIGETSECTION_LONG_HDR=NULL;
+#line 164 "utilities/ini-manager/ini.bm"
+if(_FUNC_INIGETSECTION_LONG_HDR==NULL){
+#line 164 "utilities/ini-manager/ini.bm"
+_FUNC_INIGETSECTION_LONG_HDR=(int32*)mem_static_malloc(4);
+#line 164 "utilities/ini-manager/ini.bm"
+*_FUNC_INIGETSECTION_LONG_HDR=0;
+#line 164 "utilities/ini-manager/ini.bm"
 }
-int32 *_SUB_DISPOSEBUF_LONG_USEDBUFS=NULL;
-#line 61 "utilities/s-buffer/simplebuffer.bm"
-if(_SUB_DISPOSEBUF_LONG_USEDBUFS==NULL){
-#line 61 "utilities/s-buffer/simplebuffer.bm"
-_SUB_DISPOSEBUF_LONG_USEDBUFS=(int32*)mem_static_malloc(4);
-#line 61 "utilities/s-buffer/simplebuffer.bm"
-*_SUB_DISPOSEBUF_LONG_USEDBUFS=0;
-#line 61 "utilities/s-buffer/simplebuffer.bm"
+int32 *_FUNC_INIGETSECTION_LONG_BODY=NULL;
+#line 164 "utilities/ini-manager/ini.bm"
+if(_FUNC_INIGETSECTION_LONG_BODY==NULL){
+#line 164 "utilities/ini-manager/ini.bm"
+_FUNC_INIGETSECTION_LONG_BODY=(int32*)mem_static_malloc(4);
+#line 164 "utilities/ini-manager/ini.bm"
+*_FUNC_INIGETSECTION_LONG_BODY=0;
+#line 164 "utilities/ini-manager/ini.bm"
 }
-int32 *_SUB_DISPOSEBUF_LONG_KEEPBUFS=NULL;
-#line 61 "utilities/s-buffer/simplebuffer.bm"
-if(_SUB_DISPOSEBUF_LONG_KEEPBUFS==NULL){
-#line 61 "utilities/s-buffer/simplebuffer.bm"
-_SUB_DISPOSEBUF_LONG_KEEPBUFS=(int32*)mem_static_malloc(4);
-#line 61 "utilities/s-buffer/simplebuffer.bm"
-*_SUB_DISPOSEBUF_LONG_KEEPBUFS=0;
-#line 61 "utilities/s-buffer/simplebuffer.bm"
+int32 *_FUNC_INIGETSECTION_LONG_SECTEND=NULL;
+#line 164 "utilities/ini-manager/ini.bm"
+if(_FUNC_INIGETSECTION_LONG_SECTEND==NULL){
+#line 164 "utilities/ini-manager/ini.bm"
+_FUNC_INIGETSECTION_LONG_SECTEND=(int32*)mem_static_malloc(4);
+#line 164 "utilities/ini-manager/ini.bm"
+*_FUNC_INIGETSECTION_LONG_SECTEND=0;
+#line 164 "utilities/ini-manager/ini.bm"
 }
-#line 66 "utilities/s-buffer/simplebuffer.bm"
-int32 fornext_value225_2;
-#line 66 "utilities/s-buffer/simplebuffer.bm"
-int32 fornext_finalvalue225_2;
-#line 66 "utilities/s-buffer/simplebuffer.bm"
-int32 fornext_step225_2;
-#line 66 "utilities/s-buffer/simplebuffer.bm"
-uint8 fornext_step_negative225_2;
-#line 80 "utilities/s-buffer/simplebuffer.bm"
-byte_element_struct *byte_element_225_4=NULL;
-#line 80 "utilities/s-buffer/simplebuffer.bm"
-if (!byte_element_225_4){
-#line 80 "utilities/s-buffer/simplebuffer.bm"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_225_4=(byte_element_struct*)(mem_static_pointer-12); else byte_element_225_4=(byte_element_struct*)mem_static_malloc(12);
-#line 80 "utilities/s-buffer/simplebuffer.bm"
+int32 *_FUNC_INIGETSECTION_LONG_START=NULL;
+#line 164 "utilities/ini-manager/ini.bm"
+if(_FUNC_INIGETSECTION_LONG_START==NULL){
+#line 164 "utilities/ini-manager/ini.bm"
+_FUNC_INIGETSECTION_LONG_START=(int32*)mem_static_malloc(4);
+#line 164 "utilities/ini-manager/ini.bm"
+*_FUNC_INIGETSECTION_LONG_START=0;
+#line 164 "utilities/ini-manager/ini.bm"
 }

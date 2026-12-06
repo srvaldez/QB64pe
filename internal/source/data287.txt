@@ -1,20 +1,35 @@
-#line 782 "utilities/const_eval.bas"
-qbs*oldstr287_1=NULL;
-#line 782 "utilities/const_eval.bas"
-if(_SUB_PARSENUMSETS_STRING_S->tmp||_SUB_PARSENUMSETS_STRING_S->fixed||_SUB_PARSENUMSETS_STRING_S->readonly){
-#line 782 "utilities/const_eval.bas"
-oldstr287_1=_SUB_PARSENUMSETS_STRING_S;
-#line 782 "utilities/const_eval.bas"
-if (oldstr287_1->cmem_descriptor){
-#line 782 "utilities/const_eval.bas"
-_SUB_PARSENUMSETS_STRING_S=qbs_new_cmem(oldstr287_1->len,0);
-#line 782 "utilities/const_eval.bas"
-}else{
-#line 782 "utilities/const_eval.bas"
-_SUB_PARSENUMSETS_STRING_S=qbs_new(oldstr287_1->len,0);
-#line 782 "utilities/const_eval.bas"
+int32 *_SUB_SBUFNUNINDEX_LONG_H=NULL;
+#line 142 "utilities/s-buffer/sb_qb64pe_extension.bm"
+if(_SUB_SBUFNUNINDEX_LONG_H==NULL){
+#line 142 "utilities/s-buffer/sb_qb64pe_extension.bm"
+_SUB_SBUFNUNINDEX_LONG_H=(int32*)mem_static_malloc(4);
+#line 142 "utilities/s-buffer/sb_qb64pe_extension.bm"
+*_SUB_SBUFNUNINDEX_LONG_H=0;
+#line 142 "utilities/s-buffer/sb_qb64pe_extension.bm"
 }
-#line 782 "utilities/const_eval.bas"
-memcpy(_SUB_PARSENUMSETS_STRING_S->chr,oldstr287_1->chr,oldstr287_1->len);
-#line 782 "utilities/const_eval.bas"
+int32 *_SUB_SBUFNUNINDEX_LONG_I=NULL;
+#line 142 "utilities/s-buffer/sb_qb64pe_extension.bm"
+if(_SUB_SBUFNUNINDEX_LONG_I==NULL){
+#line 142 "utilities/s-buffer/sb_qb64pe_extension.bm"
+_SUB_SBUFNUNINDEX_LONG_I=(int32*)mem_static_malloc(4);
+#line 142 "utilities/s-buffer/sb_qb64pe_extension.bm"
+*_SUB_SBUFNUNINDEX_LONG_I=0;
+#line 142 "utilities/s-buffer/sb_qb64pe_extension.bm"
+}
+int32 *_SUB_SBUFNUNINDEX_LONG_PREV=NULL;
+#line 142 "utilities/s-buffer/sb_qb64pe_extension.bm"
+if(_SUB_SBUFNUNINDEX_LONG_PREV==NULL){
+#line 142 "utilities/s-buffer/sb_qb64pe_extension.bm"
+_SUB_SBUFNUNINDEX_LONG_PREV=(int32*)mem_static_malloc(4);
+#line 142 "utilities/s-buffer/sb_qb64pe_extension.bm"
+*_SUB_SBUFNUNINDEX_LONG_PREV=0;
+#line 142 "utilities/s-buffer/sb_qb64pe_extension.bm"
+}
+#line 143 "utilities/s-buffer/sb_qb64pe_extension.bm"
+byte_element_struct *byte_element_287_1=NULL;
+#line 143 "utilities/s-buffer/sb_qb64pe_extension.bm"
+if (!byte_element_287_1){
+#line 143 "utilities/s-buffer/sb_qb64pe_extension.bm"
+if ((mem_static_pointer+=12)<mem_static_limit) byte_element_287_1=(byte_element_struct*)(mem_static_pointer-12); else byte_element_287_1=(byte_element_struct*)mem_static_malloc(12);
+#line 143 "utilities/s-buffer/sb_qb64pe_extension.bm"
 }

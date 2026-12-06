@@ -1,4 +1,0 @@
-#line 795 "utilities/type.bas"
-int32 pass322_1;
-#line 798 "utilities/type.bas"
-int32 pass322_2;

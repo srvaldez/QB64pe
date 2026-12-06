@@ -1,18 +1,32 @@
-int16 *_FUNC_ISBUFCHANGED_INTEGER_ISBUFCHANGED=NULL;
-#line 573 "utilities/s-buffer/simplebuffer.bm"
-if(_FUNC_ISBUFCHANGED_INTEGER_ISBUFCHANGED==NULL){
-#line 573 "utilities/s-buffer/simplebuffer.bm"
-_FUNC_ISBUFCHANGED_INTEGER_ISBUFCHANGED=(int16*)mem_static_malloc(2);
-#line 573 "utilities/s-buffer/simplebuffer.bm"
-*_FUNC_ISBUFCHANGED_INTEGER_ISBUFCHANGED=0;
-#line 573 "utilities/s-buffer/simplebuffer.bm"
+#line 547 "utilities/ini-manager/ini.bm"
+qbs*oldstr239_1=NULL;
+#line 547 "utilities/ini-manager/ini.bm"
+if(_SUB_INIAPPLY_STRING_NEWDOC->tmp||_SUB_INIAPPLY_STRING_NEWDOC->fixed||_SUB_INIAPPLY_STRING_NEWDOC->readonly){
+#line 547 "utilities/ini-manager/ini.bm"
+oldstr239_1=_SUB_INIAPPLY_STRING_NEWDOC;
+#line 547 "utilities/ini-manager/ini.bm"
+if (oldstr239_1->cmem_descriptor){
+#line 547 "utilities/ini-manager/ini.bm"
+_SUB_INIAPPLY_STRING_NEWDOC=qbs_new_cmem(oldstr239_1->len,0);
+#line 547 "utilities/ini-manager/ini.bm"
+}else{
+#line 547 "utilities/ini-manager/ini.bm"
+_SUB_INIAPPLY_STRING_NEWDOC=qbs_new(oldstr239_1->len,0);
+#line 547 "utilities/ini-manager/ini.bm"
 }
-int32 *_FUNC_ISBUFCHANGED_LONG_BUF=NULL;
-#line 575 "utilities/s-buffer/simplebuffer.bm"
-if(_FUNC_ISBUFCHANGED_LONG_BUF==NULL){
-#line 575 "utilities/s-buffer/simplebuffer.bm"
-_FUNC_ISBUFCHANGED_LONG_BUF=(int32*)mem_static_malloc(4);
-#line 575 "utilities/s-buffer/simplebuffer.bm"
-*_FUNC_ISBUFCHANGED_LONG_BUF=0;
-#line 575 "utilities/s-buffer/simplebuffer.bm"
+#line 547 "utilities/ini-manager/ini.bm"
+memcpy(_SUB_INIAPPLY_STRING_NEWDOC->chr,oldstr239_1->chr,oldstr239_1->len);
+#line 547 "utilities/ini-manager/ini.bm"
+}
+qbs *_SUB_INIAPPLY_STRING_OLD=NULL;
+#line 552 "utilities/ini-manager/ini.bm"
+if (!_SUB_INIAPPLY_STRING_OLD)_SUB_INIAPPLY_STRING_OLD=qbs_new(0,0);
+int8 *_SUB_INIAPPLY_BYTE_OLDDIRTY=NULL;
+#line 552 "utilities/ini-manager/ini.bm"
+if(_SUB_INIAPPLY_BYTE_OLDDIRTY==NULL){
+#line 552 "utilities/ini-manager/ini.bm"
+_SUB_INIAPPLY_BYTE_OLDDIRTY=(int8*)mem_static_malloc(1);
+#line 552 "utilities/ini-manager/ini.bm"
+*_SUB_INIAPPLY_BYTE_OLDDIRTY=0;
+#line 552 "utilities/ini-manager/ini.bm"
 }

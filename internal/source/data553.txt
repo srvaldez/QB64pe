@@ -1,349 +1,241 @@
-qbs *_FUNC_WIKIBUILDCINDENT_STRING_WIKIBUILDCINDENT=NULL;
-#line 1241 "ide/wiki/wiki_methods.bas"
-if (!_FUNC_WIKIBUILDCINDENT_STRING_WIKIBUILDCINDENT)_FUNC_WIKIBUILDCINDENT_STRING_WIKIBUILDCINDENT=qbs_new(0,0);
-#line 1241 "ide/wiki/wiki_methods.bas"
+qbs *_FUNC_IDEF1BOX_STRING_IDEF1BOX=NULL;
+#line 20551 "ide/ide_methods.bas"
+if (!_FUNC_IDEF1BOX_STRING_IDEF1BOX)_FUNC_IDEF1BOX_STRING_IDEF1BOX=qbs_new(0,0);
+#line 20551 "ide/ide_methods.bas"
 qbs*oldstr553_1=NULL;
-#line 1241 "ide/wiki/wiki_methods.bas"
-if(_FUNC_WIKIBUILDCINDENT_STRING_A->tmp||_FUNC_WIKIBUILDCINDENT_STRING_A->fixed||_FUNC_WIKIBUILDCINDENT_STRING_A->readonly){
-#line 1241 "ide/wiki/wiki_methods.bas"
-oldstr553_1=_FUNC_WIKIBUILDCINDENT_STRING_A;
-#line 1241 "ide/wiki/wiki_methods.bas"
+#line 20551 "ide/ide_methods.bas"
+if(_FUNC_IDEF1BOX_STRING_LNKS->tmp||_FUNC_IDEF1BOX_STRING_LNKS->fixed||_FUNC_IDEF1BOX_STRING_LNKS->readonly){
+#line 20551 "ide/ide_methods.bas"
+oldstr553_1=_FUNC_IDEF1BOX_STRING_LNKS;
+#line 20551 "ide/ide_methods.bas"
 if (oldstr553_1->cmem_descriptor){
-#line 1241 "ide/wiki/wiki_methods.bas"
-_FUNC_WIKIBUILDCINDENT_STRING_A=qbs_new_cmem(oldstr553_1->len,0);
-#line 1241 "ide/wiki/wiki_methods.bas"
+#line 20551 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_STRING_LNKS=qbs_new_cmem(oldstr553_1->len,0);
+#line 20551 "ide/ide_methods.bas"
 }else{
-#line 1241 "ide/wiki/wiki_methods.bas"
-_FUNC_WIKIBUILDCINDENT_STRING_A=qbs_new(oldstr553_1->len,0);
-#line 1241 "ide/wiki/wiki_methods.bas"
+#line 20551 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_STRING_LNKS=qbs_new(oldstr553_1->len,0);
+#line 20551 "ide/ide_methods.bas"
 }
-#line 1241 "ide/wiki/wiki_methods.bas"
-memcpy(_FUNC_WIKIBUILDCINDENT_STRING_A->chr,oldstr553_1->chr,oldstr553_1->len);
-#line 1241 "ide/wiki/wiki_methods.bas"
+#line 20551 "ide/ide_methods.bas"
+memcpy(_FUNC_IDEF1BOX_STRING_LNKS->chr,oldstr553_1->chr,oldstr553_1->len);
+#line 20551 "ide/ide_methods.bas"
 }
-qbs *_FUNC_WIKIBUILDCINDENT_STRING_ORG=NULL;
-#line 1244 "ide/wiki/wiki_methods.bas"
-if (!_FUNC_WIKIBUILDCINDENT_STRING_ORG)_FUNC_WIKIBUILDCINDENT_STRING_ORG=qbs_new(0,0);
-qbs *_FUNC_WIKIBUILDCINDENT_STRING_B=NULL;
-#line 1244 "ide/wiki/wiki_methods.bas"
-if (!_FUNC_WIKIBUILDCINDENT_STRING_B)_FUNC_WIKIBUILDCINDENT_STRING_B=qbs_new(0,0);
-int32 *_FUNC_WIKIBUILDCINDENT_LONG_I=NULL;
-#line 1245 "ide/wiki/wiki_methods.bas"
-if(_FUNC_WIKIBUILDCINDENT_LONG_I==NULL){
-#line 1245 "ide/wiki/wiki_methods.bas"
-_FUNC_WIKIBUILDCINDENT_LONG_I=(int32*)mem_static_malloc(4);
-#line 1245 "ide/wiki/wiki_methods.bas"
-*_FUNC_WIKIBUILDCINDENT_LONG_I=0;
-#line 1245 "ide/wiki/wiki_methods.bas"
+int32 *_FUNC_IDEF1BOX_LONG_FOCUS=NULL;
+#line 20557 "ide/ide_methods.bas"
+if(_FUNC_IDEF1BOX_LONG_FOCUS==NULL){
+#line 20557 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_LONG_FOCUS=(int32*)mem_static_malloc(4);
+#line 20557 "ide/ide_methods.bas"
+*_FUNC_IDEF1BOX_LONG_FOCUS=0;
+#line 20557 "ide/ide_methods.bas"
 }
-#line 1245 "ide/wiki/wiki_methods.bas"
-int64 fornext_value553_3;
-#line 1245 "ide/wiki/wiki_methods.bas"
-int64 fornext_finalvalue553_3;
-#line 1245 "ide/wiki/wiki_methods.bas"
-int64 fornext_step553_3;
-#line 1245 "ide/wiki/wiki_methods.bas"
-uint8 fornext_step_negative553_3;
-#line 1245 "ide/wiki/wiki_methods.bas"
-byte_element_struct *byte_element_553_4=NULL;
-#line 1245 "ide/wiki/wiki_methods.bas"
-if (!byte_element_553_4){
-#line 1245 "ide/wiki/wiki_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_553_4=(byte_element_struct*)(mem_static_pointer-12); else byte_element_553_4=(byte_element_struct*)mem_static_malloc(12);
-#line 1245 "ide/wiki/wiki_methods.bas"
+void *_FUNC_IDEF1BOX_UDT_P=NULL;
+#line 20558 "ide/ide_methods.bas"
+if(_FUNC_IDEF1BOX_UDT_P==NULL){
+#line 20558 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_UDT_P=(void*)mem_static_malloc(20);
+#line 20558 "ide/ide_methods.bas"
+memset(_FUNC_IDEF1BOX_UDT_P,0,20);
+#line 20558 "ide/ide_methods.bas"
 }
-int32 *_FUNC_WIKIBUILDCINDENT_LONG_II=NULL;
-#line 1247 "ide/wiki/wiki_methods.bas"
-if(_FUNC_WIKIBUILDCINDENT_LONG_II==NULL){
-#line 1247 "ide/wiki/wiki_methods.bas"
-_FUNC_WIKIBUILDCINDENT_LONG_II=(int32*)mem_static_malloc(4);
-#line 1247 "ide/wiki/wiki_methods.bas"
-*_FUNC_WIKIBUILDCINDENT_LONG_II=0;
-#line 1247 "ide/wiki/wiki_methods.bas"
+ptrszint *_FUNC_IDEF1BOX_ARRAY_UDT_O=NULL;
+#line 20559 "ide/ide_methods.bas"
+if (!_FUNC_IDEF1BOX_ARRAY_UDT_O){
+#line 20559 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_ARRAY_UDT_O=(ptrszint*)mem_static_malloc(9*ptrsz);
+#line 20559 "ide/ide_methods.bas"
+new_mem_lock();
+#line 20559 "ide/ide_methods.bas"
+mem_lock_tmp->type=4;
+#line 20559 "ide/ide_methods.bas"
+((ptrszint*)_FUNC_IDEF1BOX_ARRAY_UDT_O)[8]=(ptrszint)mem_lock_tmp;
+#line 20559 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_ARRAY_UDT_O[2]=0;
+#line 20559 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_ARRAY_UDT_O[4]=2147483647;
+#line 20559 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_ARRAY_UDT_O[5]=0;
+#line 20559 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_ARRAY_UDT_O[6]=0;
+#line 20559 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_ARRAY_UDT_O[0]=(ptrszint)nothingvalue;
+#line 20559 "ide/ide_methods.bas"
 }
-#line 1247 "ide/wiki/wiki_methods.bas"
-int64 fornext_value553_6;
-#line 1247 "ide/wiki/wiki_methods.bas"
-int64 fornext_finalvalue553_6;
-#line 1247 "ide/wiki/wiki_methods.bas"
-int64 fornext_step553_6;
-#line 1247 "ide/wiki/wiki_methods.bas"
-uint8 fornext_step_negative553_6;
-#line 1247 "ide/wiki/wiki_methods.bas"
-byte_element_struct *byte_element_553_7=NULL;
-#line 1247 "ide/wiki/wiki_methods.bas"
-if (!byte_element_553_7){
-#line 1247 "ide/wiki/wiki_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_553_7=(byte_element_struct*)(mem_static_pointer-12); else byte_element_553_7=(byte_element_struct*)mem_static_malloc(12);
-#line 1247 "ide/wiki/wiki_methods.bas"
+qbs *_FUNC_IDEF1BOX_STRING1_SEP=NULL;
+#line 20560 "ide/ide_methods.bas"
+if(_FUNC_IDEF1BOX_STRING1_SEP==NULL){
+#line 20560 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_STRING1_SEP=qbs_new_fixed((uint8*)mem_static_malloc(1),1,0);
+#line 20560 "ide/ide_methods.bas"
+memset(_FUNC_IDEF1BOX_STRING1_SEP->chr,0,1);
+#line 20560 "ide/ide_methods.bas"
 }
-#line 1256 "ide/wiki/wiki_methods.bas"
-int64 fornext_value553_9;
-#line 1256 "ide/wiki/wiki_methods.bas"
-int64 fornext_finalvalue553_9;
-#line 1256 "ide/wiki/wiki_methods.bas"
-int64 fornext_step553_9;
-#line 1256 "ide/wiki/wiki_methods.bas"
-uint8 fornext_step_negative553_9;
-#line 1256 "ide/wiki/wiki_methods.bas"
+int32 *_FUNC_IDEF1BOX_LONG_I=NULL;
+#line 20568 "ide/ide_methods.bas"
+if(_FUNC_IDEF1BOX_LONG_I==NULL){
+#line 20568 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_LONG_I=(int32*)mem_static_malloc(4);
+#line 20568 "ide/ide_methods.bas"
+*_FUNC_IDEF1BOX_LONG_I=0;
+#line 20568 "ide/ide_methods.bas"
+}
+#line 20569 "ide/ide_methods.bas"
+int32 pass553_2;
+#line 20569 "ide/ide_methods.bas"
+int32 pass553_3;
+#line 20589 "ide/ide_methods.bas"
+int64 fornext_value553_5;
+#line 20589 "ide/ide_methods.bas"
+int64 fornext_finalvalue553_5;
+#line 20589 "ide/ide_methods.bas"
+int64 fornext_step553_5;
+#line 20589 "ide/ide_methods.bas"
+uint8 fornext_step_negative553_5;
+int32 *_FUNC_IDEF1BOX_LONG_F=NULL;
+#line 20596 "ide/ide_methods.bas"
+if(_FUNC_IDEF1BOX_LONG_F==NULL){
+#line 20596 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_LONG_F=(int32*)mem_static_malloc(4);
+#line 20596 "ide/ide_methods.bas"
+*_FUNC_IDEF1BOX_LONG_F=0;
+#line 20596 "ide/ide_methods.bas"
+}
+int32 *_FUNC_IDEF1BOX_LONG_CX=NULL;
+#line 20596 "ide/ide_methods.bas"
+if(_FUNC_IDEF1BOX_LONG_CX==NULL){
+#line 20596 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_LONG_CX=(int32*)mem_static_malloc(4);
+#line 20596 "ide/ide_methods.bas"
+*_FUNC_IDEF1BOX_LONG_CX=0;
+#line 20596 "ide/ide_methods.bas"
+}
+int32 *_FUNC_IDEF1BOX_LONG_CY=NULL;
+#line 20596 "ide/ide_methods.bas"
+if(_FUNC_IDEF1BOX_LONG_CY==NULL){
+#line 20596 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_LONG_CY=(int32*)mem_static_malloc(4);
+#line 20596 "ide/ide_methods.bas"
+*_FUNC_IDEF1BOX_LONG_CY=0;
+#line 20596 "ide/ide_methods.bas"
+}
+#line 20597 "ide/ide_methods.bas"
+int64 fornext_value553_8;
+#line 20597 "ide/ide_methods.bas"
+int64 fornext_finalvalue553_8;
+#line 20597 "ide/ide_methods.bas"
+int64 fornext_step553_8;
+#line 20597 "ide/ide_methods.bas"
+uint8 fornext_step_negative553_8;
+int32 *_FUNC_IDEF1BOX_LONG_LASTFOCUS=NULL;
+#line 20607 "ide/ide_methods.bas"
+if(_FUNC_IDEF1BOX_LONG_LASTFOCUS==NULL){
+#line 20607 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_LONG_LASTFOCUS=(int32*)mem_static_malloc(4);
+#line 20607 "ide/ide_methods.bas"
+*_FUNC_IDEF1BOX_LONG_LASTFOCUS=0;
+#line 20607 "ide/ide_methods.bas"
+}
+int32 *_FUNC_IDEF1BOX_LONG_CHANGE=NULL;
+#line 20618 "ide/ide_methods.bas"
+if(_FUNC_IDEF1BOX_LONG_CHANGE==NULL){
+#line 20618 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_LONG_CHANGE=(int32*)mem_static_malloc(4);
+#line 20618 "ide/ide_methods.bas"
+*_FUNC_IDEF1BOX_LONG_CHANGE=0;
+#line 20618 "ide/ide_methods.bas"
+}
+int32 *_FUNC_IDEF1BOX_LONG_MOUSEDOWN=NULL;
+#line 20623 "ide/ide_methods.bas"
+if(_FUNC_IDEF1BOX_LONG_MOUSEDOWN==NULL){
+#line 20623 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_LONG_MOUSEDOWN=(int32*)mem_static_malloc(4);
+#line 20623 "ide/ide_methods.bas"
+*_FUNC_IDEF1BOX_LONG_MOUSEDOWN=0;
+#line 20623 "ide/ide_methods.bas"
+}
+int32 *_FUNC_IDEF1BOX_LONG_MOUSEUP=NULL;
+#line 20624 "ide/ide_methods.bas"
+if(_FUNC_IDEF1BOX_LONG_MOUSEUP==NULL){
+#line 20624 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_LONG_MOUSEUP=(int32*)mem_static_malloc(4);
+#line 20624 "ide/ide_methods.bas"
+*_FUNC_IDEF1BOX_LONG_MOUSEUP=0;
+#line 20624 "ide/ide_methods.bas"
+}
+int32 *_FUNC_IDEF1BOX_LONG_ALT=NULL;
+#line 20626 "ide/ide_methods.bas"
+if(_FUNC_IDEF1BOX_LONG_ALT==NULL){
+#line 20626 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_LONG_ALT=(int32*)mem_static_malloc(4);
+#line 20626 "ide/ide_methods.bas"
+*_FUNC_IDEF1BOX_LONG_ALT=0;
+#line 20626 "ide/ide_methods.bas"
+}
+int32 *_FUNC_IDEF1BOX_LONG_OLDALT=NULL;
+#line 20626 "ide/ide_methods.bas"
+if(_FUNC_IDEF1BOX_LONG_OLDALT==NULL){
+#line 20626 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_LONG_OLDALT=(int32*)mem_static_malloc(4);
+#line 20626 "ide/ide_methods.bas"
+*_FUNC_IDEF1BOX_LONG_OLDALT=0;
+#line 20626 "ide/ide_methods.bas"
+}
+qbs *_FUNC_IDEF1BOX_STRING_ALTLETTER=NULL;
+#line 20632 "ide/ide_methods.bas"
+if (!_FUNC_IDEF1BOX_STRING_ALTLETTER)_FUNC_IDEF1BOX_STRING_ALTLETTER=qbs_new(0,0);
+#line 20634 "ide/ide_methods.bas"
 byte_element_struct *byte_element_553_10=NULL;
-#line 1256 "ide/wiki/wiki_methods.bas"
+#line 20634 "ide/ide_methods.bas"
 if (!byte_element_553_10){
-#line 1256 "ide/wiki/wiki_methods.bas"
+#line 20634 "ide/ide_methods.bas"
 if ((mem_static_pointer+=12)<mem_static_limit) byte_element_553_10=(byte_element_struct*)(mem_static_pointer-12); else byte_element_553_10=(byte_element_struct*)mem_static_malloc(12);
-#line 1256 "ide/wiki/wiki_methods.bas"
+#line 20634 "ide/ide_methods.bas"
 }
-#line 1258 "ide/wiki/wiki_methods.bas"
+int32 *_FUNC_IDEF1BOX_LONG_K=NULL;
+#line 20635 "ide/ide_methods.bas"
+if(_FUNC_IDEF1BOX_LONG_K==NULL){
+#line 20635 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_LONG_K=(int32*)mem_static_malloc(4);
+#line 20635 "ide/ide_methods.bas"
+*_FUNC_IDEF1BOX_LONG_K=0;
+#line 20635 "ide/ide_methods.bas"
+}
+int32 *_FUNC_IDEF1BOX_LONG_INFO=NULL;
+#line 20643 "ide/ide_methods.bas"
+if(_FUNC_IDEF1BOX_LONG_INFO==NULL){
+#line 20643 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_LONG_INFO=(int32*)mem_static_malloc(4);
+#line 20643 "ide/ide_methods.bas"
+*_FUNC_IDEF1BOX_LONG_INFO=0;
+#line 20643 "ide/ide_methods.bas"
+}
+#line 20650 "ide/ide_methods.bas"
 int64 fornext_value553_12;
-#line 1258 "ide/wiki/wiki_methods.bas"
+#line 20650 "ide/ide_methods.bas"
 int64 fornext_finalvalue553_12;
-#line 1258 "ide/wiki/wiki_methods.bas"
+#line 20650 "ide/ide_methods.bas"
 int64 fornext_step553_12;
-#line 1258 "ide/wiki/wiki_methods.bas"
+#line 20650 "ide/ide_methods.bas"
 uint8 fornext_step_negative553_12;
-#line 1258 "ide/wiki/wiki_methods.bas"
-byte_element_struct *byte_element_553_13=NULL;
-#line 1258 "ide/wiki/wiki_methods.bas"
-if (!byte_element_553_13){
-#line 1258 "ide/wiki/wiki_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_553_13=(byte_element_struct*)(mem_static_pointer-12); else byte_element_553_13=(byte_element_struct*)mem_static_malloc(12);
-#line 1258 "ide/wiki/wiki_methods.bas"
+int32 *_FUNC_IDEF1BOX_LONG_T=NULL;
+#line 20651 "ide/ide_methods.bas"
+if(_FUNC_IDEF1BOX_LONG_T==NULL){
+#line 20651 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_LONG_T=(int32*)mem_static_malloc(4);
+#line 20651 "ide/ide_methods.bas"
+*_FUNC_IDEF1BOX_LONG_T=0;
+#line 20651 "ide/ide_methods.bas"
 }
-#line 1267 "ide/wiki/wiki_methods.bas"
-int64 fornext_value553_15;
-#line 1267 "ide/wiki/wiki_methods.bas"
-int64 fornext_finalvalue553_15;
-#line 1267 "ide/wiki/wiki_methods.bas"
-int64 fornext_step553_15;
-#line 1267 "ide/wiki/wiki_methods.bas"
-uint8 fornext_step_negative553_15;
-#line 1267 "ide/wiki/wiki_methods.bas"
-byte_element_struct *byte_element_553_16=NULL;
-#line 1267 "ide/wiki/wiki_methods.bas"
-if (!byte_element_553_16){
-#line 1267 "ide/wiki/wiki_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_553_16=(byte_element_struct*)(mem_static_pointer-12); else byte_element_553_16=(byte_element_struct*)mem_static_malloc(12);
-#line 1267 "ide/wiki/wiki_methods.bas"
+int32 *_FUNC_IDEF1BOX_LONG_FOCUSOFFSET=NULL;
+#line 20653 "ide/ide_methods.bas"
+if(_FUNC_IDEF1BOX_LONG_FOCUSOFFSET==NULL){
+#line 20653 "ide/ide_methods.bas"
+_FUNC_IDEF1BOX_LONG_FOCUSOFFSET=(int32*)mem_static_malloc(4);
+#line 20653 "ide/ide_methods.bas"
+*_FUNC_IDEF1BOX_LONG_FOCUSOFFSET=0;
+#line 20653 "ide/ide_methods.bas"
 }
-#line 1269 "ide/wiki/wiki_methods.bas"
-int64 fornext_value553_18;
-#line 1269 "ide/wiki/wiki_methods.bas"
-int64 fornext_finalvalue553_18;
-#line 1269 "ide/wiki/wiki_methods.bas"
-int64 fornext_step553_18;
-#line 1269 "ide/wiki/wiki_methods.bas"
-uint8 fornext_step_negative553_18;
-#line 1269 "ide/wiki/wiki_methods.bas"
-byte_element_struct *byte_element_553_19=NULL;
-#line 1269 "ide/wiki/wiki_methods.bas"
-if (!byte_element_553_19){
-#line 1269 "ide/wiki/wiki_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_553_19=(byte_element_struct*)(mem_static_pointer-12); else byte_element_553_19=(byte_element_struct*)mem_static_malloc(12);
-#line 1269 "ide/wiki/wiki_methods.bas"
-}
-#line 1275 "ide/wiki/wiki_methods.bas"
-int64 fornext_value553_21;
-#line 1275 "ide/wiki/wiki_methods.bas"
-int64 fornext_finalvalue553_21;
-#line 1275 "ide/wiki/wiki_methods.bas"
-int64 fornext_step553_21;
-#line 1275 "ide/wiki/wiki_methods.bas"
-uint8 fornext_step_negative553_21;
-#line 1275 "ide/wiki/wiki_methods.bas"
-byte_element_struct *byte_element_553_22=NULL;
-#line 1275 "ide/wiki/wiki_methods.bas"
-if (!byte_element_553_22){
-#line 1275 "ide/wiki/wiki_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_553_22=(byte_element_struct*)(mem_static_pointer-12); else byte_element_553_22=(byte_element_struct*)mem_static_malloc(12);
-#line 1275 "ide/wiki/wiki_methods.bas"
-}
-#line 1283 "ide/wiki/wiki_methods.bas"
-int64 fornext_value553_24;
-#line 1283 "ide/wiki/wiki_methods.bas"
-int64 fornext_finalvalue553_24;
-#line 1283 "ide/wiki/wiki_methods.bas"
-int64 fornext_step553_24;
-#line 1283 "ide/wiki/wiki_methods.bas"
-uint8 fornext_step_negative553_24;
-#line 1283 "ide/wiki/wiki_methods.bas"
-byte_element_struct *byte_element_553_25=NULL;
-#line 1283 "ide/wiki/wiki_methods.bas"
-if (!byte_element_553_25){
-#line 1283 "ide/wiki/wiki_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_553_25=(byte_element_struct*)(mem_static_pointer-12); else byte_element_553_25=(byte_element_struct*)mem_static_malloc(12);
-#line 1283 "ide/wiki/wiki_methods.bas"
-}
-#line 1289 "ide/wiki/wiki_methods.bas"
-int64 fornext_value553_27;
-#line 1289 "ide/wiki/wiki_methods.bas"
-int64 fornext_finalvalue553_27;
-#line 1289 "ide/wiki/wiki_methods.bas"
-int64 fornext_step553_27;
-#line 1289 "ide/wiki/wiki_methods.bas"
-uint8 fornext_step_negative553_27;
-#line 1289 "ide/wiki/wiki_methods.bas"
-byte_element_struct *byte_element_553_28=NULL;
-#line 1289 "ide/wiki/wiki_methods.bas"
-if (!byte_element_553_28){
-#line 1289 "ide/wiki/wiki_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_553_28=(byte_element_struct*)(mem_static_pointer-12); else byte_element_553_28=(byte_element_struct*)mem_static_malloc(12);
-#line 1289 "ide/wiki/wiki_methods.bas"
-}
-#line 1291 "ide/wiki/wiki_methods.bas"
-int64 fornext_value553_30;
-#line 1291 "ide/wiki/wiki_methods.bas"
-int64 fornext_finalvalue553_30;
-#line 1291 "ide/wiki/wiki_methods.bas"
-int64 fornext_step553_30;
-#line 1291 "ide/wiki/wiki_methods.bas"
-uint8 fornext_step_negative553_30;
-qbs *_FUNC_WIKIBUILDCINDENT_STRING_ENT=NULL;
-#line 1292 "ide/wiki/wiki_methods.bas"
-if (!_FUNC_WIKIBUILDCINDENT_STRING_ENT)_FUNC_WIKIBUILDCINDENT_STRING_ENT=qbs_new(0,0);
-#line 1293 "ide/wiki/wiki_methods.bas"
-byte_element_struct *byte_element_553_31=NULL;
-#line 1293 "ide/wiki/wiki_methods.bas"
-if (!byte_element_553_31){
-#line 1293 "ide/wiki/wiki_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_553_31=(byte_element_struct*)(mem_static_pointer-12); else byte_element_553_31=(byte_element_struct*)mem_static_malloc(12);
-#line 1293 "ide/wiki/wiki_methods.bas"
-}
-#line 1295 "ide/wiki/wiki_methods.bas"
-byte_element_struct *byte_element_553_32=NULL;
-#line 1295 "ide/wiki/wiki_methods.bas"
-if (!byte_element_553_32){
-#line 1295 "ide/wiki/wiki_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_553_32=(byte_element_struct*)(mem_static_pointer-12); else byte_element_553_32=(byte_element_struct*)mem_static_malloc(12);
-#line 1295 "ide/wiki/wiki_methods.bas"
-}
-#line 1303 "ide/wiki/wiki_methods.bas"
-int64 fornext_value553_34;
-#line 1303 "ide/wiki/wiki_methods.bas"
-int64 fornext_finalvalue553_34;
-#line 1303 "ide/wiki/wiki_methods.bas"
-int64 fornext_step553_34;
-#line 1303 "ide/wiki/wiki_methods.bas"
-uint8 fornext_step_negative553_34;
-#line 1303 "ide/wiki/wiki_methods.bas"
-byte_element_struct *byte_element_553_35=NULL;
-#line 1303 "ide/wiki/wiki_methods.bas"
-if (!byte_element_553_35){
-#line 1303 "ide/wiki/wiki_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_553_35=(byte_element_struct*)(mem_static_pointer-12); else byte_element_553_35=(byte_element_struct*)mem_static_malloc(12);
-#line 1303 "ide/wiki/wiki_methods.bas"
-}
-#line 1304 "ide/wiki/wiki_methods.bas"
-byte_element_struct *byte_element_553_36=NULL;
-#line 1304 "ide/wiki/wiki_methods.bas"
-if (!byte_element_553_36){
-#line 1304 "ide/wiki/wiki_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_553_36=(byte_element_struct*)(mem_static_pointer-12); else byte_element_553_36=(byte_element_struct*)mem_static_malloc(12);
-#line 1304 "ide/wiki/wiki_methods.bas"
-}
-qbs *_FUNC_WIKIBUILDCINDENT_STRING_UTF=NULL;
-#line 1306 "ide/wiki/wiki_methods.bas"
-if (!_FUNC_WIKIBUILDCINDENT_STRING_UTF)_FUNC_WIKIBUILDCINDENT_STRING_UTF=qbs_new(0,0);
-#line 1307 "ide/wiki/wiki_methods.bas"
-int64 fornext_value553_38;
-#line 1307 "ide/wiki/wiki_methods.bas"
-int64 fornext_finalvalue553_38;
-#line 1307 "ide/wiki/wiki_methods.bas"
-int64 fornext_step553_38;
-#line 1307 "ide/wiki/wiki_methods.bas"
-uint8 fornext_step_negative553_38;
-#line 1315 "ide/wiki/wiki_methods.bas"
-byte_element_struct *byte_element_553_39=NULL;
-#line 1315 "ide/wiki/wiki_methods.bas"
-if (!byte_element_553_39){
-#line 1315 "ide/wiki/wiki_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_553_39=(byte_element_struct*)(mem_static_pointer-12); else byte_element_553_39=(byte_element_struct*)mem_static_malloc(12);
-#line 1315 "ide/wiki/wiki_methods.bas"
-}
-#line 1318 "ide/wiki/wiki_methods.bas"
-int64 fornext_value553_41;
-#line 1318 "ide/wiki/wiki_methods.bas"
-int64 fornext_finalvalue553_41;
-#line 1318 "ide/wiki/wiki_methods.bas"
-int64 fornext_step553_41;
-#line 1318 "ide/wiki/wiki_methods.bas"
-uint8 fornext_step_negative553_41;
-#line 1326 "ide/wiki/wiki_methods.bas"
-byte_element_struct *byte_element_553_42=NULL;
-#line 1326 "ide/wiki/wiki_methods.bas"
-if (!byte_element_553_42){
-#line 1326 "ide/wiki/wiki_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_553_42=(byte_element_struct*)(mem_static_pointer-12); else byte_element_553_42=(byte_element_struct*)mem_static_malloc(12);
-#line 1326 "ide/wiki/wiki_methods.bas"
-}
-#line 1329 "ide/wiki/wiki_methods.bas"
-int64 fornext_value553_44;
-#line 1329 "ide/wiki/wiki_methods.bas"
-int64 fornext_finalvalue553_44;
-#line 1329 "ide/wiki/wiki_methods.bas"
-int64 fornext_step553_44;
-#line 1329 "ide/wiki/wiki_methods.bas"
-uint8 fornext_step_negative553_44;
-int32 *_FUNC_WIKIBUILDCINDENT_LONG_ST=NULL;
-#line 1346 "ide/wiki/wiki_methods.bas"
-if(_FUNC_WIKIBUILDCINDENT_LONG_ST==NULL){
-#line 1346 "ide/wiki/wiki_methods.bas"
-_FUNC_WIKIBUILDCINDENT_LONG_ST=(int32*)mem_static_malloc(4);
-#line 1346 "ide/wiki/wiki_methods.bas"
-*_FUNC_WIKIBUILDCINDENT_LONG_ST=0;
-#line 1346 "ide/wiki/wiki_methods.bas"
-}
-int32 *_FUNC_WIKIBUILDCINDENT_LONG_BR=NULL;
-#line 1346 "ide/wiki/wiki_methods.bas"
-if(_FUNC_WIKIBUILDCINDENT_LONG_BR==NULL){
-#line 1346 "ide/wiki/wiki_methods.bas"
-_FUNC_WIKIBUILDCINDENT_LONG_BR=(int32*)mem_static_malloc(4);
-#line 1346 "ide/wiki/wiki_methods.bas"
-*_FUNC_WIKIBUILDCINDENT_LONG_BR=0;
-#line 1346 "ide/wiki/wiki_methods.bas"
-}
-qbs *_FUNC_WIKIBUILDCINDENT_STRING_RES=NULL;
-#line 1346 "ide/wiki/wiki_methods.bas"
-if (!_FUNC_WIKIBUILDCINDENT_STRING_RES)_FUNC_WIKIBUILDCINDENT_STRING_RES=qbs_new(0,0);
-#line 1347 "ide/wiki/wiki_methods.bas"
-byte_element_struct *byte_element_553_46=NULL;
-#line 1347 "ide/wiki/wiki_methods.bas"
-if (!byte_element_553_46){
-#line 1347 "ide/wiki/wiki_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_553_46=(byte_element_struct*)(mem_static_pointer-12); else byte_element_553_46=(byte_element_struct*)mem_static_malloc(12);
-#line 1347 "ide/wiki/wiki_methods.bas"
-}
-int32 *_FUNC_WIKIBUILDCINDENT_LONG_WS=NULL;
-#line 1348 "ide/wiki/wiki_methods.bas"
-if(_FUNC_WIKIBUILDCINDENT_LONG_WS==NULL){
-#line 1348 "ide/wiki/wiki_methods.bas"
-_FUNC_WIKIBUILDCINDENT_LONG_WS=(int32*)mem_static_malloc(4);
-#line 1348 "ide/wiki/wiki_methods.bas"
-*_FUNC_WIKIBUILDCINDENT_LONG_WS=0;
-#line 1348 "ide/wiki/wiki_methods.bas"
-}
-int32 *_FUNC_WIKIBUILDCINDENT_LONG_LB=NULL;
-#line 1348 "ide/wiki/wiki_methods.bas"
-if(_FUNC_WIKIBUILDCINDENT_LONG_LB==NULL){
-#line 1348 "ide/wiki/wiki_methods.bas"
-_FUNC_WIKIBUILDCINDENT_LONG_LB=(int32*)mem_static_malloc(4);
-#line 1348 "ide/wiki/wiki_methods.bas"
-*_FUNC_WIKIBUILDCINDENT_LONG_LB=0;
-#line 1348 "ide/wiki/wiki_methods.bas"
-}
-#line 1352 "ide/wiki/wiki_methods.bas"
-byte_element_struct *byte_element_553_47=NULL;
-#line 1352 "ide/wiki/wiki_methods.bas"
-if (!byte_element_553_47){
-#line 1352 "ide/wiki/wiki_methods.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_553_47=(byte_element_struct*)(mem_static_pointer-12); else byte_element_553_47=(byte_element_struct*)mem_static_malloc(12);
-#line 1352 "ide/wiki/wiki_methods.bas"
-}
-int32 *_FUNC_WIKIBUILDCINDENT_LONG_CI=NULL;
-#line 1361 "ide/wiki/wiki_methods.bas"
-if(_FUNC_WIKIBUILDCINDENT_LONG_CI==NULL){
-#line 1361 "ide/wiki/wiki_methods.bas"
-_FUNC_WIKIBUILDCINDENT_LONG_CI=(int32*)mem_static_malloc(4);
-#line 1361 "ide/wiki/wiki_methods.bas"
-*_FUNC_WIKIBUILDCINDENT_LONG_CI=0;
-#line 1361 "ide/wiki/wiki_methods.bas"
-}
+qbs *_FUNC_IDEF1BOX_STRING_F=NULL;
+#line 20660 "ide/ide_methods.bas"
+if (!_FUNC_IDEF1BOX_STRING_F)_FUNC_IDEF1BOX_STRING_F=qbs_new(0,0);

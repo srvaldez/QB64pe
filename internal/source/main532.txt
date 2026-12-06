@@ -1,302 +1,228 @@
-#line 21087 "ide/ide_methods.bas"
-qbs* FUNC_GETSELECTEDTEXT(int8*_FUNC_GETSELECTEDTEXT_BYTE_MULTILINE){
-#line 21087 "ide/ide_methods.bas"
+#line 18311 "ide/ide_methods.bas"
+uint32 FUNC_GETCURRENTCOLOR(int16*_FUNC_GETCURRENTCOLOR_INTEGER_SELECTION){
+#line 18311 "ide/ide_methods.bas"
 qbs *tqbs;
-#line 21087 "ide/ide_methods.bas"
+#line 18311 "ide/ide_methods.bas"
 ptrszint tmp_long;
-#line 21087 "ide/ide_methods.bas"
+#line 18311 "ide/ide_methods.bas"
 int32 tmp_fileno;
-#line 21087 "ide/ide_methods.bas"
+#line 18311 "ide/ide_methods.bas"
 uint32 qbs_tmp_base=qbs_tmp_list_nexti;
-#line 21087 "ide/ide_methods.bas"
+#line 18311 "ide/ide_methods.bas"
 uint8 *tmp_mem_static_pointer=mem_static_pointer;
-#line 21087 "ide/ide_methods.bas"
+#line 18311 "ide/ide_methods.bas"
 uint32 tmp_cmem_sp=cmem_sp;
-#line 21087 "ide/ide_methods.bas"
+#line 18311 "ide/ide_methods.bas"
 #include "data532.txt"
-#line 21087 "ide/ide_methods.bas"
+#line 18311 "ide/ide_methods.bas"
 mem_lock *sf_mem_lock;
-#line 21087 "ide/ide_methods.bas"
+#line 18311 "ide/ide_methods.bas"
 new_mem_lock();
-#line 21087 "ide/ide_methods.bas"
+#line 18311 "ide/ide_methods.bas"
 sf_mem_lock=mem_lock_tmp;
-#line 21087 "ide/ide_methods.bas"
+#line 18311 "ide/ide_methods.bas"
 sf_mem_lock->type=3;
-#line 21087 "ide/ide_methods.bas"
+#line 18311 "ide/ide_methods.bas"
 libqb_check_stack();
-#line 21087 "ide/ide_methods.bas"
+#line 18311 "ide/ide_methods.bas"
 if (is_error_pending()) goto exit_subfunc;
-#line 21088 "ide/ide_methods.bas"
+#line 18312 "ide/ide_methods.bas"
 S_532_1:;
-#line 21088 "ide/ide_methods.bas"
-if ((*__LONG_IDESELECT)||is_error_pending()){
-#line 21088 "ide/ide_methods.bas"
-if(qbevent){evnt(30100,21088,"ide_methods.bas");if(r)goto S_532_1;}
-#line 21089 "ide/ide_methods.bas"
+#line 18312 "ide/ide_methods.bas"
+if(qbevent){evnt(30488,18312,"ide_methods.bas");if(r)goto S_532_1;}
+#line 18313 "ide/ide_methods.bas"
+S_532_2:;
+#line 18313 "ide/ide_methods.bas"
+if (((*_FUNC_GETCURRENTCOLOR_INTEGER_SELECTION==( 1 )))||is_error_pending()){
+#line 18313 "ide/ide_methods.bas"
+if(qbevent){evnt(30488,18313,"ide_methods.bas");if(r)goto S_532_2;}
+#line 18313 "ide/ide_methods.bas"
 do{
-#line 21089 "ide/ide_methods.bas"
-*_FUNC_GETSELECTEDTEXT_LONG_SY1=*__LONG_IDESELECTY1;
-#line 21089 "ide/ide_methods.bas"
-if(!qbevent)break;evnt(30100,21089,"ide_methods.bas");}while(r);
-#line 21090 "ide/ide_methods.bas"
-do{
-#line 21090 "ide/ide_methods.bas"
-*_FUNC_GETSELECTEDTEXT_LONG_SY2=*__LONG_IDECY;
-#line 21090 "ide/ide_methods.bas"
-if(!qbevent)break;evnt(30100,21090,"ide_methods.bas");}while(r);
-#line 21091 "ide/ide_methods.bas"
+#line 18313 "ide/ide_methods.bas"
+*_FUNC_GETCURRENTCOLOR_ULONG_GETCURRENTCOLOR=*__ULONG_IDETEXTCOLOR;
+#line 18313 "ide/ide_methods.bas"
+if(!qbevent)break;evnt(30488,18313,"ide_methods.bas");}while(r);
+#line 18314 "ide/ide_methods.bas"
+sc_ec_460_end:;
+#line 18314 "ide/ide_methods.bas"
+goto sc_532_1_end;
+#line 18314 "ide/ide_methods.bas"
+}
+#line 18314 "ide/ide_methods.bas"
 S_532_4:;
-#line 21091 "ide/ide_methods.bas"
-if ((-(*_FUNC_GETSELECTEDTEXT_LONG_SY1>*_FUNC_GETSELECTEDTEXT_LONG_SY2))||is_error_pending()){
-#line 21091 "ide/ide_methods.bas"
-if(qbevent){evnt(30100,21091,"ide_methods.bas");if(r)goto S_532_4;}
-#line 21091 "ide/ide_methods.bas"
+#line 18314 "ide/ide_methods.bas"
+if (((*_FUNC_GETCURRENTCOLOR_INTEGER_SELECTION==( 2 )))||is_error_pending()){
+#line 18314 "ide/ide_methods.bas"
+if(qbevent){evnt(30488,18314,"ide_methods.bas");if(r)goto S_532_4;}
+#line 18314 "ide/ide_methods.bas"
 do{
-#line 21091 "ide/ide_methods.bas"
-swap_32(&*_FUNC_GETSELECTEDTEXT_LONG_SY1,&*_FUNC_GETSELECTEDTEXT_LONG_SY2);
-#line 21091 "ide/ide_methods.bas"
-if(!qbevent)break;evnt(30100,21091,"ide_methods.bas");}while(r);
-#line 21091 "ide/ide_methods.bas"
+#line 18314 "ide/ide_methods.bas"
+*_FUNC_GETCURRENTCOLOR_ULONG_GETCURRENTCOLOR=*__ULONG_IDEKEYWORDCOLOR;
+#line 18314 "ide/ide_methods.bas"
+if(!qbevent)break;evnt(30488,18314,"ide_methods.bas");}while(r);
+#line 18315 "ide/ide_methods.bas"
+sc_ec_461_end:;
+#line 18315 "ide/ide_methods.bas"
+goto sc_532_1_end;
+#line 18315 "ide/ide_methods.bas"
 }
-#line 21092 "ide/ide_methods.bas"
+#line 18315 "ide/ide_methods.bas"
+S_532_6:;
+#line 18315 "ide/ide_methods.bas"
+if (((*_FUNC_GETCURRENTCOLOR_INTEGER_SELECTION==( 3 )))||is_error_pending()){
+#line 18315 "ide/ide_methods.bas"
+if(qbevent){evnt(30488,18315,"ide_methods.bas");if(r)goto S_532_6;}
+#line 18315 "ide/ide_methods.bas"
 do{
-#line 21092 "ide/ide_methods.bas"
-*_FUNC_GETSELECTEDTEXT_LONG_SX1=*__LONG_IDESELECTX1;
-#line 21092 "ide/ide_methods.bas"
-if(!qbevent)break;evnt(30100,21092,"ide_methods.bas");}while(r);
-#line 21093 "ide/ide_methods.bas"
-do{
-#line 21093 "ide/ide_methods.bas"
-*_FUNC_GETSELECTEDTEXT_LONG_SX2=*__LONG_IDECX;
-#line 21093 "ide/ide_methods.bas"
-if(!qbevent)break;evnt(30100,21093,"ide_methods.bas");}while(r);
-#line 21094 "ide/ide_methods.bas"
-S_532_9:;
-#line 21094 "ide/ide_methods.bas"
-if ((-(*_FUNC_GETSELECTEDTEXT_LONG_SX1>*_FUNC_GETSELECTEDTEXT_LONG_SX2))||is_error_pending()){
-#line 21094 "ide/ide_methods.bas"
-if(qbevent){evnt(30100,21094,"ide_methods.bas");if(r)goto S_532_9;}
-#line 21094 "ide/ide_methods.bas"
-do{
-#line 21094 "ide/ide_methods.bas"
-swap_32(&*_FUNC_GETSELECTEDTEXT_LONG_SX1,&*_FUNC_GETSELECTEDTEXT_LONG_SX2);
-#line 21094 "ide/ide_methods.bas"
-if(!qbevent)break;evnt(30100,21094,"ide_methods.bas");}while(r);
-#line 21094 "ide/ide_methods.bas"
+#line 18315 "ide/ide_methods.bas"
+*_FUNC_GETCURRENTCOLOR_ULONG_GETCURRENTCOLOR=*__ULONG_IDENUMBERSCOLOR;
+#line 18315 "ide/ide_methods.bas"
+if(!qbevent)break;evnt(30488,18315,"ide_methods.bas");}while(r);
+#line 18316 "ide/ide_methods.bas"
+sc_ec_462_end:;
+#line 18316 "ide/ide_methods.bas"
+goto sc_532_1_end;
+#line 18316 "ide/ide_methods.bas"
 }
-#line 21095 "ide/ide_methods.bas"
+#line 18316 "ide/ide_methods.bas"
+S_532_8:;
+#line 18316 "ide/ide_methods.bas"
+if (((*_FUNC_GETCURRENTCOLOR_INTEGER_SELECTION==( 4 )))||is_error_pending()){
+#line 18316 "ide/ide_methods.bas"
+if(qbevent){evnt(30488,18316,"ide_methods.bas");if(r)goto S_532_8;}
+#line 18316 "ide/ide_methods.bas"
+do{
+#line 18316 "ide/ide_methods.bas"
+*_FUNC_GETCURRENTCOLOR_ULONG_GETCURRENTCOLOR=*__ULONG_IDEQUOTECOLOR;
+#line 18316 "ide/ide_methods.bas"
+if(!qbevent)break;evnt(30488,18316,"ide_methods.bas");}while(r);
+#line 18317 "ide/ide_methods.bas"
+sc_ec_463_end:;
+#line 18317 "ide/ide_methods.bas"
+goto sc_532_1_end;
+#line 18317 "ide/ide_methods.bas"
+}
+#line 18317 "ide/ide_methods.bas"
+S_532_10:;
+#line 18317 "ide/ide_methods.bas"
+if (((*_FUNC_GETCURRENTCOLOR_INTEGER_SELECTION==( 5 )))||is_error_pending()){
+#line 18317 "ide/ide_methods.bas"
+if(qbevent){evnt(30488,18317,"ide_methods.bas");if(r)goto S_532_10;}
+#line 18317 "ide/ide_methods.bas"
+do{
+#line 18317 "ide/ide_methods.bas"
+*_FUNC_GETCURRENTCOLOR_ULONG_GETCURRENTCOLOR=*__ULONG_IDEMETACOMMANDCOLOR;
+#line 18317 "ide/ide_methods.bas"
+if(!qbevent)break;evnt(30488,18317,"ide_methods.bas");}while(r);
+#line 18318 "ide/ide_methods.bas"
+sc_ec_464_end:;
+#line 18318 "ide/ide_methods.bas"
+goto sc_532_1_end;
+#line 18318 "ide/ide_methods.bas"
+}
+#line 18318 "ide/ide_methods.bas"
 S_532_12:;
-#line 21095 "ide/ide_methods.bas"
-fornext_value532_2=*_FUNC_GETSELECTEDTEXT_LONG_SY1;
-#line 21095 "ide/ide_methods.bas"
-fornext_finalvalue532_2=*_FUNC_GETSELECTEDTEXT_LONG_SY2;
-#line 21095 "ide/ide_methods.bas"
-fornext_step532_2= 1 ;
-#line 21095 "ide/ide_methods.bas"
-if (fornext_step532_2<0) fornext_step_negative532_2=1; else fornext_step_negative532_2=0;
-#line 21095 "ide/ide_methods.bas"
-if (is_error_pending()) goto fornext_error532_2;
-#line 21095 "ide/ide_methods.bas"
-goto fornext_entrylabel532_2;
-#line 21095 "ide/ide_methods.bas"
-while(1){
-#line 21095 "ide/ide_methods.bas"
-fornext_value532_2=fornext_step532_2+(*_FUNC_GETSELECTEDTEXT_LONG_Y);
-#line 21095 "ide/ide_methods.bas"
-fornext_entrylabel532_2:
-#line 21095 "ide/ide_methods.bas"
-*_FUNC_GETSELECTEDTEXT_LONG_Y=fornext_value532_2;
-#line 21095 "ide/ide_methods.bas"
-if (fornext_step_negative532_2){
-#line 21095 "ide/ide_methods.bas"
-if (fornext_value532_2<fornext_finalvalue532_2) break;
-#line 21095 "ide/ide_methods.bas"
-}else{
-#line 21095 "ide/ide_methods.bas"
-if (fornext_value532_2>fornext_finalvalue532_2) break;
-#line 21095 "ide/ide_methods.bas"
-}
-#line 21095 "ide/ide_methods.bas"
-fornext_error532_2:;
-#line 21095 "ide/ide_methods.bas"
-if(qbevent){evnt(30100,21095,"ide_methods.bas");if(r)goto S_532_12;}
-#line 21096 "ide/ide_methods.bas"
-S_532_13:;
-#line 21096 "ide/ide_methods.bas"
-if ((-(*_FUNC_GETSELECTEDTEXT_LONG_Y<=*__LONG_IDEN))||is_error_pending()){
-#line 21096 "ide/ide_methods.bas"
-if(qbevent){evnt(30100,21096,"ide_methods.bas");if(r)goto S_532_13;}
-#line 21097 "ide/ide_methods.bas"
+#line 18318 "ide/ide_methods.bas"
+if (((*_FUNC_GETCURRENTCOLOR_INTEGER_SELECTION==( 6 )))||is_error_pending()){
+#line 18318 "ide/ide_methods.bas"
+if(qbevent){evnt(30488,18318,"ide_methods.bas");if(r)goto S_532_12;}
+#line 18318 "ide/ide_methods.bas"
 do{
-#line 21097 "ide/ide_methods.bas"
-qbs_set(_FUNC_GETSELECTEDTEXT_STRING_A,FUNC_IDEGETLINE(_FUNC_GETSELECTEDTEXT_LONG_Y));
-#line 21097 "ide/ide_methods.bas"
-qbs_cleanup(qbs_tmp_base,0);
-#line 21097 "ide/ide_methods.bas"
-if(!qbevent)break;evnt(30100,21097,"ide_methods.bas");}while(r);
-#line 21098 "ide/ide_methods.bas"
-S_532_15:;
-#line 21098 "ide/ide_methods.bas"
-if ((-(*_FUNC_GETSELECTEDTEXT_LONG_SY1==*_FUNC_GETSELECTEDTEXT_LONG_SY2))||is_error_pending()){
-#line 21098 "ide/ide_methods.bas"
-if(qbevent){evnt(30100,21098,"ide_methods.bas");if(r)goto S_532_15;}
-#line 21099 "ide/ide_methods.bas"
+#line 18318 "ide/ide_methods.bas"
+*_FUNC_GETCURRENTCOLOR_ULONG_GETCURRENTCOLOR=*__ULONG_IDECOMMENTCOLOR;
+#line 18318 "ide/ide_methods.bas"
+if(!qbevent)break;evnt(30488,18318,"ide_methods.bas");}while(r);
+#line 18319 "ide/ide_methods.bas"
+sc_ec_465_end:;
+#line 18319 "ide/ide_methods.bas"
+goto sc_532_1_end;
+#line 18319 "ide/ide_methods.bas"
+}
+#line 18319 "ide/ide_methods.bas"
+S_532_14:;
+#line 18319 "ide/ide_methods.bas"
+if (((*_FUNC_GETCURRENTCOLOR_INTEGER_SELECTION==( 7 )))||is_error_pending()){
+#line 18319 "ide/ide_methods.bas"
+if(qbevent){evnt(30488,18319,"ide_methods.bas");if(r)goto S_532_14;}
+#line 18319 "ide/ide_methods.bas"
+do{
+#line 18319 "ide/ide_methods.bas"
+*_FUNC_GETCURRENTCOLOR_ULONG_GETCURRENTCOLOR=*__ULONG_IDEBACKGROUNDCOLOR;
+#line 18319 "ide/ide_methods.bas"
+if(!qbevent)break;evnt(30488,18319,"ide_methods.bas");}while(r);
+#line 18320 "ide/ide_methods.bas"
+sc_ec_466_end:;
+#line 18320 "ide/ide_methods.bas"
+goto sc_532_1_end;
+#line 18320 "ide/ide_methods.bas"
+}
+#line 18320 "ide/ide_methods.bas"
 S_532_16:;
-#line 21099 "ide/ide_methods.bas"
-fornext_value532_4=*_FUNC_GETSELECTEDTEXT_LONG_SX1;
-#line 21099 "ide/ide_methods.bas"
-fornext_finalvalue532_4=*_FUNC_GETSELECTEDTEXT_LONG_SX2- 1 ;
-#line 21099 "ide/ide_methods.bas"
-fornext_step532_4= 1 ;
-#line 21099 "ide/ide_methods.bas"
-if (fornext_step532_4<0) fornext_step_negative532_4=1; else fornext_step_negative532_4=0;
-#line 21099 "ide/ide_methods.bas"
-if (is_error_pending()) goto fornext_error532_4;
-#line 21099 "ide/ide_methods.bas"
-goto fornext_entrylabel532_4;
-#line 21099 "ide/ide_methods.bas"
-while(1){
-#line 21099 "ide/ide_methods.bas"
-fornext_value532_4=fornext_step532_4+(*_FUNC_GETSELECTEDTEXT_LONG_X);
-#line 21099 "ide/ide_methods.bas"
-fornext_entrylabel532_4:
-#line 21099 "ide/ide_methods.bas"
-*_FUNC_GETSELECTEDTEXT_LONG_X=fornext_value532_4;
-#line 21099 "ide/ide_methods.bas"
-if (fornext_step_negative532_4){
-#line 21099 "ide/ide_methods.bas"
-if (fornext_value532_4<fornext_finalvalue532_4) break;
-#line 21099 "ide/ide_methods.bas"
-}else{
-#line 21099 "ide/ide_methods.bas"
-if (fornext_value532_4>fornext_finalvalue532_4) break;
-#line 21099 "ide/ide_methods.bas"
-}
-#line 21099 "ide/ide_methods.bas"
-fornext_error532_4:;
-#line 21099 "ide/ide_methods.bas"
-if(qbevent){evnt(30100,21099,"ide_methods.bas");if(r)goto S_532_16;}
-#line 21100 "ide/ide_methods.bas"
-S_532_17:;
-#line 21100 "ide/ide_methods.bas"
-if ((qbs_cleanup(qbs_tmp_base,-(*_FUNC_GETSELECTEDTEXT_LONG_X<=_FUNC_GETSELECTEDTEXT_STRING_A->len)))||is_error_pending()){
-#line 21100 "ide/ide_methods.bas"
-if(qbevent){evnt(30100,21100,"ide_methods.bas");if(r)goto S_532_17;}
-#line 21100 "ide/ide_methods.bas"
+#line 18320 "ide/ide_methods.bas"
+if (((*_FUNC_GETCURRENTCOLOR_INTEGER_SELECTION==( 8 )))||is_error_pending()){
+#line 18320 "ide/ide_methods.bas"
+if(qbevent){evnt(30488,18320,"ide_methods.bas");if(r)goto S_532_16;}
+#line 18320 "ide/ide_methods.bas"
 do{
-#line 21100 "ide/ide_methods.bas"
-qbs_set(_FUNC_GETSELECTEDTEXT_STRING_CLIP,qbs_add(_FUNC_GETSELECTEDTEXT_STRING_CLIP,func_mid(_FUNC_GETSELECTEDTEXT_STRING_A,*_FUNC_GETSELECTEDTEXT_LONG_X, 1 ,0|1)));
-#line 21100 "ide/ide_methods.bas"
-qbs_cleanup(qbs_tmp_base,0);
-#line 21100 "ide/ide_methods.bas"
-if(!qbevent)break;evnt(30100,21100,"ide_methods.bas");}while(r);
-#line 21100 "ide/ide_methods.bas"
-}else{
-#line 21100 "ide/ide_methods.bas"
+#line 18320 "ide/ide_methods.bas"
+*_FUNC_GETCURRENTCOLOR_ULONG_GETCURRENTCOLOR=*__ULONG_IDEBACKGROUNDCOLOR2;
+#line 18320 "ide/ide_methods.bas"
+if(!qbevent)break;evnt(30488,18320,"ide_methods.bas");}while(r);
+#line 18321 "ide/ide_methods.bas"
+sc_ec_467_end:;
+#line 18321 "ide/ide_methods.bas"
+goto sc_532_1_end;
+#line 18321 "ide/ide_methods.bas"
+}
+#line 18321 "ide/ide_methods.bas"
+S_532_18:;
+#line 18321 "ide/ide_methods.bas"
+if (((*_FUNC_GETCURRENTCOLOR_INTEGER_SELECTION==( 9 )))||is_error_pending()){
+#line 18321 "ide/ide_methods.bas"
+if(qbevent){evnt(30488,18321,"ide_methods.bas");if(r)goto S_532_18;}
+#line 18321 "ide/ide_methods.bas"
 do{
-#line 21100 "ide/ide_methods.bas"
-qbs_set(_FUNC_GETSELECTEDTEXT_STRING_CLIP,qbs_add(_FUNC_GETSELECTEDTEXT_STRING_CLIP,qbs_new_txt_len(" ",1)));
-#line 21100 "ide/ide_methods.bas"
-qbs_cleanup(qbs_tmp_base,0);
-#line 21100 "ide/ide_methods.bas"
-if(!qbevent)break;evnt(30100,21100,"ide_methods.bas");}while(r);
-#line 21100 "ide/ide_methods.bas"
+#line 18321 "ide/ide_methods.bas"
+*_FUNC_GETCURRENTCOLOR_ULONG_GETCURRENTCOLOR=*__ULONG_IDEBRACKETHIGHLIGHTCOLOR;
+#line 18321 "ide/ide_methods.bas"
+if(!qbevent)break;evnt(30488,18321,"ide_methods.bas");}while(r);
+#line 18322 "ide/ide_methods.bas"
+sc_ec_468_end:;
+#line 18322 "ide/ide_methods.bas"
+goto sc_532_1_end;
+#line 18322 "ide/ide_methods.bas"
 }
-#line 21101 "ide/ide_methods.bas"
-fornext_continue_532_3:;
-#line 21101 "ide/ide_methods.bas"
-}
-#line 21101 "ide/ide_methods.bas"
-fornext_exit_532_3:;
-#line 21102 "ide/ide_methods.bas"
-}else{
-#line 21103 "ide/ide_methods.bas"
-S_532_24:;
-#line 21103 "ide/ide_methods.bas"
-if ((~(*_FUNC_GETSELECTEDTEXT_BYTE_MULTILINE))||is_error_pending()){
-#line 21103 "ide/ide_methods.bas"
-if(qbevent){evnt(30100,21103,"ide_methods.bas");if(r)goto S_532_24;}
-#line 21103 "ide/ide_methods.bas"
+#line 18322 "ide/ide_methods.bas"
+S_532_20:;
+#line 18322 "ide/ide_methods.bas"
+if (((*_FUNC_GETCURRENTCOLOR_INTEGER_SELECTION==( 10 )))||is_error_pending()){
+#line 18322 "ide/ide_methods.bas"
+if(qbevent){evnt(30488,18322,"ide_methods.bas");if(r)goto S_532_20;}
+#line 18322 "ide/ide_methods.bas"
 do{
-#line 21103 "ide/ide_methods.bas"
-goto exit_subfunc;
-#line 21103 "ide/ide_methods.bas"
-if(!qbevent)break;evnt(30100,21103,"ide_methods.bas");}while(r);
-#line 21103 "ide/ide_methods.bas"
+#line 18322 "ide/ide_methods.bas"
+*_FUNC_GETCURRENTCOLOR_ULONG_GETCURRENTCOLOR=*__ULONG_IDECHROMACOLOR;
+#line 18322 "ide/ide_methods.bas"
+if(!qbevent)break;evnt(30488,18322,"ide_methods.bas");}while(r);
+#line 18323 "ide/ide_methods.bas"
+sc_ec_469_end:;
+#line 18323 "ide/ide_methods.bas"
+goto sc_532_1_end;
+#line 18323 "ide/ide_methods.bas"
 }
-#line 21104 "ide/ide_methods.bas"
-S_532_27:;
-#line 21104 "ide/ide_methods.bas"
-if (((-(*__LONG_IDECX== 1 ))&(-(*_FUNC_GETSELECTEDTEXT_LONG_Y==*_FUNC_GETSELECTEDTEXT_LONG_SY2))&(-(*__LONG_IDECY>*_FUNC_GETSELECTEDTEXT_LONG_SY1)))||is_error_pending()){
-#line 21104 "ide/ide_methods.bas"
-if(qbevent){evnt(30100,21104,"ide_methods.bas");if(r)goto S_532_27;}
-#line 21104 "ide/ide_methods.bas"
-do{
-#line 21104 "ide/ide_methods.bas"
-goto LABEL_NOFINALCOPY;
-#line 21104 "ide/ide_methods.bas"
-if(!qbevent)break;evnt(30100,21104,"ide_methods.bas");}while(r);
-#line 21104 "ide/ide_methods.bas"
-}
-#line 21105 "ide/ide_methods.bas"
-do{
-#line 21105 "ide/ide_methods.bas"
-qbs_set(_FUNC_GETSELECTEDTEXT_STRING_CLIP,qbs_add(qbs_add(qbs_add(_FUNC_GETSELECTEDTEXT_STRING_CLIP,_FUNC_GETSELECTEDTEXT_STRING_A),func_chr( 13 )),func_chr( 10 )));
-#line 21105 "ide/ide_methods.bas"
-qbs_cleanup(qbs_tmp_base,0);
-#line 21105 "ide/ide_methods.bas"
-if(!qbevent)break;evnt(30100,21105,"ide_methods.bas");}while(r);
-#line 21106 "ide/ide_methods.bas"
-LABEL_NOFINALCOPY:;
-#line 21106 "ide/ide_methods.bas"
-if(qbevent){evnt(30100,21106,"ide_methods.bas");r=0;}
-#line 21107 "ide/ide_methods.bas"
-S_532_31:;
-#line 21107 "ide/ide_methods.bas"
-if ((qbs_cleanup(qbs_tmp_base,(-(*_FUNC_GETSELECTEDTEXT_LONG_Y==*_FUNC_GETSELECTEDTEXT_LONG_SY2))&(-(*__LONG_IDECX> 1 ))&(-(_FUNC_GETSELECTEDTEXT_STRING_A->len> 0 ))))||is_error_pending()){
-#line 21107 "ide/ide_methods.bas"
-if(qbevent){evnt(30100,21107,"ide_methods.bas");if(r)goto S_532_31;}
-#line 21107 "ide/ide_methods.bas"
-do{
-#line 21107 "ide/ide_methods.bas"
-qbs_set(_FUNC_GETSELECTEDTEXT_STRING_CLIP,qbs_left(_FUNC_GETSELECTEDTEXT_STRING_CLIP,_FUNC_GETSELECTEDTEXT_STRING_CLIP->len- 2 ));
-#line 21107 "ide/ide_methods.bas"
-qbs_cleanup(qbs_tmp_base,0);
-#line 21107 "ide/ide_methods.bas"
-if(!qbevent)break;evnt(30100,21107,"ide_methods.bas");}while(r);
-#line 21107 "ide/ide_methods.bas"
-}
-#line 21108 "ide/ide_methods.bas"
-}
-#line 21109 "ide/ide_methods.bas"
-}
-#line 21110 "ide/ide_methods.bas"
-fornext_continue_532_1:;
-#line 21110 "ide/ide_methods.bas"
-}
-#line 21110 "ide/ide_methods.bas"
-fornext_exit_532_1:;
-#line 21111 "ide/ide_methods.bas"
-do{
-#line 21111 "ide/ide_methods.bas"
-qbs_set(_FUNC_GETSELECTEDTEXT_STRING_GETSELECTEDTEXT,_FUNC_GETSELECTEDTEXT_STRING_CLIP);
-#line 21111 "ide/ide_methods.bas"
-qbs_cleanup(qbs_tmp_base,0);
-#line 21111 "ide/ide_methods.bas"
-if(!qbevent)break;evnt(30100,21111,"ide_methods.bas");}while(r);
-#line 21112 "ide/ide_methods.bas"
-}
-#line 21113 "ide/ide_methods.bas"
+#line 18323 "ide/ide_methods.bas"
+sc_532_1_end:;
+#line 18324 "ide/ide_methods.bas"
 exit_subfunc:;
-#line 21113 "ide/ide_methods.bas"
+#line 18324 "ide/ide_methods.bas"
 free_mem_lock(sf_mem_lock);
-#line 21113 "ide/ide_methods.bas"
+#line 18324 "ide/ide_methods.bas"
 #include "free532.txt"
-#line 21113 "ide/ide_methods.bas"
+#line 18324 "ide/ide_methods.bas"
 if ((tmp_mem_static_pointer>=mem_static)&&(tmp_mem_static_pointer<=mem_static_limit)) mem_static_pointer=tmp_mem_static_pointer; else mem_static_pointer=mem_static;
-#line 21113 "ide/ide_methods.bas"
+#line 18324 "ide/ide_methods.bas"
 cmem_sp=tmp_cmem_sp;
-#line 21113 "ide/ide_methods.bas"
-qbs_maketmp(_FUNC_GETSELECTEDTEXT_STRING_GETSELECTEDTEXT);return _FUNC_GETSELECTEDTEXT_STRING_GETSELECTEDTEXT;
-#line 21113 "ide/ide_methods.bas"
+#line 18324 "ide/ide_methods.bas"
+return *_FUNC_GETCURRENTCOLOR_ULONG_GETCURRENTCOLOR;
+#line 18324 "ide/ide_methods.bas"
 }

@@ -1,64 +1,64 @@
-int16 *_FUNC_EMBEDMANMATCHES_INTEGER_EMBEDMANMATCHES=NULL;
-#line 197 "emit/embed.bas"
-if(_FUNC_EMBEDMANMATCHES_INTEGER_EMBEDMANMATCHES==NULL){
-#line 197 "emit/embed.bas"
-_FUNC_EMBEDMANMATCHES_INTEGER_EMBEDMANMATCHES=(int16*)mem_static_malloc(2);
-#line 197 "emit/embed.bas"
-*_FUNC_EMBEDMANMATCHES_INTEGER_EMBEDMANMATCHES=0;
-#line 197 "emit/embed.bas"
+#line 1888 "utilities/type.bas"
+qbs*oldstr398_1=NULL;
+#line 1888 "utilities/type.bas"
+if(_SUB_INITIALISE_ARRAY_UDT_VARSTRINGS_STRING_N->tmp||_SUB_INITIALISE_ARRAY_UDT_VARSTRINGS_STRING_N->fixed||_SUB_INITIALISE_ARRAY_UDT_VARSTRINGS_STRING_N->readonly){
+#line 1888 "utilities/type.bas"
+oldstr398_1=_SUB_INITIALISE_ARRAY_UDT_VARSTRINGS_STRING_N;
+#line 1888 "utilities/type.bas"
+if (oldstr398_1->cmem_descriptor){
+#line 1888 "utilities/type.bas"
+_SUB_INITIALISE_ARRAY_UDT_VARSTRINGS_STRING_N=qbs_new_cmem(oldstr398_1->len,0);
+#line 1888 "utilities/type.bas"
+}else{
+#line 1888 "utilities/type.bas"
+_SUB_INITIALISE_ARRAY_UDT_VARSTRINGS_STRING_N=qbs_new(oldstr398_1->len,0);
+#line 1888 "utilities/type.bas"
 }
-int32 *_FUNC_EMBEDMANMATCHES_LONG_I=NULL;
-#line 198 "emit/embed.bas"
-if(_FUNC_EMBEDMANMATCHES_LONG_I==NULL){
-#line 198 "emit/embed.bas"
-_FUNC_EMBEDMANMATCHES_LONG_I=(int32*)mem_static_malloc(4);
-#line 198 "emit/embed.bas"
-*_FUNC_EMBEDMANMATCHES_LONG_I=0;
-#line 198 "emit/embed.bas"
+#line 1888 "utilities/type.bas"
+memcpy(_SUB_INITIALISE_ARRAY_UDT_VARSTRINGS_STRING_N->chr,oldstr398_1->chr,oldstr398_1->len);
+#line 1888 "utilities/type.bas"
 }
-int32 *_FUNC_EMBEDMANMATCHES_LONG_N=NULL;
-#line 198 "emit/embed.bas"
-if(_FUNC_EMBEDMANMATCHES_LONG_N==NULL){
-#line 198 "emit/embed.bas"
-_FUNC_EMBEDMANMATCHES_LONG_N=(int32*)mem_static_malloc(4);
-#line 198 "emit/embed.bas"
-*_FUNC_EMBEDMANMATCHES_LONG_N=0;
-#line 198 "emit/embed.bas"
+#line 1888 "utilities/type.bas"
+qbs*oldstr398_2=NULL;
+#line 1888 "utilities/type.bas"
+if(_SUB_INITIALISE_ARRAY_UDT_VARSTRINGS_STRING_BYTESPERELEMENT->tmp||_SUB_INITIALISE_ARRAY_UDT_VARSTRINGS_STRING_BYTESPERELEMENT->fixed||_SUB_INITIALISE_ARRAY_UDT_VARSTRINGS_STRING_BYTESPERELEMENT->readonly){
+#line 1888 "utilities/type.bas"
+oldstr398_2=_SUB_INITIALISE_ARRAY_UDT_VARSTRINGS_STRING_BYTESPERELEMENT;
+#line 1888 "utilities/type.bas"
+if (oldstr398_2->cmem_descriptor){
+#line 1888 "utilities/type.bas"
+_SUB_INITIALISE_ARRAY_UDT_VARSTRINGS_STRING_BYTESPERELEMENT=qbs_new_cmem(oldstr398_2->len,0);
+#line 1888 "utilities/type.bas"
+}else{
+#line 1888 "utilities/type.bas"
+_SUB_INITIALISE_ARRAY_UDT_VARSTRINGS_STRING_BYTESPERELEMENT=qbs_new(oldstr398_2->len,0);
+#line 1888 "utilities/type.bas"
 }
-qbs *_FUNC_EMBEDMANMATCHES_STRING_SPEC=NULL;
-#line 198 "emit/embed.bas"
-if (!_FUNC_EMBEDMANMATCHES_STRING_SPEC)_FUNC_EMBEDMANMATCHES_STRING_SPEC=qbs_new(0,0);
-int64 *_FUNC_EMBEDMANMATCHES_INTEGER64_MT=NULL;
-#line 198 "emit/embed.bas"
-if(_FUNC_EMBEDMANMATCHES_INTEGER64_MT==NULL){
-#line 198 "emit/embed.bas"
-_FUNC_EMBEDMANMATCHES_INTEGER64_MT=(int64*)mem_static_malloc(8);
-#line 198 "emit/embed.bas"
-*_FUNC_EMBEDMANMATCHES_INTEGER64_MT=0;
-#line 198 "emit/embed.bas"
+#line 1888 "utilities/type.bas"
+memcpy(_SUB_INITIALISE_ARRAY_UDT_VARSTRINGS_STRING_BYTESPERELEMENT->chr,oldstr398_2->chr,oldstr398_2->len);
+#line 1888 "utilities/type.bas"
 }
-int16 *_FUNC_EMBEDMANMATCHES_INTEGER_REFRESH=NULL;
-#line 198 "emit/embed.bas"
-if(_FUNC_EMBEDMANMATCHES_INTEGER_REFRESH==NULL){
-#line 198 "emit/embed.bas"
-_FUNC_EMBEDMANMATCHES_INTEGER_REFRESH=(int16*)mem_static_malloc(2);
-#line 198 "emit/embed.bas"
-*_FUNC_EMBEDMANMATCHES_INTEGER_REFRESH=0;
-#line 198 "emit/embed.bas"
+#line 1888 "utilities/type.bas"
+qbs*oldstr398_3=NULL;
+#line 1888 "utilities/type.bas"
+if(_SUB_INITIALISE_ARRAY_UDT_VARSTRINGS_STRING_ACC->tmp||_SUB_INITIALISE_ARRAY_UDT_VARSTRINGS_STRING_ACC->fixed||_SUB_INITIALISE_ARRAY_UDT_VARSTRINGS_STRING_ACC->readonly){
+#line 1888 "utilities/type.bas"
+oldstr398_3=_SUB_INITIALISE_ARRAY_UDT_VARSTRINGS_STRING_ACC;
+#line 1888 "utilities/type.bas"
+if (oldstr398_3->cmem_descriptor){
+#line 1888 "utilities/type.bas"
+_SUB_INITIALISE_ARRAY_UDT_VARSTRINGS_STRING_ACC=qbs_new_cmem(oldstr398_3->len,0);
+#line 1888 "utilities/type.bas"
+}else{
+#line 1888 "utilities/type.bas"
+_SUB_INITIALISE_ARRAY_UDT_VARSTRINGS_STRING_ACC=qbs_new(oldstr398_3->len,0);
+#line 1888 "utilities/type.bas"
 }
-#line 203 "emit/embed.bas"
-int64 fornext_value398_2;
-#line 203 "emit/embed.bas"
-int64 fornext_finalvalue398_2;
-#line 203 "emit/embed.bas"
-int64 fornext_step398_2;
-#line 203 "emit/embed.bas"
-uint8 fornext_step_negative398_2;
-#line 213 "emit/embed.bas"
-int64 fornext_value398_4;
-#line 213 "emit/embed.bas"
-int64 fornext_finalvalue398_4;
-#line 213 "emit/embed.bas"
-int64 fornext_step398_4;
-#line 213 "emit/embed.bas"
-uint8 fornext_step_negative398_4;
+#line 1888 "utilities/type.bas"
+memcpy(_SUB_INITIALISE_ARRAY_UDT_VARSTRINGS_STRING_ACC->chr,oldstr398_3->chr,oldstr398_3->len);
+#line 1888 "utilities/type.bas"
+}
+#line 1889 "utilities/type.bas"
+int32 pass398_4;
+#line 1889 "utilities/type.bas"
+int32 pass398_5;

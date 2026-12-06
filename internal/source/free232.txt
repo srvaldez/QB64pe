@@ -1,0 +1,6 @@
+if(oldstr232_1){
+if(oldstr232_1->fixed)qbs_set(oldstr232_1,_SUB_INILOAD_STRING_FILE);
+qbs_free(_SUB_INILOAD_STRING_FILE);
+}
+qbs_free(_SUB_INILOAD_STRING_F);
+qbs_free(_SUB_INILOAD_STRING_DAT);

@@ -1,42 +1,63 @@
-#line 2087 "utilities/type.bas"
+#line 1095 "utilities/type.bas"
 qbs*oldstr368_1=NULL;
-#line 2087 "utilities/type.bas"
-if(_SUB_COPY_DYN_UDT_SCALARS_STRING_DST->tmp||_SUB_COPY_DYN_UDT_SCALARS_STRING_DST->fixed||_SUB_COPY_DYN_UDT_SCALARS_STRING_DST->readonly){
-#line 2087 "utilities/type.bas"
-oldstr368_1=_SUB_COPY_DYN_UDT_SCALARS_STRING_DST;
-#line 2087 "utilities/type.bas"
+#line 1095 "utilities/type.bas"
+if(_SUB_APPENDDYNSTRFREE_STRING_BASE_EXPR->tmp||_SUB_APPENDDYNSTRFREE_STRING_BASE_EXPR->fixed||_SUB_APPENDDYNSTRFREE_STRING_BASE_EXPR->readonly){
+#line 1095 "utilities/type.bas"
+oldstr368_1=_SUB_APPENDDYNSTRFREE_STRING_BASE_EXPR;
+#line 1095 "utilities/type.bas"
 if (oldstr368_1->cmem_descriptor){
-#line 2087 "utilities/type.bas"
-_SUB_COPY_DYN_UDT_SCALARS_STRING_DST=qbs_new_cmem(oldstr368_1->len,0);
-#line 2087 "utilities/type.bas"
+#line 1095 "utilities/type.bas"
+_SUB_APPENDDYNSTRFREE_STRING_BASE_EXPR=qbs_new_cmem(oldstr368_1->len,0);
+#line 1095 "utilities/type.bas"
 }else{
-#line 2087 "utilities/type.bas"
-_SUB_COPY_DYN_UDT_SCALARS_STRING_DST=qbs_new(oldstr368_1->len,0);
-#line 2087 "utilities/type.bas"
+#line 1095 "utilities/type.bas"
+_SUB_APPENDDYNSTRFREE_STRING_BASE_EXPR=qbs_new(oldstr368_1->len,0);
+#line 1095 "utilities/type.bas"
 }
-#line 2087 "utilities/type.bas"
-memcpy(_SUB_COPY_DYN_UDT_SCALARS_STRING_DST->chr,oldstr368_1->chr,oldstr368_1->len);
-#line 2087 "utilities/type.bas"
+#line 1095 "utilities/type.bas"
+memcpy(_SUB_APPENDDYNSTRFREE_STRING_BASE_EXPR->chr,oldstr368_1->chr,oldstr368_1->len);
+#line 1095 "utilities/type.bas"
 }
-#line 2087 "utilities/type.bas"
+#line 1095 "utilities/type.bas"
 qbs*oldstr368_2=NULL;
-#line 2087 "utilities/type.bas"
-if(_SUB_COPY_DYN_UDT_SCALARS_STRING_SRC->tmp||_SUB_COPY_DYN_UDT_SCALARS_STRING_SRC->fixed||_SUB_COPY_DYN_UDT_SCALARS_STRING_SRC->readonly){
-#line 2087 "utilities/type.bas"
-oldstr368_2=_SUB_COPY_DYN_UDT_SCALARS_STRING_SRC;
-#line 2087 "utilities/type.bas"
+#line 1095 "utilities/type.bas"
+if(_SUB_APPENDDYNSTRFREE_STRING_TOTAL_EXPR->tmp||_SUB_APPENDDYNSTRFREE_STRING_TOTAL_EXPR->fixed||_SUB_APPENDDYNSTRFREE_STRING_TOTAL_EXPR->readonly){
+#line 1095 "utilities/type.bas"
+oldstr368_2=_SUB_APPENDDYNSTRFREE_STRING_TOTAL_EXPR;
+#line 1095 "utilities/type.bas"
 if (oldstr368_2->cmem_descriptor){
-#line 2087 "utilities/type.bas"
-_SUB_COPY_DYN_UDT_SCALARS_STRING_SRC=qbs_new_cmem(oldstr368_2->len,0);
-#line 2087 "utilities/type.bas"
+#line 1095 "utilities/type.bas"
+_SUB_APPENDDYNSTRFREE_STRING_TOTAL_EXPR=qbs_new_cmem(oldstr368_2->len,0);
+#line 1095 "utilities/type.bas"
 }else{
-#line 2087 "utilities/type.bas"
-_SUB_COPY_DYN_UDT_SCALARS_STRING_SRC=qbs_new(oldstr368_2->len,0);
-#line 2087 "utilities/type.bas"
+#line 1095 "utilities/type.bas"
+_SUB_APPENDDYNSTRFREE_STRING_TOTAL_EXPR=qbs_new(oldstr368_2->len,0);
+#line 1095 "utilities/type.bas"
 }
-#line 2087 "utilities/type.bas"
-memcpy(_SUB_COPY_DYN_UDT_SCALARS_STRING_SRC->chr,oldstr368_2->chr,oldstr368_2->len);
-#line 2087 "utilities/type.bas"
+#line 1095 "utilities/type.bas"
+memcpy(_SUB_APPENDDYNSTRFREE_STRING_TOTAL_EXPR->chr,oldstr368_2->chr,oldstr368_2->len);
+#line 1095 "utilities/type.bas"
 }
-#line 2088 "utilities/type.bas"
-int32 pass368_3;
+#line 1095 "utilities/type.bas"
+qbs*oldstr368_3=NULL;
+#line 1095 "utilities/type.bas"
+if(_SUB_APPENDDYNSTRFREE_STRING_ACC->tmp||_SUB_APPENDDYNSTRFREE_STRING_ACC->fixed||_SUB_APPENDDYNSTRFREE_STRING_ACC->readonly){
+#line 1095 "utilities/type.bas"
+oldstr368_3=_SUB_APPENDDYNSTRFREE_STRING_ACC;
+#line 1095 "utilities/type.bas"
+if (oldstr368_3->cmem_descriptor){
+#line 1095 "utilities/type.bas"
+_SUB_APPENDDYNSTRFREE_STRING_ACC=qbs_new_cmem(oldstr368_3->len,0);
+#line 1095 "utilities/type.bas"
+}else{
+#line 1095 "utilities/type.bas"
+_SUB_APPENDDYNSTRFREE_STRING_ACC=qbs_new(oldstr368_3->len,0);
+#line 1095 "utilities/type.bas"
+}
+#line 1095 "utilities/type.bas"
+memcpy(_SUB_APPENDDYNSTRFREE_STRING_ACC->chr,oldstr368_3->chr,oldstr368_3->len);
+#line 1095 "utilities/type.bas"
+}
+qbs *_SUB_APPENDDYNSTRFREE_STRING_CR=NULL;
+#line 1096 "utilities/type.bas"
+if (!_SUB_APPENDDYNSTRFREE_STRING_CR)_SUB_APPENDDYNSTRFREE_STRING_CR=qbs_new(0,0);

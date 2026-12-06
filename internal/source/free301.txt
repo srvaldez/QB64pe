@@ -1,2 +1,5 @@
-qbs_free(_SUB_HASHDUMP_STRING_B);
-qbs_free(_SUB_HASHDUMP_STRING_X);
+if(oldstr301_1){
+if(oldstr301_1->fixed)qbs_set(oldstr301_1,_SUB_FINDINNERPARENS_STRING_EXP);
+qbs_free(_SUB_FINDINNERPARENS_STRING_EXP);
+}
+qbs_free(_SUB_FINDINNERPARENS_STRING_ELE);

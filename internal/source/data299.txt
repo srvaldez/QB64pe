@@ -1,36 +1,20 @@
-int32 *_FUNC_HASHFINDCONT_LONG_HASHFINDCONT=NULL;
-#line 153 "utilities/hash.bas"
-if(_FUNC_HASHFINDCONT_LONG_HASHFINDCONT==NULL){
-#line 153 "utilities/hash.bas"
-_FUNC_HASHFINDCONT_LONG_HASHFINDCONT=(int32*)mem_static_malloc(4);
-#line 153 "utilities/hash.bas"
-*_FUNC_HASHFINDCONT_LONG_HASHFINDCONT=0;
-#line 153 "utilities/hash.bas"
+#line 390 "utilities/s-buffer/sb_qb64pe_extension.bm"
+qbs*oldstr299_1=NULL;
+#line 390 "utilities/s-buffer/sb_qb64pe_extension.bm"
+if(_SUB_WRITEBUFRAWDATACPP_STRING_S->tmp||_SUB_WRITEBUFRAWDATACPP_STRING_S->fixed||_SUB_WRITEBUFRAWDATACPP_STRING_S->readonly){
+#line 390 "utilities/s-buffer/sb_qb64pe_extension.bm"
+oldstr299_1=_SUB_WRITEBUFRAWDATACPP_STRING_S;
+#line 390 "utilities/s-buffer/sb_qb64pe_extension.bm"
+if (oldstr299_1->cmem_descriptor){
+#line 390 "utilities/s-buffer/sb_qb64pe_extension.bm"
+_SUB_WRITEBUFRAWDATACPP_STRING_S=qbs_new_cmem(oldstr299_1->len,0);
+#line 390 "utilities/s-buffer/sb_qb64pe_extension.bm"
+}else{
+#line 390 "utilities/s-buffer/sb_qb64pe_extension.bm"
+_SUB_WRITEBUFRAWDATACPP_STRING_S=qbs_new(oldstr299_1->len,0);
+#line 390 "utilities/s-buffer/sb_qb64pe_extension.bm"
 }
-int32 *_FUNC_HASHFINDCONT_LONG_I=NULL;
-#line 160 "utilities/hash.bas"
-if(_FUNC_HASHFINDCONT_LONG_I==NULL){
-#line 160 "utilities/hash.bas"
-_FUNC_HASHFINDCONT_LONG_I=(int32*)mem_static_malloc(4);
-#line 160 "utilities/hash.bas"
-*_FUNC_HASHFINDCONT_LONG_I=0;
-#line 160 "utilities/hash.bas"
-}
-int32 *_FUNC_HASHFINDCONT_LONG_F=NULL;
-#line 162 "utilities/hash.bas"
-if(_FUNC_HASHFINDCONT_LONG_F==NULL){
-#line 162 "utilities/hash.bas"
-_FUNC_HASHFINDCONT_LONG_F=(int32*)mem_static_malloc(4);
-#line 162 "utilities/hash.bas"
-*_FUNC_HASHFINDCONT_LONG_F=0;
-#line 162 "utilities/hash.bas"
-}
-int32 *_FUNC_HASHFINDCONT_LONG_I2=NULL;
-#line 167 "utilities/hash.bas"
-if(_FUNC_HASHFINDCONT_LONG_I2==NULL){
-#line 167 "utilities/hash.bas"
-_FUNC_HASHFINDCONT_LONG_I2=(int32*)mem_static_malloc(4);
-#line 167 "utilities/hash.bas"
-*_FUNC_HASHFINDCONT_LONG_I2=0;
-#line 167 "utilities/hash.bas"
+#line 390 "utilities/s-buffer/sb_qb64pe_extension.bm"
+memcpy(_SUB_WRITEBUFRAWDATACPP_STRING_S->chr,oldstr299_1->chr,oldstr299_1->len);
+#line 390 "utilities/s-buffer/sb_qb64pe_extension.bm"
 }

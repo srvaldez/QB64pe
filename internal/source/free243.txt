@@ -1,1 +1,14 @@
-qbs_free(_SUB_CONVBUFTOWINEOL_STRING_NEWDAT);
+if(oldstr243_1){
+if(oldstr243_1->fixed)qbs_set(oldstr243_1,_SUB_INIPARSELINE_STRING_TEXT);
+qbs_free(_SUB_INIPARSELINE_STRING_TEXT);
+}
+if(oldstr243_2){
+if(oldstr243_2->fixed)qbs_set(oldstr243_2,_SUB_INIPARSELINE_STRING_NM);
+qbs_free(_SUB_INIPARSELINE_STRING_NM);
+}
+if(oldstr243_3){
+if(oldstr243_3->fixed)qbs_set(oldstr243_3,_SUB_INIPARSELINE_STRING_RAW);
+qbs_free(_SUB_INIPARSELINE_STRING_RAW);
+}
+qbs_free(_SUB_INIPARSELINE_STRING_T);
+qbs_free(_SUB_INIPARSELINE_STRING_C);

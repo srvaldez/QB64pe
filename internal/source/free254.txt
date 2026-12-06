@@ -1,0 +1,4 @@
+if(oldstr254_1){
+if(oldstr254_1->fixed)qbs_set(oldstr254_1,_FUNC_INITRIM_STRING_S);
+qbs_free(_FUNC_INITRIM_STRING_S);
+}

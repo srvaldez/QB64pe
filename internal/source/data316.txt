@@ -1,141 +1,59 @@
-qbs *_FUNC_TYPE2SYMBOL_STRING_TYPE2SYMBOL=NULL;
-#line 503 "utilities/type.bas"
-if (!_FUNC_TYPE2SYMBOL_STRING_TYPE2SYMBOL)_FUNC_TYPE2SYMBOL_STRING_TYPE2SYMBOL=qbs_new(0,0);
-#line 503 "utilities/type.bas"
+int32 *_FUNC_FACTOR_LONG_FACTOR=NULL;
+#line 579 "utilities/const_eval.bas"
+if(_FUNC_FACTOR_LONG_FACTOR==NULL){
+#line 579 "utilities/const_eval.bas"
+_FUNC_FACTOR_LONG_FACTOR=(int32*)mem_static_malloc(4);
+#line 579 "utilities/const_eval.bas"
+*_FUNC_FACTOR_LONG_FACTOR=0;
+#line 579 "utilities/const_eval.bas"
+}
+#line 579 "utilities/const_eval.bas"
 qbs*oldstr316_1=NULL;
-#line 503 "utilities/type.bas"
-if(_FUNC_TYPE2SYMBOL_STRING_TYP->tmp||_FUNC_TYPE2SYMBOL_STRING_TYP->fixed||_FUNC_TYPE2SYMBOL_STRING_TYP->readonly){
-#line 503 "utilities/type.bas"
-oldstr316_1=_FUNC_TYPE2SYMBOL_STRING_TYP;
-#line 503 "utilities/type.bas"
+#line 579 "utilities/const_eval.bas"
+if(_FUNC_FACTOR_STRING_EXP->tmp||_FUNC_FACTOR_STRING_EXP->fixed||_FUNC_FACTOR_STRING_EXP->readonly){
+#line 579 "utilities/const_eval.bas"
+oldstr316_1=_FUNC_FACTOR_STRING_EXP;
+#line 579 "utilities/const_eval.bas"
 if (oldstr316_1->cmem_descriptor){
-#line 503 "utilities/type.bas"
-_FUNC_TYPE2SYMBOL_STRING_TYP=qbs_new_cmem(oldstr316_1->len,0);
-#line 503 "utilities/type.bas"
+#line 579 "utilities/const_eval.bas"
+_FUNC_FACTOR_STRING_EXP=qbs_new_cmem(oldstr316_1->len,0);
+#line 579 "utilities/const_eval.bas"
 }else{
-#line 503 "utilities/type.bas"
-_FUNC_TYPE2SYMBOL_STRING_TYP=qbs_new(oldstr316_1->len,0);
-#line 503 "utilities/type.bas"
+#line 579 "utilities/const_eval.bas"
+_FUNC_FACTOR_STRING_EXP=qbs_new(oldstr316_1->len,0);
+#line 579 "utilities/const_eval.bas"
 }
-#line 503 "utilities/type.bas"
-memcpy(_FUNC_TYPE2SYMBOL_STRING_TYP->chr,oldstr316_1->chr,oldstr316_1->len);
-#line 503 "utilities/type.bas"
+#line 579 "utilities/const_eval.bas"
+memcpy(_FUNC_FACTOR_STRING_EXP->chr,oldstr316_1->chr,oldstr316_1->len);
+#line 579 "utilities/const_eval.bas"
 }
-qbs *_FUNC_TYPE2SYMBOL_STRING_T=NULL;
-#line 504 "utilities/type.bas"
-if (!_FUNC_TYPE2SYMBOL_STRING_T)_FUNC_TYPE2SYMBOL_STRING_T=qbs_new(0,0);
-int32 *_FUNC_TYPE2SYMBOL_LONG_I=NULL;
-#line 505 "utilities/type.bas"
-if(_FUNC_TYPE2SYMBOL_LONG_I==NULL){
-#line 505 "utilities/type.bas"
-_FUNC_TYPE2SYMBOL_LONG_I=(int32*)mem_static_malloc(4);
-#line 505 "utilities/type.bas"
-*_FUNC_TYPE2SYMBOL_LONG_I=0;
-#line 505 "utilities/type.bas"
+void *_FUNC_FACTOR_UDT_NUM=NULL;
+#line 583 "utilities/const_eval.bas"
+if(_FUNC_FACTOR_UDT_NUM==NULL){
+#line 583 "utilities/const_eval.bas"
+_FUNC_FACTOR_UDT_NUM=(void*)mem_static_malloc(60);
+#line 583 "utilities/const_eval.bas"
+memset(_FUNC_FACTOR_UDT_NUM,0,60);
+#line 583 "utilities/const_eval.bas"
+*(qbs**)(((char*)(_FUNC_FACTOR_UDT_NUM))+((0+48)))=qbs_new(0,0);
+#line 583 "utilities/const_eval.bas"
 }
-#line 505 "utilities/type.bas"
-int64 fornext_value316_3;
-#line 505 "utilities/type.bas"
-int64 fornext_finalvalue316_3;
-#line 505 "utilities/type.bas"
-int64 fornext_step316_3;
-#line 505 "utilities/type.bas"
-uint8 fornext_step_negative316_3;
-#line 505 "utilities/type.bas"
-byte_element_struct *byte_element_316_4=NULL;
-#line 505 "utilities/type.bas"
-if (!byte_element_316_4){
-#line 505 "utilities/type.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_316_4=(byte_element_struct*)(mem_static_pointer-12); else byte_element_316_4=(byte_element_struct*)mem_static_malloc(12);
-#line 505 "utilities/type.bas"
-}
-qbs *_FUNC_TYPE2SYMBOL_STRING_E=NULL;
-#line 508 "utilities/type.bas"
-if (!_FUNC_TYPE2SYMBOL_STRING_E)_FUNC_TYPE2SYMBOL_STRING_E=qbs_new(0,0);
-qbs *_FUNC_TYPE2SYMBOL_STRING_T2=NULL;
-#line 510 "utilities/type.bas"
-if (!_FUNC_TYPE2SYMBOL_STRING_T2)_FUNC_TYPE2SYMBOL_STRING_T2=qbs_new(0,0);
-qbs *_FUNC_TYPE2SYMBOL_STRING_S=NULL;
-#line 510 "utilities/type.bas"
-if (!_FUNC_TYPE2SYMBOL_STRING_S)_FUNC_TYPE2SYMBOL_STRING_S=qbs_new(0,0);
-#line 527 "utilities/type.bas"
-byte_element_struct *byte_element_316_5=NULL;
-#line 527 "utilities/type.bas"
-if (!byte_element_316_5){
-#line 527 "utilities/type.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_316_5=(byte_element_struct*)(mem_static_pointer-12); else byte_element_316_5=(byte_element_struct*)mem_static_malloc(12);
-#line 527 "utilities/type.bas"
-}
-#line 528 "utilities/type.bas"
-byte_element_struct *byte_element_316_6=NULL;
-#line 528 "utilities/type.bas"
-if (!byte_element_316_6){
-#line 528 "utilities/type.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_316_6=(byte_element_struct*)(mem_static_pointer-12); else byte_element_316_6=(byte_element_struct*)mem_static_malloc(12);
-#line 528 "utilities/type.bas"
-}
-#line 529 "utilities/type.bas"
-byte_element_struct *byte_element_316_7=NULL;
-#line 529 "utilities/type.bas"
-if (!byte_element_316_7){
-#line 529 "utilities/type.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_316_7=(byte_element_struct*)(mem_static_pointer-12); else byte_element_316_7=(byte_element_struct*)mem_static_malloc(12);
-#line 529 "utilities/type.bas"
-}
-#line 534 "utilities/type.bas"
-byte_element_struct *byte_element_316_8=NULL;
-#line 534 "utilities/type.bas"
-if (!byte_element_316_8){
-#line 534 "utilities/type.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_316_8=(byte_element_struct*)(mem_static_pointer-12); else byte_element_316_8=(byte_element_struct*)mem_static_malloc(12);
-#line 534 "utilities/type.bas"
-}
-#line 534 "utilities/type.bas"
-byte_element_struct *byte_element_316_9=NULL;
-#line 534 "utilities/type.bas"
-if (!byte_element_316_9){
-#line 534 "utilities/type.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_316_9=(byte_element_struct*)(mem_static_pointer-12); else byte_element_316_9=(byte_element_struct*)mem_static_malloc(12);
-#line 534 "utilities/type.bas"
-}
-#line 536 "utilities/type.bas"
-byte_element_struct *byte_element_316_10=NULL;
-#line 536 "utilities/type.bas"
-if (!byte_element_316_10){
-#line 536 "utilities/type.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_316_10=(byte_element_struct*)(mem_static_pointer-12); else byte_element_316_10=(byte_element_struct*)mem_static_malloc(12);
-#line 536 "utilities/type.bas"
-}
-#line 536 "utilities/type.bas"
-byte_element_struct *byte_element_316_11=NULL;
-#line 536 "utilities/type.bas"
-if (!byte_element_316_11){
-#line 536 "utilities/type.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_316_11=(byte_element_struct*)(mem_static_pointer-12); else byte_element_316_11=(byte_element_struct*)mem_static_malloc(12);
-#line 536 "utilities/type.bas"
-}
-#line 538 "utilities/type.bas"
-byte_element_struct *byte_element_316_12=NULL;
-#line 538 "utilities/type.bas"
-if (!byte_element_316_12){
-#line 538 "utilities/type.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_316_12=(byte_element_struct*)(mem_static_pointer-12); else byte_element_316_12=(byte_element_struct*)mem_static_malloc(12);
-#line 538 "utilities/type.bas"
-}
-int32 *_FUNC_TYPE2SYMBOL_LONG_V=NULL;
-#line 540 "utilities/type.bas"
-if(_FUNC_TYPE2SYMBOL_LONG_V==NULL){
-#line 540 "utilities/type.bas"
-_FUNC_TYPE2SYMBOL_LONG_V=(int32*)mem_static_malloc(4);
-#line 540 "utilities/type.bas"
-*_FUNC_TYPE2SYMBOL_LONG_V=0;
-#line 540 "utilities/type.bas"
-}
-#line 546 "utilities/type.bas"
-byte_element_struct *byte_element_316_13=NULL;
-#line 546 "utilities/type.bas"
-if (!byte_element_316_13){
-#line 546 "utilities/type.bas"
-if ((mem_static_pointer+=12)<mem_static_limit) byte_element_316_13=(byte_element_struct*)(mem_static_pointer-12); else byte_element_316_13=(byte_element_struct*)mem_static_malloc(12);
-#line 546 "utilities/type.bas"
-}
+qbs *_FUNC_FACTOR_STRING_ELE=NULL;
+#line 587 "utilities/const_eval.bas"
+if (!_FUNC_FACTOR_STRING_ELE)_FUNC_FACTOR_STRING_ELE=qbs_new(0,0);
+#line 593 "utilities/const_eval.bas"
+int32 pass316_3;
+#line 593 "utilities/const_eval.bas"
+long double pass316_4;
+#line 595 "utilities/const_eval.bas"
+int32 pass316_5;
+#line 595 "utilities/const_eval.bas"
+uint64 pass316_6;
+#line 597 "utilities/const_eval.bas"
+int32 pass316_7;
+#line 597 "utilities/const_eval.bas"
+int64 pass316_8;
+#line 604 "utilities/const_eval.bas"
+int32 pass316_9;
+#line 604 "utilities/const_eval.bas"
+long double pass316_10;

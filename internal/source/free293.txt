@@ -1,6 +1,4 @@
 if(oldstr293_1){
-if(oldstr293_1->fixed)qbs_set(oldstr293_1,_SUB_PREPARSE_STRING_E);
-qbs_free(_SUB_PREPARSE_STRING_E);
+if(oldstr293_1->fixed)qbs_set(oldstr293_1,_SUB_RETIREBUFFERNAMED_STRING_SBNAME);
+qbs_free(_SUB_RETIREBUFFERNAMED_STRING_SBNAME);
 }
-qbs_free(_SUB_PREPARSE_STRING_T);
-qbs_free(_SUB_PREPARSE_STRING_ELE);

@@ -1,274 +1,230 @@
-#line 722 "utilities/type.bas"
-qbs* FUNC_REMOVESYMBOL(qbs*_FUNC_REMOVESYMBOL_STRING_VARNAME){
-#line 722 "utilities/type.bas"
+#line 682 "utilities/const_eval.bas"
+int32 FUNC_NUMERIC(qbs*_FUNC_NUMERIC_STRING_EXP,void*_FUNC_NUMERIC_UDT_STATE){
+#line 682 "utilities/const_eval.bas"
 qbs *tqbs;
-#line 722 "utilities/type.bas"
+#line 682 "utilities/const_eval.bas"
 ptrszint tmp_long;
-#line 722 "utilities/type.bas"
+#line 682 "utilities/const_eval.bas"
 int32 tmp_fileno;
-#line 722 "utilities/type.bas"
+#line 682 "utilities/const_eval.bas"
 uint32 qbs_tmp_base=qbs_tmp_list_nexti;
-#line 722 "utilities/type.bas"
+#line 682 "utilities/const_eval.bas"
 uint8 *tmp_mem_static_pointer=mem_static_pointer;
-#line 722 "utilities/type.bas"
+#line 682 "utilities/const_eval.bas"
 uint32 tmp_cmem_sp=cmem_sp;
-#line 722 "utilities/type.bas"
+#line 682 "utilities/const_eval.bas"
 #include "data319.txt"
-#line 722 "utilities/type.bas"
+#line 682 "utilities/const_eval.bas"
 mem_lock *sf_mem_lock;
-#line 722 "utilities/type.bas"
+#line 682 "utilities/const_eval.bas"
 new_mem_lock();
-#line 722 "utilities/type.bas"
+#line 682 "utilities/const_eval.bas"
 sf_mem_lock=mem_lock_tmp;
-#line 722 "utilities/type.bas"
+#line 682 "utilities/const_eval.bas"
 sf_mem_lock->type=3;
-#line 722 "utilities/type.bas"
+#line 682 "utilities/const_eval.bas"
 libqb_check_stack();
-#line 722 "utilities/type.bas"
+#line 682 "utilities/const_eval.bas"
 if (is_error_pending()) goto exit_subfunc;
-#line 723 "utilities/type.bas"
+#line 683 "utilities/const_eval.bas"
+S_319_1:;
+#line 683 "utilities/const_eval.bas"
+if (( 0ll )||is_error_pending()){
+#line 683 "utilities/const_eval.bas"
+if(qbevent){evnt(30472,683,"const_eval.bas");if(r)goto S_319_1;}
+#line 683 "utilities/const_eval.bas"
 do{
-#line 723 "utilities/type.bas"
-*_FUNC_REMOVESYMBOL_LONG_I=func_instr(NULL,_FUNC_REMOVESYMBOL_STRING_VARNAME,qbs_new_txt_len("~",1),0);
-#line 723 "utilities/type.bas"
+#line 683 "utilities/const_eval.bas"
+sub__echo(qbs_new_txt_len("Numeric",7));
+#line 683 "utilities/const_eval.bas"
 qbs_cleanup(qbs_tmp_base,0);
-#line 723 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,723,"type.bas");}while(r);
-#line 723 "utilities/type.bas"
-S_319_2:;
-#line 723 "utilities/type.bas"
-if ((*_FUNC_REMOVESYMBOL_LONG_I)||is_error_pending()){
-#line 723 "utilities/type.bas"
-if(qbevent){evnt(30087,723,"type.bas");if(r)goto S_319_2;}
-#line 723 "utilities/type.bas"
-do{
-#line 723 "utilities/type.bas"
-goto LABEL_FOUNDSYMBOL;
-#line 723 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,723,"type.bas");}while(r);
-#line 723 "utilities/type.bas"
+#line 683 "utilities/const_eval.bas"
+if(!qbevent)break;evnt(30472,683,"const_eval.bas");}while(r);
+#line 683 "utilities/const_eval.bas"
 }
-#line 724 "utilities/type.bas"
+#line 684 "utilities/const_eval.bas"
 do{
-#line 724 "utilities/type.bas"
-*_FUNC_REMOVESYMBOL_LONG_I=func_instr(NULL,_FUNC_REMOVESYMBOL_STRING_VARNAME,qbs_new_txt_len("`",1),0);
-#line 724 "utilities/type.bas"
+#line 684 "utilities/const_eval.bas"
+qbs_set(_FUNC_NUMERIC_STRING_ELE,FUNC_PEEKNEXTELEMENT(_FUNC_NUMERIC_STRING_EXP,(int32*)(void*)( ((char*)(_FUNC_NUMERIC_UDT_STATE)) + ((0+0)) ),(int32*)(void*)( ((char*)(_FUNC_NUMERIC_UDT_STATE)) + ((0+4)) )));
+#line 684 "utilities/const_eval.bas"
 qbs_cleanup(qbs_tmp_base,0);
-#line 724 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,724,"type.bas");}while(r);
-#line 724 "utilities/type.bas"
-S_319_6:;
-#line 724 "utilities/type.bas"
-if ((*_FUNC_REMOVESYMBOL_LONG_I)||is_error_pending()){
-#line 724 "utilities/type.bas"
-if(qbevent){evnt(30087,724,"type.bas");if(r)goto S_319_6;}
-#line 724 "utilities/type.bas"
+#line 684 "utilities/const_eval.bas"
+if(!qbevent)break;evnt(30472,684,"const_eval.bas");}while(r);
+#line 685 "utilities/const_eval.bas"
+S_319_5:;
+#line 685 "utilities/const_eval.bas"
+if (( 0ll )||is_error_pending()){
+#line 685 "utilities/const_eval.bas"
+if(qbevent){evnt(30472,685,"const_eval.bas");if(r)goto S_319_5;}
+#line 685 "utilities/const_eval.bas"
 do{
-#line 724 "utilities/type.bas"
-goto LABEL_FOUNDSYMBOL;
-#line 724 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,724,"type.bas");}while(r);
-#line 724 "utilities/type.bas"
+#line 685 "utilities/const_eval.bas"
+sub__echo(qbs_add(qbs_new_txt_len("Numeric peek ele: ",18),_FUNC_NUMERIC_STRING_ELE));
+#line 685 "utilities/const_eval.bas"
+qbs_cleanup(qbs_tmp_base,0);
+#line 685 "utilities/const_eval.bas"
+if(!qbevent)break;evnt(30472,685,"const_eval.bas");}while(r);
+#line 685 "utilities/const_eval.bas"
 }
-#line 725 "utilities/type.bas"
+#line 687 "utilities/const_eval.bas"
+S_319_8:;
+#line 687 "utilities/const_eval.bas"
+if ((qbs_cleanup(qbs_tmp_base,FUNC_ELEMENTISNUMBER(_FUNC_NUMERIC_STRING_ELE)))||is_error_pending()){
+#line 687 "utilities/const_eval.bas"
+if(qbevent){evnt(30472,687,"const_eval.bas");if(r)goto S_319_8;}
+#line 688 "utilities/const_eval.bas"
 do{
-#line 725 "utilities/type.bas"
-*_FUNC_REMOVESYMBOL_LONG_I=func_instr(NULL,_FUNC_REMOVESYMBOL_STRING_VARNAME,qbs_new_txt_len("%",1),0);
-#line 725 "utilities/type.bas"
+#line 688 "utilities/const_eval.bas"
+qbs_set(_FUNC_NUMERIC_STRING_ELE,FUNC_GETNEXTELEMENT(_FUNC_NUMERIC_STRING_EXP,(int32*)(void*)( ((char*)(_FUNC_NUMERIC_UDT_STATE)) + ((0+0)) ),(int32*)(void*)( ((char*)(_FUNC_NUMERIC_UDT_STATE)) + ((0+4)) )));
+#line 688 "utilities/const_eval.bas"
 qbs_cleanup(qbs_tmp_base,0);
-#line 725 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,725,"type.bas");}while(r);
-#line 725 "utilities/type.bas"
-S_319_10:;
-#line 725 "utilities/type.bas"
-if ((*_FUNC_REMOVESYMBOL_LONG_I)||is_error_pending()){
-#line 725 "utilities/type.bas"
-if(qbevent){evnt(30087,725,"type.bas");if(r)goto S_319_10;}
-#line 725 "utilities/type.bas"
+#line 688 "utilities/const_eval.bas"
+if(!qbevent)break;evnt(30472,688,"const_eval.bas");}while(r);
+#line 690 "utilities/const_eval.bas"
 do{
-#line 725 "utilities/type.bas"
-goto LABEL_FOUNDSYMBOL;
-#line 725 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,725,"type.bas");}while(r);
-#line 725 "utilities/type.bas"
-}
-#line 726 "utilities/type.bas"
+#line 690 "utilities/const_eval.bas"
+*(int32*)(((char*)_FUNC_NUMERIC_UDT_STATE)+((0+64)))=FUNC_ELEMENTGETNUMERICVALUE(_FUNC_NUMERIC_STRING_ELE,(long double*)(void*)( ((char*)(_FUNC_NUMERIC_UDT_STATE)) + ((0+8)) ),(int64*)(void*)( ((char*)(_FUNC_NUMERIC_UDT_STATE)) + ((0+40)) ),(uint64*)(void*)( ((char*)(_FUNC_NUMERIC_UDT_STATE)) + ((0+48)) ));
+#line 690 "utilities/const_eval.bas"
+if(!qbevent)break;evnt(30472,690,"const_eval.bas");}while(r);
+#line 692 "utilities/const_eval.bas"
 do{
-#line 726 "utilities/type.bas"
-*_FUNC_REMOVESYMBOL_LONG_I=func_instr(NULL,_FUNC_REMOVESYMBOL_STRING_VARNAME,qbs_new_txt_len("&",1),0);
-#line 726 "utilities/type.bas"
+#line 692 "utilities/const_eval.bas"
+*_FUNC_NUMERIC_LONG_NUMERIC= -1 ;
+#line 692 "utilities/const_eval.bas"
+if(!qbevent)break;evnt(30472,692,"const_eval.bas");}while(r);
+#line 693 "utilities/const_eval.bas"
+S_319_12:;
+#line 693 "utilities/const_eval.bas"
+}else{
+#line 693 "utilities/const_eval.bas"
+if (qbs_cleanup(qbs_tmp_base,qbs_equal(_FUNC_NUMERIC_STRING_ELE,qbs_new_txt_len("_PI",3)))){
+#line 693 "utilities/const_eval.bas"
+if(qbevent){evnt(30472,693,"const_eval.bas");if(r)goto S_319_12;}
+#line 694 "utilities/const_eval.bas"
+do{
+#line 694 "utilities/const_eval.bas"
+qbs_set(_FUNC_NUMERIC_STRING_ELE,FUNC_GETNEXTELEMENT(_FUNC_NUMERIC_STRING_EXP,(int32*)(void*)( ((char*)(_FUNC_NUMERIC_UDT_STATE)) + ((0+0)) ),(int32*)(void*)( ((char*)(_FUNC_NUMERIC_UDT_STATE)) + ((0+4)) )));
+#line 694 "utilities/const_eval.bas"
 qbs_cleanup(qbs_tmp_base,0);
-#line 726 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,726,"type.bas");}while(r);
-#line 726 "utilities/type.bas"
-S_319_14:;
-#line 726 "utilities/type.bas"
-if ((*_FUNC_REMOVESYMBOL_LONG_I)||is_error_pending()){
-#line 726 "utilities/type.bas"
-if(qbevent){evnt(30087,726,"type.bas");if(r)goto S_319_14;}
-#line 726 "utilities/type.bas"
+#line 694 "utilities/const_eval.bas"
+if(!qbevent)break;evnt(30472,694,"const_eval.bas");}while(r);
+#line 696 "utilities/const_eval.bas"
 do{
-#line 726 "utilities/type.bas"
-goto LABEL_FOUNDSYMBOL;
-#line 726 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,726,"type.bas");}while(r);
-#line 726 "utilities/type.bas"
-}
-#line 727 "utilities/type.bas"
+#line 696 "utilities/const_eval.bas"
+SUB_PARSENUMSETF((void*)( ((char*)(_FUNC_NUMERIC_UDT_STATE)) + ((0+8)) ),&(pass319_2=*__LONG_FLOATTYPE-*__LONG_ISPOINTER),&(pass319_3= 3.14159265358979323846264338327950288E+0L ));
+#line 696 "utilities/const_eval.bas"
+if(!qbevent)break;evnt(30472,696,"const_eval.bas");}while(r);
+#line 697 "utilities/const_eval.bas"
 do{
-#line 727 "utilities/type.bas"
-*_FUNC_REMOVESYMBOL_LONG_I=func_instr(NULL,_FUNC_REMOVESYMBOL_STRING_VARNAME,qbs_new_txt_len("!",1),0);
-#line 727 "utilities/type.bas"
-qbs_cleanup(qbs_tmp_base,0);
-#line 727 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,727,"type.bas");}while(r);
-#line 727 "utilities/type.bas"
+#line 697 "utilities/const_eval.bas"
+*_FUNC_NUMERIC_LONG_NUMERIC= -1 ;
+#line 697 "utilities/const_eval.bas"
+if(!qbevent)break;evnt(30472,697,"const_eval.bas");}while(r);
+#line 698 "utilities/const_eval.bas"
+do{
+#line 698 "utilities/const_eval.bas"
+goto exit_subfunc;
+#line 698 "utilities/const_eval.bas"
+if(!qbevent)break;evnt(30472,698,"const_eval.bas");}while(r);
+#line 699 "utilities/const_eval.bas"
+}else{
+#line 700 "utilities/const_eval.bas"
 S_319_18:;
-#line 727 "utilities/type.bas"
-if ((*_FUNC_REMOVESYMBOL_LONG_I)||is_error_pending()){
-#line 727 "utilities/type.bas"
-if(qbevent){evnt(30087,727,"type.bas");if(r)goto S_319_18;}
-#line 727 "utilities/type.bas"
+#line 700 "utilities/const_eval.bas"
+if ((qbs_cleanup(qbs_tmp_base,FUNC_PARSENUMHASHLOOKUP(_FUNC_NUMERIC_STRING_ELE,(void*)( ((char*)(_FUNC_NUMERIC_UDT_STATE)) + ((0+0)) ))))||is_error_pending()){
+#line 700 "utilities/const_eval.bas"
+if(qbevent){evnt(30472,700,"const_eval.bas");if(r)goto S_319_18;}
+#line 701 "utilities/const_eval.bas"
+S_319_19:;
+#line 701 "utilities/const_eval.bas"
+if ((*(int32*)(((char*)_FUNC_NUMERIC_UDT_STATE)+((0+64)))&*__LONG_ISSTRING)||is_error_pending()){
+#line 701 "utilities/const_eval.bas"
+if(qbevent){evnt(30472,701,"const_eval.bas");if(r)goto S_319_19;}
+#line 701 "utilities/const_eval.bas"
 do{
-#line 727 "utilities/type.bas"
-goto LABEL_FOUNDSYMBOL;
-#line 727 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,727,"type.bas");}while(r);
-#line 727 "utilities/type.bas"
-}
-#line 728 "utilities/type.bas"
-do{
-#line 728 "utilities/type.bas"
-*_FUNC_REMOVESYMBOL_LONG_I=func_instr(NULL,_FUNC_REMOVESYMBOL_STRING_VARNAME,qbs_new_txt_len("#",1),0);
-#line 728 "utilities/type.bas"
+#line 701 "utilities/const_eval.bas"
+qbs_set(*((qbs**)((char*)(_FUNC_NUMERIC_UDT_STATE)+((0+68)))),qbs_new_txt_len("ERROR - String can not be in numeric operation",46));
+#line 701 "utilities/const_eval.bas"
 qbs_cleanup(qbs_tmp_base,0);
-#line 728 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,728,"type.bas");}while(r);
-#line 728 "utilities/type.bas"
-S_319_22:;
-#line 728 "utilities/type.bas"
-if ((*_FUNC_REMOVESYMBOL_LONG_I)||is_error_pending()){
-#line 728 "utilities/type.bas"
-if(qbevent){evnt(30087,728,"type.bas");if(r)goto S_319_22;}
-#line 728 "utilities/type.bas"
+#line 701 "utilities/const_eval.bas"
+if(!qbevent)break;evnt(30472,701,"const_eval.bas");}while(r);
+#line 701 "utilities/const_eval.bas"
 do{
-#line 728 "utilities/type.bas"
-goto LABEL_FOUNDSYMBOL;
-#line 728 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,728,"type.bas");}while(r);
-#line 728 "utilities/type.bas"
-}
-#line 729 "utilities/type.bas"
-do{
-#line 729 "utilities/type.bas"
-*_FUNC_REMOVESYMBOL_LONG_I=func_instr(NULL,_FUNC_REMOVESYMBOL_STRING_VARNAME,qbs_new_txt_len("$",1),0);
-#line 729 "utilities/type.bas"
-qbs_cleanup(qbs_tmp_base,0);
-#line 729 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,729,"type.bas");}while(r);
-#line 729 "utilities/type.bas"
-S_319_26:;
-#line 729 "utilities/type.bas"
-if ((*_FUNC_REMOVESYMBOL_LONG_I)||is_error_pending()){
-#line 729 "utilities/type.bas"
-if(qbevent){evnt(30087,729,"type.bas");if(r)goto S_319_26;}
-#line 729 "utilities/type.bas"
-do{
-#line 729 "utilities/type.bas"
-goto LABEL_FOUNDSYMBOL;
-#line 729 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,729,"type.bas");}while(r);
-#line 729 "utilities/type.bas"
-}
-#line 730 "utilities/type.bas"
-do{
-#line 730 "utilities/type.bas"
+#line 701 "utilities/const_eval.bas"
 goto exit_subfunc;
-#line 730 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,730,"type.bas");}while(r);
-#line 731 "utilities/type.bas"
-LABEL_FOUNDSYMBOL:;
-#line 731 "utilities/type.bas"
-if(qbevent){evnt(30087,731,"type.bas");r=0;}
-#line 732 "utilities/type.bas"
-S_319_30:;
-#line 732 "utilities/type.bas"
-if ((-(*_FUNC_REMOVESYMBOL_LONG_I== 1 ))||is_error_pending()){
-#line 732 "utilities/type.bas"
-if(qbevent){evnt(30087,732,"type.bas");if(r)goto S_319_30;}
-#line 732 "utilities/type.bas"
-do{
-#line 732 "utilities/type.bas"
-SUB_GIVE_ERROR(qbs_new_txt_len("Expected variable name before symbol",36));
-#line 732 "utilities/type.bas"
-qbs_cleanup(qbs_tmp_base,0);
-#line 732 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,732,"type.bas");}while(r);
-#line 732 "utilities/type.bas"
-do{
-#line 732 "utilities/type.bas"
-goto exit_subfunc;
-#line 732 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,732,"type.bas");}while(r);
-#line 732 "utilities/type.bas"
+#line 701 "utilities/const_eval.bas"
+if(!qbevent)break;evnt(30472,701,"const_eval.bas");}while(r);
+#line 701 "utilities/const_eval.bas"
 }
-#line 733 "utilities/type.bas"
+#line 703 "utilities/const_eval.bas"
 do{
-#line 733 "utilities/type.bas"
-qbs_set(_FUNC_REMOVESYMBOL_STRING_SYMBOL,qbs_right(_FUNC_REMOVESYMBOL_STRING_VARNAME,_FUNC_REMOVESYMBOL_STRING_VARNAME->len-*_FUNC_REMOVESYMBOL_LONG_I+ 1 ));
-#line 733 "utilities/type.bas"
+#line 703 "utilities/const_eval.bas"
+qbs_set(_FUNC_NUMERIC_STRING_ELE,FUNC_GETNEXTELEMENT(_FUNC_NUMERIC_STRING_EXP,(int32*)(void*)( ((char*)(_FUNC_NUMERIC_UDT_STATE)) + ((0+0)) ),(int32*)(void*)( ((char*)(_FUNC_NUMERIC_UDT_STATE)) + ((0+4)) )));
+#line 703 "utilities/const_eval.bas"
 qbs_cleanup(qbs_tmp_base,0);
-#line 733 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,733,"type.bas");}while(r);
-#line 734 "utilities/type.bas"
-S_319_35:;
-#line 734 "utilities/type.bas"
-if ((qbs_cleanup(qbs_tmp_base,-(FUNC_SYMBOLTYPE(_FUNC_REMOVESYMBOL_STRING_SYMBOL)== 0 )))||is_error_pending()){
-#line 734 "utilities/type.bas"
-if(qbevent){evnt(30087,734,"type.bas");if(r)goto S_319_35;}
-#line 734 "utilities/type.bas"
+#line 703 "utilities/const_eval.bas"
+if(!qbevent)break;evnt(30472,703,"const_eval.bas");}while(r);
+#line 704 "utilities/const_eval.bas"
+S_319_24:;
+#line 704 "utilities/const_eval.bas"
+if (( 0ll )||is_error_pending()){
+#line 704 "utilities/const_eval.bas"
+if(qbevent){evnt(30472,704,"const_eval.bas");if(r)goto S_319_24;}
+#line 704 "utilities/const_eval.bas"
 do{
-#line 734 "utilities/type.bas"
-SUB_GIVE_ERROR(qbs_new_txt_len("Invalid symbol",14));
-#line 734 "utilities/type.bas"
+#line 704 "utilities/const_eval.bas"
+sub__echo(qbs_add(qbs_new_txt_len("Consumed ele: ",14),_FUNC_NUMERIC_STRING_ELE));
+#line 704 "utilities/const_eval.bas"
 qbs_cleanup(qbs_tmp_base,0);
-#line 734 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,734,"type.bas");}while(r);
-#line 734 "utilities/type.bas"
-do{
-#line 734 "utilities/type.bas"
-goto exit_subfunc;
-#line 734 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,734,"type.bas");}while(r);
-#line 734 "utilities/type.bas"
+#line 704 "utilities/const_eval.bas"
+if(!qbevent)break;evnt(30472,704,"const_eval.bas");}while(r);
+#line 704 "utilities/const_eval.bas"
 }
-#line 735 "utilities/type.bas"
+#line 705 "utilities/const_eval.bas"
 do{
-#line 735 "utilities/type.bas"
-qbs_set(_FUNC_REMOVESYMBOL_STRING_REMOVESYMBOL,_FUNC_REMOVESYMBOL_STRING_SYMBOL);
-#line 735 "utilities/type.bas"
-qbs_cleanup(qbs_tmp_base,0);
-#line 735 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,735,"type.bas");}while(r);
-#line 736 "utilities/type.bas"
+#line 705 "utilities/const_eval.bas"
+*_FUNC_NUMERIC_LONG_NUMERIC= -1 ;
+#line 705 "utilities/const_eval.bas"
+if(!qbevent)break;evnt(30472,705,"const_eval.bas");}while(r);
+#line 706 "utilities/const_eval.bas"
 do{
-#line 736 "utilities/type.bas"
-qbs_set(_FUNC_REMOVESYMBOL_STRING_VARNAME,qbs_left(_FUNC_REMOVESYMBOL_STRING_VARNAME,*_FUNC_REMOVESYMBOL_LONG_I- 1 ));
-#line 736 "utilities/type.bas"
+#line 706 "utilities/const_eval.bas"
+goto exit_subfunc;
+#line 706 "utilities/const_eval.bas"
+if(!qbevent)break;evnt(30472,706,"const_eval.bas");}while(r);
+#line 707 "utilities/const_eval.bas"
+}
+#line 709 "utilities/const_eval.bas"
+do{
+#line 709 "utilities/const_eval.bas"
+qbs_set(*((qbs**)((char*)(_FUNC_NUMERIC_UDT_STATE)+((0+68)))),qbs_add(qbs_add(qbs_new_txt_len("ERROR - Unexpected element '",28),_FUNC_NUMERIC_STRING_ELE),qbs_new_txt_len("'",1)));
+#line 709 "utilities/const_eval.bas"
 qbs_cleanup(qbs_tmp_base,0);
-#line 736 "utilities/type.bas"
-if(!qbevent)break;evnt(30087,736,"type.bas");}while(r);
-#line 737 "utilities/type.bas"
+#line 709 "utilities/const_eval.bas"
+if(!qbevent)break;evnt(30472,709,"const_eval.bas");}while(r);
+#line 710 "utilities/const_eval.bas"
+do{
+#line 710 "utilities/const_eval.bas"
+qbs_set(*((qbs**)((char*)(_FUNC_NUMERIC_UDT_STATE)+((0+56)))),_FUNC_NUMERIC_STRING_ELE);
+#line 710 "utilities/const_eval.bas"
+qbs_cleanup(qbs_tmp_base,0);
+#line 710 "utilities/const_eval.bas"
+if(!qbevent)break;evnt(30472,710,"const_eval.bas");}while(r);
+#line 711 "utilities/const_eval.bas"
+}
+#line 711 "utilities/const_eval.bas"
+}
+#line 712 "utilities/const_eval.bas"
 exit_subfunc:;
-#line 737 "utilities/type.bas"
+#line 712 "utilities/const_eval.bas"
 free_mem_lock(sf_mem_lock);
-#line 737 "utilities/type.bas"
+#line 712 "utilities/const_eval.bas"
 #include "free319.txt"
-#line 737 "utilities/type.bas"
+#line 712 "utilities/const_eval.bas"
 if ((tmp_mem_static_pointer>=mem_static)&&(tmp_mem_static_pointer<=mem_static_limit)) mem_static_pointer=tmp_mem_static_pointer; else mem_static_pointer=mem_static;
-#line 737 "utilities/type.bas"
+#line 712 "utilities/const_eval.bas"
 cmem_sp=tmp_cmem_sp;
-#line 737 "utilities/type.bas"
-qbs_maketmp(_FUNC_REMOVESYMBOL_STRING_REMOVESYMBOL);return _FUNC_REMOVESYMBOL_STRING_REMOVESYMBOL;
-#line 737 "utilities/type.bas"
+#line 712 "utilities/const_eval.bas"
+return *_FUNC_NUMERIC_LONG_NUMERIC;
+#line 712 "utilities/const_eval.bas"
 }

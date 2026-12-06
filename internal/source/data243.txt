@@ -1,84 +1,75 @@
-int32 *_SUB_CONVBUFTOWINEOL_LONG_BUF=NULL;
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-if(_SUB_CONVBUFTOWINEOL_LONG_BUF==NULL){
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-_SUB_CONVBUFTOWINEOL_LONG_BUF=(int32*)mem_static_malloc(4);
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-*_SUB_CONVBUFTOWINEOL_LONG_BUF=0;
-#line 679 "utilities/s-buffer/simplebuffer.bm"
+#line 660 "utilities/ini-manager/ini.bm"
+qbs*oldstr243_1=NULL;
+#line 660 "utilities/ini-manager/ini.bm"
+if(_SUB_INIPARSELINE_STRING_TEXT->tmp||_SUB_INIPARSELINE_STRING_TEXT->fixed||_SUB_INIPARSELINE_STRING_TEXT->readonly){
+#line 660 "utilities/ini-manager/ini.bm"
+oldstr243_1=_SUB_INIPARSELINE_STRING_TEXT;
+#line 660 "utilities/ini-manager/ini.bm"
+if (oldstr243_1->cmem_descriptor){
+#line 660 "utilities/ini-manager/ini.bm"
+_SUB_INIPARSELINE_STRING_TEXT=qbs_new_cmem(oldstr243_1->len,0);
+#line 660 "utilities/ini-manager/ini.bm"
+}else{
+#line 660 "utilities/ini-manager/ini.bm"
+_SUB_INIPARSELINE_STRING_TEXT=qbs_new(oldstr243_1->len,0);
+#line 660 "utilities/ini-manager/ini.bm"
 }
-int32 *_SUB_CONVBUFTOWINEOL_LONG_CBL=NULL;
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-if(_SUB_CONVBUFTOWINEOL_LONG_CBL==NULL){
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-_SUB_CONVBUFTOWINEOL_LONG_CBL=(int32*)mem_static_malloc(4);
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-*_SUB_CONVBUFTOWINEOL_LONG_CBL=0;
-#line 679 "utilities/s-buffer/simplebuffer.bm"
+#line 660 "utilities/ini-manager/ini.bm"
+memcpy(_SUB_INIPARSELINE_STRING_TEXT->chr,oldstr243_1->chr,oldstr243_1->len);
+#line 660 "utilities/ini-manager/ini.bm"
 }
-int32 *_SUB_CONVBUFTOWINEOL_LONG_CUR=NULL;
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-if(_SUB_CONVBUFTOWINEOL_LONG_CUR==NULL){
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-_SUB_CONVBUFTOWINEOL_LONG_CUR=(int32*)mem_static_malloc(4);
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-*_SUB_CONVBUFTOWINEOL_LONG_CUR=0;
-#line 679 "utilities/s-buffer/simplebuffer.bm"
+#line 660 "utilities/ini-manager/ini.bm"
+qbs*oldstr243_2=NULL;
+#line 660 "utilities/ini-manager/ini.bm"
+if(_SUB_INIPARSELINE_STRING_NM->tmp||_SUB_INIPARSELINE_STRING_NM->fixed||_SUB_INIPARSELINE_STRING_NM->readonly){
+#line 660 "utilities/ini-manager/ini.bm"
+oldstr243_2=_SUB_INIPARSELINE_STRING_NM;
+#line 660 "utilities/ini-manager/ini.bm"
+if (oldstr243_2->cmem_descriptor){
+#line 660 "utilities/ini-manager/ini.bm"
+_SUB_INIPARSELINE_STRING_NM=qbs_new_cmem(oldstr243_2->len,0);
+#line 660 "utilities/ini-manager/ini.bm"
+}else{
+#line 660 "utilities/ini-manager/ini.bm"
+_SUB_INIPARSELINE_STRING_NM=qbs_new(oldstr243_2->len,0);
+#line 660 "utilities/ini-manager/ini.bm"
 }
-int32 *_SUB_CONVBUFTOWINEOL_LONG_SRCPOS=NULL;
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-if(_SUB_CONVBUFTOWINEOL_LONG_SRCPOS==NULL){
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-_SUB_CONVBUFTOWINEOL_LONG_SRCPOS=(int32*)mem_static_malloc(4);
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-*_SUB_CONVBUFTOWINEOL_LONG_SRCPOS=0;
-#line 679 "utilities/s-buffer/simplebuffer.bm"
+#line 660 "utilities/ini-manager/ini.bm"
+memcpy(_SUB_INIPARSELINE_STRING_NM->chr,oldstr243_2->chr,oldstr243_2->len);
+#line 660 "utilities/ini-manager/ini.bm"
 }
-int32 *_SUB_CONVBUFTOWINEOL_LONG_DSTPOS=NULL;
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-if(_SUB_CONVBUFTOWINEOL_LONG_DSTPOS==NULL){
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-_SUB_CONVBUFTOWINEOL_LONG_DSTPOS=(int32*)mem_static_malloc(4);
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-*_SUB_CONVBUFTOWINEOL_LONG_DSTPOS=0;
-#line 679 "utilities/s-buffer/simplebuffer.bm"
+#line 660 "utilities/ini-manager/ini.bm"
+qbs*oldstr243_3=NULL;
+#line 660 "utilities/ini-manager/ini.bm"
+if(_SUB_INIPARSELINE_STRING_RAW->tmp||_SUB_INIPARSELINE_STRING_RAW->fixed||_SUB_INIPARSELINE_STRING_RAW->readonly){
+#line 660 "utilities/ini-manager/ini.bm"
+oldstr243_3=_SUB_INIPARSELINE_STRING_RAW;
+#line 660 "utilities/ini-manager/ini.bm"
+if (oldstr243_3->cmem_descriptor){
+#line 660 "utilities/ini-manager/ini.bm"
+_SUB_INIPARSELINE_STRING_RAW=qbs_new_cmem(oldstr243_3->len,0);
+#line 660 "utilities/ini-manager/ini.bm"
+}else{
+#line 660 "utilities/ini-manager/ini.bm"
+_SUB_INIPARSELINE_STRING_RAW=qbs_new(oldstr243_3->len,0);
+#line 660 "utilities/ini-manager/ini.bm"
 }
-int32 *_SUB_CONVBUFTOWINEOL_LONG_SPAN=NULL;
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-if(_SUB_CONVBUFTOWINEOL_LONG_SPAN==NULL){
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-_SUB_CONVBUFTOWINEOL_LONG_SPAN=(int32*)mem_static_malloc(4);
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-*_SUB_CONVBUFTOWINEOL_LONG_SPAN=0;
-#line 679 "utilities/s-buffer/simplebuffer.bm"
+#line 660 "utilities/ini-manager/ini.bm"
+memcpy(_SUB_INIPARSELINE_STRING_RAW->chr,oldstr243_3->chr,oldstr243_3->len);
+#line 660 "utilities/ini-manager/ini.bm"
 }
-int32 *_SUB_CONVBUFTOWINEOL_LONG_PO=NULL;
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-if(_SUB_CONVBUFTOWINEOL_LONG_PO==NULL){
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-_SUB_CONVBUFTOWINEOL_LONG_PO=(int32*)mem_static_malloc(4);
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-*_SUB_CONVBUFTOWINEOL_LONG_PO=0;
-#line 679 "utilities/s-buffer/simplebuffer.bm"
+qbs *_SUB_INIPARSELINE_STRING_T=NULL;
+#line 661 "utilities/ini-manager/ini.bm"
+if (!_SUB_INIPARSELINE_STRING_T)_SUB_INIPARSELINE_STRING_T=qbs_new(0,0);
+qbs *_SUB_INIPARSELINE_STRING_C=NULL;
+#line 661 "utilities/ini-manager/ini.bm"
+if (!_SUB_INIPARSELINE_STRING_C)_SUB_INIPARSELINE_STRING_C=qbs_new(0,0);
+int32 *_SUB_INIPARSELINE_LONG_I=NULL;
+#line 661 "utilities/ini-manager/ini.bm"
+if(_SUB_INIPARSELINE_LONG_I==NULL){
+#line 661 "utilities/ini-manager/ini.bm"
+_SUB_INIPARSELINE_LONG_I=(int32*)mem_static_malloc(4);
+#line 661 "utilities/ini-manager/ini.bm"
+*_SUB_INIPARSELINE_LONG_I=0;
+#line 661 "utilities/ini-manager/ini.bm"
 }
-int32 *_SUB_CONVBUFTOWINEOL_LONG_BREAKS=NULL;
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-if(_SUB_CONVBUFTOWINEOL_LONG_BREAKS==NULL){
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-_SUB_CONVBUFTOWINEOL_LONG_BREAKS=(int32*)mem_static_malloc(4);
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-*_SUB_CONVBUFTOWINEOL_LONG_BREAKS=0;
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-}
-int32 *_SUB_CONVBUFTOWINEOL_LONG_ADDED=NULL;
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-if(_SUB_CONVBUFTOWINEOL_LONG_ADDED==NULL){
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-_SUB_CONVBUFTOWINEOL_LONG_ADDED=(int32*)mem_static_malloc(4);
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-*_SUB_CONVBUFTOWINEOL_LONG_ADDED=0;
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-}
-qbs *_SUB_CONVBUFTOWINEOL_STRING_NEWDAT=NULL;
-#line 679 "utilities/s-buffer/simplebuffer.bm"
-if (!_SUB_CONVBUFTOWINEOL_STRING_NEWDAT)_SUB_CONVBUFTOWINEOL_STRING_NEWDAT=qbs_new(0,0);
