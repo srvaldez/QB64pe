@@ -1,3 +1,6 @@
+' Enable compiler-only cache hooks in the shared buffer library.
+$LET QB64PE_BUILD_OBJECT_CACHE = 1
+
 'All variables will be of type LONG unless explicitly defined
 DEFLNG A-Z
 
@@ -270,6 +273,10 @@ IF os$ = "LNX" THEN pathsep$ = "/"
 ON ERROR GOTO qberror_test
 
 DIM SHARED tmpdir AS STRING, tmpdir2 AS STRING
+DIM SHARED QbxCacheInvalidated AS _BYTE
+DIM SHARED SplitCacheWasValid AS _BYTE, SplitCacheInvalidated AS _BYTE
+DIM SHARED SplitCacheForceAll AS _BYTE, SplitCacheDirtyCount AS LONG
+REDIM SHARED SplitCacheDirtyNames(0 TO 255) AS STRING
 IF os$ = "WIN" THEN tmpdir$ = ".\internal\temp\": tmpdir2$ = "..\\temp\\"
 IF os$ = "LNX" THEN tmpdir$ = "./internal/temp/": tmpdir2$ = "../temp/"
 
@@ -1157,6 +1164,14 @@ file$ = f$
 'MUST be defined in cmem!
 
 fullrecompile:
+
+' The Makefile can restore qbx_valid.txt after a successful build, so forget
+' our cached invalidation state before every new compilation (including IDE).
+QbxCacheInvalidated = 0
+SplitCacheWasValid = _FILEEXISTS(tmpdir$ + "split_valid.txt")
+SplitCacheInvalidated = 0
+SplitCacheForceAll = 0
+SplitCacheDirtyCount = 0
 
 'This build's generated files are its own; see ForgetGeneratedFileBuffers.
 ForgetGeneratedFileBuffers
@@ -11555,13 +11570,32 @@ DO
                 IF firstelement$ = "PRINT" OR firstelement$ = "LPRINT" THEN
                     IF secondelement$ <> "USING" THEN 'check to see if we need to auto-add semicolons
                         elementon = 2
+                        printAutoDepth = 0
+                        printAutoNot = _TRUE
                         redosemi:
                         FOR i = elementon TO n - 1
                             nextchar$ = getelement$(a$, i + 1)
+                            temp1$ = getelement$(a$, i)
+                            IF temp1$ = "(" THEN printAutoDepth = printAutoDepth + 1
+                            IF temp1$ = ")" THEN printAutoDepth = printAutoDepth - 1
+                            IF printAutoDepth = 0 THEN
+                                'Do not auto-insert separators in a PRINT USING clause.
+                                IF temp1$ = "USING" THEN printAutoNot = _FALSE
+                                'QB-compatible: PRINT 15 NOT 7 means PRINT 15; NOT 7.
+                                'Inside parentheses NOT must still obey expression syntax.
+                                IF printAutoNot AND nextchar$ = "NOT" THEN
+                                    IF temp1$ <> ";" AND temp1$ <> "," AND isoperator(temp1$) = 0 THEN
+                                        insertelements a$, i, ";"
+                                        insertelements ca$, i, ";"
+                                        n = n + 1
+                                        elementon = i + 2
+                                        GOTO redosemi
+                                    END IF
+                                END IF
+                            END IF
                             'Only insert ; if next char cannot continue an expression from a string literal.
                             'The cute pattern is a match for all the less-equal-greater than operators.
                             IF INSTR(";,+)<=>=<>", nextchar$) = 0 THEN
-                                temp1$ = getelement$(a$, i)
                                 beginpoint = INSTR(beginpoint, temp1$, CHR$(34))
                                 endpoint = INSTR(beginpoint + 1, temp1$, CHR$(34) + ",")
                                 IF beginpoint <> 0 AND endpoint <> 0 THEN 'if we have both positions
@@ -14203,7 +14237,7 @@ IF os$ = "WIN" THEN
     PruneStaleGeneratedFiles
 
     IF NOT NoCCompileMode THEN
-        SHELL _HIDE "cmd /c " + makeline$ + " 1>> " + compilelog$ + " 2>&1"
+        SHELL _HIDE "cmd /c " + makeline$ + PrepareSplitCache$ + " 1>> " + compilelog$ + " 2>&1"
 
         IF idemode THEN
             'Restore fg/bg colors
@@ -14426,7 +14460,7 @@ IF os$ = "LNX" THEN
     END IF
 
     IF NOT NoCCompileMode THEN
-        SHELL _HIDE makeline$ + " 1>> " + compilelog$ + " 2>&1"
+        SHELL _HIDE makeline$ + PrepareSplitCache$ + " 1>> " + compilelog$ + " 2>&1"
         IF idemode THEN
             'Restore fg/bg colors
             dummy = DarkenFGBG(0)
@@ -25023,11 +25057,18 @@ FUNCTION fixoperationorder_rec$ (savea$, bare_arrays)
 
     IF fooindwel = 1 THEN 'actions to take on initial call only
 
-        'Quick check for duplicate binary operations
+        'Quick check for invalid operator sequences and duplicate binary operations
         uppercasea$ = UCASE$(a$) 'capitalize it once to reduce calls to ucase over and over
         FOR i = 1 TO n - 1
             temp1$ = getelement(uppercasea$, i)
             temp2$ = getelement(uppercasea$, i + 1)
+            'NOT is a prefix operator, so it cannot immediately follow an operand.
+            'Check before precedence bracketing can hide the missing binary operator.
+            IF temp2$ = "NOT" THEN
+                IF temp1$ <> "(" AND temp1$ <> "," AND temp1$ <> "{" THEN
+                    IF isoperator(temp1$) = 0 THEN Give_Error "Expected operator before 'NOT'": EXIT FUNCTION
+                END IF
+            END IF
             IF temp1$ = "AND" AND temp2$ = "AND" THEN Give_Error "Error: AND AND": EXIT FUNCTION
             IF temp1$ = "OR" AND temp2$ = "OR" THEN Give_Error "Error: OR OR": EXIT FUNCTION
             IF temp1$ = "XOR" AND temp2$ = "XOR" THEN Give_Error "Error: XOR XOR": EXIT FUNCTION
